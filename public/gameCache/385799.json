@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-12-26T20:00:26.555Z",
+  "timestamp": "2026-12-21T22:35:39.229Z",
   "gameDetails": {
     "id": "385799",
     "name": "Scram!",
@@ -18,9 +18,9 @@
       4,
       6
     ],
-    "averageRating": "6.9609",
-    "averageWeight": "1.4444",
-    "boardGameRank": "5443",
+    "averageRating": "6.92329",
+    "averageWeight": "1.5385",
+    "boardGameRank": "5488",
     "mechanics": [
       "Hand Management",
       "Memory",
@@ -32,6 +32,7 @@
     ],
     "designers": [
       "Ted Alspach"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=Bp0v7m7QzH0"
   }
 }

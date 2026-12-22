@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T19:48:34.193Z",
+  "timestamp": "2026-12-21T19:57:22.309Z",
   "gameDetails": {
     "id": "413246",
     "name": "Bomb Busters",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "8.03695",
-    "averageWeight": "2",
-    "boardGameRank": "89",
+    "averageRating": "8.0182",
+    "averageWeight": "2.0096",
+    "boardGameRank": "81",
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",

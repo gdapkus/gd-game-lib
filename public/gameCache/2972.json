@@ -1,1 +1,41 @@
-{"timestamp":"2024-11-12T21:16:25.083Z","gameDetails":{"id":"2972","name":"Fantasy Business","type":"boardgame","description":"Business in a fantasy world.&#10;Players manage shops selling swords, magical powders, horses, etc. They try to buy at low price (bidding), and to sell at a higher price.&#10;&#10;","image":"https://cf.geekdo-images.com/sepkBCELAx40KMX8qh0Gpw__original/img/6DMWxBiU910DpdFQH5v2aFkTZ3Y=/0x0/filters:format(jpeg)/pic72653.jpg","thumbnail":"https://cf.geekdo-images.com/sepkBCELAx40KMX8qh0Gpw__thumb/img/UBX76gfzMFOlSfny2HN3UfjaNhI=/fit-in/200x150/filters:strip_icc()/pic72653.jpg","link":"https://boardgamegeek.com/thing/2972","minPlayers":"3","maxPlayers":"8","yearPublished":"2002","playingTime":"45","minPlayingTime":"45","maxPlayingTime":"45","bestAtCount":[6,8],"averageRating":"5.5354","averageWeight":"1.5517","boardGameRank":"22656","mechanics":["Auction / Bidding","Commodity Speculation","Trading"],"categories":["Bluffing","Card Game","Economic","Fantasy","Negotiation"],"designers":["Christophe Boelinger"]}}
+{
+  "timestamp": "2026-12-21T22:21:33.138Z",
+  "gameDetails": {
+    "id": "2972",
+    "name": "Fantasy Business",
+    "type": "boardgame",
+    "description": "Business in a fantasy world.\nPlayers manage shops selling swords, magical powders, horses, etc. They try to buy at low price (bidding), and to sell at a higher price.\n\n",
+    "image": "https://cf.geekdo-images.com/UO_1t5sh-Ytff7FS6teN6w__original/img/LKOwqfuHOfsEUoP_p-S9rvLebH4=/0x0/filters:format(jpeg)/pic9069256.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/UO_1t5sh-Ytff7FS6teN6w__small/img/xzI-dt3NIMuc97KMyKuzvD8oOas=/fit-in/200x150/filters:strip_icc()/pic9069256.jpg",
+    "link": "https://boardgamegeek.com/thing/2972",
+    "minPlayers": "3",
+    "maxPlayers": "8",
+    "yearPublished": "2002",
+    "playingTime": "45",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "45",
+    "bestAtCount": [
+      6,
+      8
+    ],
+    "averageRating": "5.52957",
+    "averageWeight": "1.5517",
+    "boardGameRank": "26425",
+    "mechanics": [
+      "Auction / Bidding",
+      "Commodity Speculation",
+      "Trading"
+    ],
+    "categories": [
+      "Bluffing",
+      "Card Game",
+      "Economic",
+      "Fantasy",
+      "Negotiation"
+    ],
+    "designers": [
+      "Christophe Boelinger"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=1Vkcwwi3ugA"
+  }
+}

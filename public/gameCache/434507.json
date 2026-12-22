@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-21T20:39:47.922Z",
+  "gameDetails": {
+    "id": "434507",
+    "name": "Windmill Valley: Blooming Sails",
+    "type": "boardgameexpansion",
+    "description": "As the demand for tulips steadily grows, so does your desire to expand. You begin to envision new markets, new homes for your prized bulbs. The decision to buy a ship and take to the seas feels not just natural, but necessary&mdash;a bold step toward securing your future as a key player in the burgeoning tulip trade. With sails raised and hopes high, you set off, determined that your tulips will one day be among the most sought-after in the world.\n\nWindmill Valley: Blooming Sails significantly changes how the Conduct Foreign Trade action works. Players now sail with their Ship between ports and may spend their Tulip Bulbs for various rewards. Moreover, the position of their Ship determines the benefits they may gain when advancing on the Calendar. The Calendar is also updated and allows players to choose if they want to use the regular or expert variant.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/I9pFDv6dh2CIgHw-s4i7MQ__original/img/0TetIfH-IIH3Rj7QBV2Ux3yNWn0=/0x0/filters:format(jpeg)/pic8585625.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/I9pFDv6dh2CIgHw-s4i7MQ__small/img/QvNONygbLI9vYc6JOZt0gBg6tLM=/fit-in/200x150/filters:strip_icc()/pic8585625.jpg",
+    "link": "https://boardgamegeek.com/thing/434507",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2025",
+    "playingTime": "90",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "90",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "7.99307",
+    "averageWeight": "3.5",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "End Game Bonuses",
+      "Market",
+      "Multi-Use Cards",
+      "Network and Route Building",
+      "Point to Point Movement",
+      "Rondel",
+      "Solo / Solitaire Game",
+      "Variable Player Powers",
+      "Variable Set-up"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Economic",
+      "Farming"
+    ],
+    "designers": [
+      "Dani Garcia"
+    ],
+    "videoLink": null
+  }
+}

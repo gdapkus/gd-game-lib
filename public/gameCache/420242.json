@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:05:56.282Z",
+  "timestamp": "2026-12-21T20:00:10.984Z",
   "gameDetails": {
     "id": "420242",
     "name": "VIVO",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "7.15589",
-    "averageWeight": "1.3913",
-    "boardGameRank": "4031",
+    "averageRating": "7.13998",
+    "averageWeight": "1.3704",
+    "boardGameRank": "3318",
     "mechanics": [
       "Trick-taking"
     ],

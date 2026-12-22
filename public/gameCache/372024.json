@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-21T20:37:59.295Z",
+  "gameDetails": {
+    "id": "372024",
+    "name": "Paleo: The Hornets",
+    "type": "boardgameexpansion",
+    "description": "We have learned how useful bees and their honey can be. But now, some hornets have settled nearby. And they seem to be anything but friendly.\n\nThis module can only be played together with Paleo. If you combine it with easy modules, the hornets are no big threat. Combined with harder modules, they can push you to your limits.\n\n",
+    "image": "https://cf.geekdo-images.com/RbDNu_NJCyO0Y0ncMkskYA__original/img/ZxSDAatC40S5qHnKUSZ_qd17t4M=/0x0/filters:format(png)/pic7828068.png",
+    "thumbnail": "https://cf.geekdo-images.com/RbDNu_NJCyO0Y0ncMkskYA__small/img/IzOTIAfVKLPbq7JozjZgVdxrw2c=/fit-in/200x150/filters:strip_icc()/pic7828068.png",
+    "link": "https://boardgamegeek.com/thing/372024",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2022",
+    "playingTime": "60",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "60",
+    "bestAtCount": [
+      1,
+      2
+    ],
+    "averageRating": "7.85607",
+    "averageWeight": "2.8333",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Action / Event",
+      "Cooperative Game",
+      "Memory",
+      "Scenario / Mission / Campaign Game",
+      "Simultaneous Action Selection",
+      "Variable Set-up"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Animals",
+      "Card Game",
+      "Exploration",
+      "Prehistoric"
+    ],
+    "designers": [
+      "Peter Rustemeyer"
+    ],
+    "videoLink": null
+  }
+}

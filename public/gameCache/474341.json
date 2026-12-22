@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-12-21T20:25:23.486Z",
+  "gameDetails": {
+    "id": "474341",
+    "name": "Sell Me a Sasquatch",
+    "type": "boardgame",
+    "description": "Designed with NPR&rsquo;s Planet Money, this game turns economic strategy into fast, competitive fun. Each turn one player will be the Buyer. Everyone else will offer them a deal by putting 2 cards from their hand face down and 1 face up The Buyer then decides which deal to take, hoping it&rsquo;s full of Creatures (which are good!) and not Nasties (which are bad!) It&rsquo;s all about timing, bluffing, and making deals that are just tempting enough. If the Buyer doesn&rsquo;t take your deal you keep it, which can be amazing or devastating Perfect for: Fans of Planet Money and players who like quick, strategic games with high replayability.\n\nCREATED WITH NPR&rsquo;S PLANET MONEY: Experience economic strategy like never before! Designed in collaboration with the experts at NPR&rsquo;s Planet Money, this game transforms complex market dynamics into a fast, competitive, and hilariously high-stakes card game.\n\nMASTER THE ART OF THE DEAL: Step into the shoes of a Buyer or a Seller in a battle of wits. Each turn, Sellers offer a three-card deal (2 face down, 1 face up). As the Buyer, you must decide which deal to accept, hoping it&rsquo;s packed with valuable Creatures and not points-docking Nasties!\n\nBLUFF, BRIBE, AND BARGAIN: It&rsquo;s all about timing and temptation. Can you bluff your way into selling a hand full of \"Nasties,\" or will you tempt the Buyer with your best \"Creatures\"? If the Buyer rejects your deal, you&rsquo;re forced to keep it yourself&mdash;which could be a total windfall or a devastating loss.\n\nQUICK STRATEGY & HIGH REPLAYABILITY: Perfect for fans of finance, strategy, and social deduction. With fast rounds and deep tactical layers, Sell Me A Sasquatch is the ultimate \"filler\" game for game nights, providing endless variety and \"one more round\" addictive gameplay.\n\n",
+    "image": "https://cf.geekdo-images.com/wwF48hikgWgkOHUbwhYQkw__original/img/4bVx-E-alT6iq4r2M96D_48bnfQ=/0x0/filters:format(jpeg)/pic9743463.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/wwF48hikgWgkOHUbwhYQkw__small/img/GQ3fXCDAkOwfFFasILgsrUGM05k=/fit-in/200x150/filters:strip_icc()/pic9743463.jpg",
+    "link": "https://boardgamegeek.com/thing/474341",
+    "minPlayers": "2",
+    "maxPlayers": "6",
+    "yearPublished": "2026",
+    "playingTime": "20",
+    "minPlayingTime": "20",
+    "maxPlayingTime": "20",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "6.97359",
+    "averageWeight": "1.3333",
+    "boardGameRank": "20423",
+    "mechanics": [
+      "Auction: English",
+      "Betting and Bluffing",
+      "Bids As Wagers",
+      "Negotiation",
+      "Roles with Asymmetric Information"
+    ],
+    "categories": [
+      "Bluffing",
+      "Card Game",
+      "Economic",
+      "Fantasy",
+      "Humor"
+    ],
+    "designers": [
+      "Ian Clayman",
+      "Elan Lee"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=1RNEaSfZVhE"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-15T17:44:57.702Z",
+  "timestamp": "2026-12-21T20:33:35.199Z",
   "games": [
     {
       "id": "293653",
@@ -6608,7 +6608,7 @@
       "name": "Ticket to Ride",
       "image": "https://cf.geekdo-images.com/kdWYkW-7AqG63HhqPL6ekA__original/img/rWF8r4JXXCQQ7QhiWHhmT-rQ3Pc=/0x0/filters:format(jpeg)/pic8937637.jpg",
       "thumbnail": "https://cf.geekdo-images.com/kdWYkW-7AqG63HhqPL6ekA__small/img/5G46jv8MFh_BfX67iMSouTMhKxc=/fit-in/200x150/filters:strip_icc()/pic8937637.jpg",
-      "lastmodified": "2009-09-18 16:19:20",
+      "lastmodified": "2026-12-04 14:49:38",
       "numplays": "1",
       "status": {
         "own": false,
@@ -6622,8 +6622,8 @@
         "preordered": false
       },
       "postdate": "2009-05-17 18:51:36",
-      "rating": 5,
-      "ratingTimestamp": "2009-09-18 16:19:20"
+      "rating": 7,
+      "ratingTimestamp": "2026-12-04 14:49:38"
     },
     {
       "id": "343433",

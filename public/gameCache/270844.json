@@ -1,1 +1,43 @@
-{"timestamp":"2024-11-13T00:21:04.393Z","gameDetails":{"id":"270844","name":"Imperial Settlers: Empires of the North","type":"boardgame","description":"Imperial Settlers: Empires of the North is a new, standalone card game in the established Imperial Settlers universe, with players heading to the far north where three different factions live: Scotsmen, Inuits, and Vikings. Take on the role of leader, and make your faction into the best empire in the world!&#10;&#10;Choosing the faction is only the first step, though, as each faction can be played using one of the two separate and unique decks. Yes, in the base game, players will find six pre-constructed decks ready to use straight out of the box. Each one offers a completely different gameplay style!&#10;&#10;Develop your economy, deflect your opponent, and fight for dominance in the north. Learn new mechanisms, and experience a unique style of Imperial Settlers. Will you be able to create the most successful civilization in Imperial Settlers: Empires of the North?&#10;&#10;","image":"https://cf.geekdo-images.com/w6HMeWkxsTJM6zC8oxwUfQ__original/img/HTrXseY1Z66BC8QkdFgL2XUnA4A=/0x0/filters:format(jpeg)/pic4543694.jpg","thumbnail":"https://cf.geekdo-images.com/w6HMeWkxsTJM6zC8oxwUfQ__thumb/img/g1qP3Gm2krXidqUYAJCS-xZVz0I=/fit-in/200x150/filters:strip_icc()/pic4543694.jpg","link":"https://boardgamegeek.com/thing/270844","minPlayers":"1","maxPlayers":"4","yearPublished":"2019","playingTime":"90","minPlayingTime":"45","maxPlayingTime":"90","bestAtCount":[2],"averageRating":"7.4148","averageWeight":"2.7959","boardGameRank":"518","mechanics":["Hand Management","Take That","Variable Player Powers","Worker Placement"],"categories":["Ancient","Card Game","City Building","Civilization","Exploration","Nautical"],"designers":["Joanna Kijanka","Ignacy Trzewiczek"]}}
+{
+  "timestamp": "2026-12-21T20:49:02.047Z",
+  "gameDetails": {
+    "id": "270844",
+    "name": "Imperial Settlers: Empires of the North",
+    "type": "boardgame",
+    "description": "Imperial Settlers: Empires of the North is a standalone card game in the established Imperial Settlers universe, with players heading to the far north where three groups live: Scotsmen, Inuits, and Vikings. Take on the role of leader, and make your faction into the best empire in the world!\n\nPlayers will find six pre-constructed Clan (two for each faction) decks ready to use straight out of the box. Each Clan has a different take on the game with focus on different mechanics, and varied play difficulty between 1-10.\n\nThe game plays out over a series of rounds, during which players explore new lands, construct buildings, trade resources, and sail to new lands with the aim of either conquering, or pillaging to gain more goods! Each action draws the clans closer to becoming the greatest empire!  The game is played in rounds of 4 phases: Lookout, Action, Expedition, and Cleanup. The game continues until a player reaches or passes the 25 Victory points space on the scoreboard during the Action phase. Once that happens, the final round is triggered and the game will end at the end of the current round.\n\nDevelop your economy, deflect your opponent, and fight for dominance in the north. Learn new mechanisms, and experience a unique style of Imperial Settlers. Will you be able to create the most successful civilization in Imperial Settlers: Empires of the North?\n\n",
+    "image": "https://cf.geekdo-images.com/w6HMeWkxsTJM6zC8oxwUfQ__original/img/HTrXseY1Z66BC8QkdFgL2XUnA4A=/0x0/filters:format(jpeg)/pic4543694.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/w6HMeWkxsTJM6zC8oxwUfQ__small/img/g1qP3Gm2krXidqUYAJCS-xZVz0I=/fit-in/200x150/filters:strip_icc()/pic4543694.jpg",
+    "link": "https://boardgamegeek.com/thing/270844",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2019",
+    "playingTime": "90",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "90",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "7.36766",
+    "averageWeight": "2.8122",
+    "boardGameRank": "613",
+    "mechanics": [
+      "Hand Management",
+      "Take That",
+      "Variable Player Powers",
+      "Worker Placement"
+    ],
+    "categories": [
+      "Ancient",
+      "Card Game",
+      "City Building",
+      "Civilization",
+      "Exploration",
+      "Nautical"
+    ],
+    "designers": [
+      "Joanna Kijanka",
+      "Ignacy Trzewiczek"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=F6ZItLvQahk"
+  }
+}

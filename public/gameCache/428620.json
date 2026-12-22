@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-21T20:37:37.681Z",
+  "gameDetails": {
+    "id": "428620",
+    "name": "The Lord of the Rings: Duel for Middle-earth – The Shire Promo Tile",
+    "type": "boardgameexpansion",
+    "description": "The Shire - Play a visible card, from the current chapter, to your play area, whether it&rsquo;s available or not.\nUnlike other Landmarks, do not place a Fortress on the central board.\n\n",
+    "image": "https://cf.geekdo-images.com/CRNkPR2wqrHEpotB3vLtjQ__original/img/axHtAMNF0O8OPwM1RgAoR_tMle4=/0x0/filters:format(png)/pic8448726.png",
+    "thumbnail": "https://cf.geekdo-images.com/CRNkPR2wqrHEpotB3vLtjQ__small/img/scur5f9x8lrVM11cKIUgyykk-wk=/fit-in/200x150/filters:strip_icc()/pic8448726.png",
+    "link": "https://boardgamegeek.com/thing/428620",
+    "minPlayers": "2",
+    "maxPlayers": "2",
+    "yearPublished": "2024",
+    "playingTime": "45",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "45",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "7.08533",
+    "averageWeight": "1.6",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [],
+    "categories": [
+      "Expansion for Base-game",
+      "Card Game",
+      "Fantasy",
+      "Novel-based"
+    ],
+    "designers": [
+      "Antoine Bauza",
+      "Bruno Cathala"
+    ],
+    "videoLink": null
+  }
+}

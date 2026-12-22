@@ -1,1 +1,43 @@
-{"timestamp":"2024-11-12T23:51:36.766Z","gameDetails":{"id":"17710","name":"Conquest of the Empire","type":"boardgame","description":"This game is a remake of the 1984 classic that was part of Milton Bradley&#039;s Gamemaster Series.  In this game you are one of many Roman generals vying for power in Imperial Rome, employing legions, cavalry, and catapults to reach your objectives.&#10;&#10;This version of the game has two sets of rules, one set similar to the original version (except that it has fixed the broken catapult rules) and a new set of rules based on Martin Wallace&#039;s Struggle of Empires.&#10;&#10;Re-implements:&#10;&#10;    Milton Bradley&#039;s Conquest of the Empire (1984)&#10;&#10;&#10;","image":"https://cf.geekdo-images.com/I5jT92CYGIA6MuoROrsTIA__original/img/TKIdLtb6XYkods_c_0nztnSGJRM=/0x0/filters:format(jpeg)/pic69369.jpg","thumbnail":"https://cf.geekdo-images.com/I5jT92CYGIA6MuoROrsTIA__thumb/img/0iBc_Ta9KO3q8F8C0ox3fm3hZfY=/fit-in/200x150/filters:strip_icc()/pic69369.jpg","link":"https://boardgamegeek.com/thing/17710","minPlayers":"2","maxPlayers":"6","yearPublished":"2005","playingTime":"240","minPlayingTime":"180","maxPlayingTime":"240","bestAtCount":[4,6],"averageRating":"6.72139","averageWeight":"3.068","boardGameRank":"2202","mechanics":["Area Majority / Influence","Area Movement","Dice Rolling"],"categories":["Ancient","Fighting","Political","Territory Building","Wargame"],"designers":["Glenn Drover","Larry Harris, Jr.","Martin Wallace"]}}
+{
+  "timestamp": "2026-07-20T03:49:39.940Z",
+  "gameDetails": {
+    "id": "17710",
+    "name": "Conquest of the Empire",
+    "type": "boardgame",
+    "description": "This game is a remake of the 1984 classic that was part of Milton Bradley's Gamemaster Series.  In this game you are one of many Roman generals vying for power in Imperial Rome, employing legions, cavalry, and catapults to reach your objectives.\n\nThis version of the game has two sets of rules, one set similar to the original version (except that it has fixed the broken catapult rules) and a new set of rules based on Martin Wallace's Struggle of Empires.\n\nRe-implements:\n\n    Milton Bradley's Conquest of the Empire (1984)\n\n\n",
+    "image": "https://cf.geekdo-images.com/I5jT92CYGIA6MuoROrsTIA__original/img/TKIdLtb6XYkods_c_0nztnSGJRM=/0x0/filters:format(jpeg)/pic69369.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/I5jT92CYGIA6MuoROrsTIA__small/img/0iBc_Ta9KO3q8F8C0ox3fm3hZfY=/fit-in/200x150/filters:strip_icc()/pic69369.jpg",
+    "link": "https://boardgamegeek.com/thing/17710",
+    "minPlayers": "2",
+    "maxPlayers": "6",
+    "yearPublished": "2005",
+    "playingTime": "240",
+    "minPlayingTime": "180",
+    "maxPlayingTime": "240",
+    "bestAtCount": [
+      4,
+      6
+    ],
+    "averageRating": "6.72266",
+    "averageWeight": "3.0652",
+    "boardGameRank": "2502",
+    "mechanics": [
+      "Area Majority / Influence",
+      "Area Movement",
+      "Dice Rolling"
+    ],
+    "categories": [
+      "Ancient",
+      "Fighting",
+      "Political",
+      "Territory Building",
+      "Wargame"
+    ],
+    "designers": [
+      "Glenn Drover",
+      "Larry Harris, Jr.",
+      "Martin Wallace"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=gDAGdlBFetg"
+  }
+}

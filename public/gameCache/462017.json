@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-21T19:55:15.004Z",
+  "gameDetails": {
+    "id": "462017",
+    "name": "Tea & Rum",
+    "type": "boardgame",
+    "description": "In Tea & Rum, strive for victory by serving the Crown or by becoming the greatest King of Pirates!\n\nWithin 5 rounds, upgrade your resources and carefully place and un-place your workers to fulfill your ambitions.\n\nWill you prove your allegiance to the Crown, or will you join the rebellion and rule the seas? Be careful to keep your intentions hidden: angering the Crown or the people could compromize your chances.\n\nAt the end of the game, only two players will win the game&hellip; and two will be defeated.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/J41TYH8NpVPsKhekB7IjKQ__original/img/ipMyPPIzcA8bS0amc2KDmFgZtC4=/0x0/filters:format(png)/pic9535155.png",
+    "thumbnail": "https://cf.geekdo-images.com/J41TYH8NpVPsKhekB7IjKQ__small/img/ocK37Pkmn8t0V9sXuu_XDN94q2g=/fit-in/200x150/filters:strip_icc()/pic9535155.png",
+    "link": "https://boardgamegeek.com/thing/462017",
+    "minPlayers": "2",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "7.63409",
+    "averageWeight": "2.9231",
+    "boardGameRank": "8275",
+    "mechanics": [
+      "Market",
+      "Variable Set-up",
+      "Worker Placement"
+    ],
+    "categories": [
+      "Pirates"
+    ],
+    "designers": [
+      "Fabien Gridel"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=91jvq_GX4BI"
+  }
+}

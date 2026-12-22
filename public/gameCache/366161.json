@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-18T00:14:01.240Z",
+  "timestamp": "2026-12-21T22:33:50.186Z",
   "gameDetails": {
     "id": "366161",
     "name": "Wingspan Asia",
@@ -9,7 +9,7 @@
     "thumbnail": "https://cf.geekdo-images.com/h1dRxq4lNMpuSUSGdgCmfA__small/img/hPsEFlgh0b_JhtQmsJQv3vmq814=/fit-in/200x150/filters:strip_icc()/pic7107431.jpg",
     "link": "https://boardgamegeek.com/thing/366161",
     "minPlayers": "1",
-    "maxPlayers": "2",
+    "maxPlayers": "7",
     "yearPublished": "2022",
     "playingTime": "70",
     "minPlayingTime": "40",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "8.21608",
-    "averageWeight": "2.6552",
-    "boardGameRank": "88",
+    "averageRating": "8.20432",
+    "averageWeight": "2.6375",
+    "boardGameRank": "89",
     "mechanics": [
       "Dice Rolling",
       "End Game Bonuses",

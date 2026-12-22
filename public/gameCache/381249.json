@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:10:51.396Z",
+  "timestamp": "2026-12-21T20:34:43.101Z",
   "gameDetails": {
     "id": "381249",
     "name": "Rebel Princess",
@@ -18,9 +18,9 @@
       4,
       5
     ],
-    "averageRating": "7.39308",
-    "averageWeight": "1.8588",
-    "boardGameRank": "1080",
+    "averageRating": "7.396",
+    "averageWeight": "1.8621",
+    "boardGameRank": "1004",
     "mechanics": [
       "Events",
       "Trick-taking",
@@ -35,6 +35,6 @@
       "Kevin Peláez",
       "Tirso Virgós"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=sWYYa0wVytE"
+    "videoLink": "https://www.youtube.com/watch?v=GYQdjRL6gTM"
   }
 }

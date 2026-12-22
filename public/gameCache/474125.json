@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-21T19:51:38.189Z",
+  "gameDetails": {
+    "id": "474125",
+    "name": "-60°",
+    "type": "boardgame",
+    "description": "At 11pm on the 23rd of September, 1971, all over a world very much like ours, people noticed a strange light in the sky.\n\nThree hours later, it struck somewhere in Antarctica.\n\nSeveral research teams just landed on the shores of Antarctica. Your objectives are clear: establish a highly efficient network of stations, scout the unforgiving landscape, reach the mysterious meteorite impact site and be the most successful research team to go down in the history books.\n\nCombine scarce resources with your technological expertise to gear up for expeditions and launch groundbreaking scientific projects. When temperatures drop far below freezing, through the storm-swept landscape, balancing risk and bravery will decide between triumph and disaster.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/vE_yzl-Hc3kJY7OnzX86QQ__original/img/L3FmtCu6NJgjf2tONJAkD3u9-Uc=/0x0/filters:format(png)/pic9678597.png",
+    "thumbnail": "https://cf.geekdo-images.com/vE_yzl-Hc3kJY7OnzX86QQ__small/img/50Xdxhvt_pUleMwXJ9V4xtIZCc4=/fit-in/200x150/filters:strip_icc()/pic9678597.png",
+    "link": "https://boardgamegeek.com/thing/474125",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "180",
+    "minPlayingTime": "120",
+    "maxPlayingTime": "180",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "7.66444",
+    "averageWeight": "3.8413",
+    "boardGameRank": "4224",
+    "mechanics": [
+      "Deck, Bag, and Pool Building",
+      "End Game Bonuses",
+      "Hand Management",
+      "Push Your Luck",
+      "Solo / Solitaire Game",
+      "Worker Placement"
+    ],
+    "categories": [
+      "Exploration"
+    ],
+    "designers": [
+      "Alexander Pfister",
+      "Peter Prinz"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=78z03c2dQM0"
+  }
+}

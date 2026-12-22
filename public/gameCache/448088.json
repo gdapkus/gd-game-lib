@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-21T20:25:28.779Z",
+  "gameDetails": {
+    "id": "448088",
+    "name": "Star Trek: Captain's Chair – Second Contact",
+    "type": "boardgameexpansion",
+    "description": "In Star Trek: Captain's Chair, you go head-to-head against an opponent, each stepping into the shoes of an iconic leader from across the history of the Star Trek galaxy. Command ships, crew, and away teams, while you manage resources and alliances!\n\nThis is an EXPANSION! It requires Star Trek Captain&rsquo;s Chair, Star Trek Captain&rsquo;s Chair &ndash; To Boldly Go, or Star Trek Captain's Chair &ndash; Resistance is Futile to play.\n\nStar Trek: Captain's Chair &ndash; Second Contact contains three new captains that can face off against those in the original game, against those in To Boldly Go, and against one another, but you'll need common cards from one of the base games. Two of the captains are Carol Freeman, Captain of the U.S.S. Cerritos, and Christopher Pike, Captain of the U.S.S. Enterprise, and you can also add Krulmuth-B as a starting location, opening a portal that crosses space and time!\n\n",
+    "image": "https://cf.geekdo-images.com/5jajRm03grvpX2GrJxARVQ__original/img/3Y2YFdDLCTosoHvT2YnZGRRmOu0=/0x0/filters:format(jpeg)/pic8931241.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/5jajRm03grvpX2GrJxARVQ__small/img/DlSvLIS_hU8ere0KKxmos7Iye5U=/fit-in/200x150/filters:strip_icc()/pic8931241.jpg",
+    "link": "https://boardgamegeek.com/thing/448088",
+    "minPlayers": "1",
+    "maxPlayers": "2",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      1,
+      2
+    ],
+    "averageRating": "9.04494",
+    "averageWeight": "4.1111",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Area Movement",
+      "Hand Management",
+      "Move Through Deck",
+      "Solo / Solitaire Game"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Card Game",
+      "Movies / TV / Radio theme",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "designers": [
+      "Nigel Buckle",
+      "Dávid Turczi",
+      "Adam Turczi"
+    ],
+    "videoLink": null
+  }
+}

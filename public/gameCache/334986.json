@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T22:45:32.391Z",
+  "timestamp": "2026-12-21T19:57:32.835Z",
   "gameDetails": {
     "id": "334986",
     "name": "Daybreak",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.66968",
-    "averageWeight": "2.8679",
-    "boardGameRank": "439",
+    "averageRating": "7.65836",
+    "averageWeight": "2.8841",
+    "boardGameRank": "415",
     "mechanics": [
       "Automatic Resource Growth",
       "Cooperative Game",
@@ -48,6 +48,6 @@
       "Matt Leacock",
       "Matteo Menapace"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=cndiLvSA-9g"
+    "videoLink": "https://www.youtube.com/watch?v=z8GH1j7-sg8"
   }
 }

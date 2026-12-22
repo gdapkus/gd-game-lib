@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-21T19:54:48.617Z",
+  "gameDetails": {
+    "id": "324711",
+    "name": "Schadenfreude",
+    "type": "boardgame",
+    "description": "Schadenfreude is a trick-taking game.  The game ends when any player has scored more than 40 points, and the winner is the closest to 40 without going over.\n\nThe card distribution includes some ranks of negative value. This is a \"must follow\" game, and does not include any trump suits.\n\nThe winner of a trick is the person who played the second highest card of the lead suit. That player collects their card and any cards which did not follow suit into a score pile.  However, a player can have at most one card of each rank in their score pile.  If they would collect a second, both cards are instead discarded.  At the end of a hand, a player scores an amount of points equal to the sum of the ranks of the cards they have collected.\n\n",
+    "image": "https://cf.geekdo-images.com/hNV_PutDSb6Sw6qIs0TYWg__original/img/fe-jgRBQzul0wXWXEgJAmb6h9ms=/0x0/filters:format(png)/pic9651404.png",
+    "thumbnail": "https://cf.geekdo-images.com/hNV_PutDSb6Sw6qIs0TYWg__small/img/Y4a5qk0sYS_etANKgYGFD7XHPnU=/fit-in/200x150/filters:strip_icc()/pic9651404.png",
+    "link": "https://boardgamegeek.com/thing/324711",
+    "minPlayers": "3",
+    "maxPlayers": "5",
+    "yearPublished": "2020",
+    "playingTime": "20",
+    "minPlayingTime": "15",
+    "maxPlayingTime": "20",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "7.61245",
+    "averageWeight": "1.7538",
+    "boardGameRank": "1035",
+    "mechanics": [
+      "Set Collection",
+      "Trick-taking"
+    ],
+    "categories": [
+      "Card Game"
+    ],
+    "designers": [
+      "ctr"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=phS4LTjToaE"
+  }
+}

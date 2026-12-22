@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-21T20:39:42.043Z",
+  "gameDetails": {
+    "id": "474947",
+    "name": "The White Castle: Bōeki",
+    "type": "boardgameexpansion",
+    "description": "At the docks of Himeji, the arrival of Portuguese merchant ships brings more opportunities for exchange and new ambitions for the clans. Only those who dominate trade and diplomacy will be able to overcome their rivals and become master of the court!\n\nTake The White Castle to the next level with Bōeki, compatible with both the base game and the Matcha expansion. The Bōeki expansion (base game needed to play) includes: 20 Privilege cards, 12 Daimyo Gift tiles, and 6 Passage of Time tiles.\n\nAmong the new features added in Bōeki are the 20 Privilege cards, which players can obtain as they advance along the Passage of Time track. These cards grant special bonuses that alter certain requirements, such as dice rolls or the cost of certain actions.\n\nAnother new feature is the Daimyo Gift tiles, which are taken at the beginning of the game during the initial card selection. These gifts offer objectives that are scored at the end of the game if the corresponding space on the time track has been reached. Ready to return to Himeji Castle and make your clan the most influential?\n\nThe Bōeki module is compatible with White Castle, with or without the Matcha expansion.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/eNGIg8msc2CKqmfTco9qgA__original/img/7MeMxjabg3u8EWJ1FNURhSuoi1E=/0x0/filters:format(png)/pic9693302.png",
+    "thumbnail": "https://cf.geekdo-images.com/eNGIg8msc2CKqmfTco9qgA__small/img/TiyjF5EcOjpVU-A0rK77o_czdCQ=/fit-in/200x150/filters:strip_icc()/pic9693302.png",
+    "link": "https://boardgamegeek.com/thing/474947",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "100",
+    "minPlayingTime": "80",
+    "maxPlayingTime": "100",
+    "bestAtCount": [
+      1,
+      4
+    ],
+    "averageRating": "8.14492",
+    "averageWeight": "3",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Variable Set-up"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Dice",
+      "Economic"
+    ],
+    "designers": [
+      "Isra C.",
+      "Shei S."
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=Q6ttbyYufzE"
+  }
+}

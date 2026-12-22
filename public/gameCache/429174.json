@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-21T20:39:08.997Z",
+  "gameDetails": {
+    "id": "429174",
+    "name": "Tameri: Maat Expansion Pack",
+    "type": "boardgameexpansion",
+    "description": "Add even more depth and variety to your games of Tameri with this expansion&rsquo;s three modules!\nThe set contains:\n-15 new Weather spheres in 6 new colors, each with a different effect.\n-7 Characters with unique powers to add an asymmetric element to your games.\n-27 Request of the Pharaoh cards to create shared objectives.\n\n",
+    "image": "https://cf.geekdo-images.com/DCrH4V1GLAdsjW_T5u6enA__original/img/ZUinJ_VQuhsPmXQiAdwHQ0ODZp4=/0x0/filters:format(png)/pic9568409.png",
+    "thumbnail": "https://cf.geekdo-images.com/DCrH4V1GLAdsjW_T5u6enA__small/img/K6YA_nBi2vGD9k95c27JlFAfhmc=/fit-in/200x150/filters:strip_icc()/pic9568409.png",
+    "link": "https://boardgamegeek.com/thing/429174",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2025",
+    "playingTime": "120",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "7.22",
+    "averageWeight": "3",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Contracts",
+      "Variable Player Powers",
+      "Variable Set-up"
+    ],
+    "categories": [
+      "Expansion for Base-game"
+    ],
+    "designers": [
+      "Tommaso Alisonno",
+      "P.S. Martensen"
+    ],
+    "videoLink": null
+  }
+}

@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-07-17T23:39:44.475Z",
+  "timestamp": "2026-12-21T20:25:44.871Z",
   "gameDetails": {
     "id": "391163",
     "name": "Forest Shuffle",
     "type": "boardgame",
-    "description": "In Forest Shuffle, players compete to gather the most valuable trees, then attract species to these trees, thus creating an ecologically balanced habitat for flora and fauna.\n\nTo start, each player has six cards in hand, with cards depicting either a particular type of tree or two forest dwellers (animal, plant, mushroom, etc.), with these latter cards being divided in half, whether vertically or horizontally, with one dweller in each card half.\n\nOn a turn, either draw two cards &mdash; whether face down from the deck or face up from the clearing &mdash; and add them to your hand, or play a card from your hand by paying the cost, then putting it into play.\n\nDuring set-up, three winter cards were placed into the bottom third of the deck. When the third winter card is drawn, the game ends immediately, then players tally their points based on the trees and dwellers in their forest. Whoever scores the most points wins.\n\nForest Shuffle is the first in a line of Lookout games sporting the Lookout Greenline label, produced on FSC certified paper and avoiding plastic completely.\n\n",
+    "description": "In Forest Shuffle, players compete to gather the most valuable trees, then attract species to these trees, thus creating an ecologically balanced habitat for flora and fauna.\n\nTo start, each player has six cards in hand, with cards depicting either a particular type of tree or two forest dwellers (animal, plant, mushroom, etc.), with these latter cards being divided in half, whether vertically or horizontally, with one dweller in each card half.\n\nOn a turn, either draw two cards &mdash; whether face down from the deck or face up from the clearing &mdash; and add them to your hand, or play a card from your hand by paying the cost, then putting it into play.\n\nDuring set-up, three winter cards were placed into the bottom third of the deck. When the third winter card is drawn, the game ends immediately, then players tally their points based on the trees and dwellers in their forest. Whoever scores the most points wins.\n\nManufactured from FSC-certified material.\n\n",
     "image": "https://cf.geekdo-images.com/08bC8NviSTNc4Zvur4pueA__original/img/GcBtTHjdPXagHE-IOCpQ0he6rN4=/0x0/filters:format(jpeg)/pic7578350.jpg",
     "thumbnail": "https://cf.geekdo-images.com/08bC8NviSTNc4Zvur4pueA__small/img/Xq8TNBmMl3Z7DoynvbUXchFAztc=/fit-in/200x150/filters:strip_icc()/pic7578350.jpg",
     "link": "https://boardgamegeek.com/thing/391163",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.72776",
-    "averageWeight": "2.2169",
-    "boardGameRank": "151",
+    "averageRating": "7.72896",
+    "averageWeight": "2.2248",
+    "boardGameRank": "149",
     "mechanics": [
       "End Game Bonuses",
       "Hand Management",

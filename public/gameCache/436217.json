@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-21T19:53:50.460Z",
+  "gameDetails": {
+    "id": "436217",
+    "name": "The Lord of the Rings: Fate of the Fellowship",
+    "type": "boardgame",
+    "description": "As members of The Fellowship and the allies who rise to aid them, you must embark on a journey that may either save or doom Middle-earth. Navigate a world beset by shadow, where every choice forges a new path. The threads of destiny weave together, and the fate of The Free Peoples lies in your valor, friendship, and resolve. Will the One Ring be cast into the fire, or will the bearer be lost to despair?\n\nThe Lord of the Rings: Fate of the Fellowship is a co-operative game in which each player controls two characters, lending their unique abilities to protect Frodo, battle enemies in pivotal locations, and evade the menacing Nazg&ucirc;l and Sauron's searching Eye.\n\nEach playthrough presents new challenges with 24 different objectives, 14 events, and 13 playable characters. The game is won if the group destroys the One Ring before Frodo loses all hope.\n\nA solo adventure is included.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/scw36iBIad7l-rGzxPGcGg__original/img/JZKAg-ETtE7z3YbgSMPd242rCqE=/0x0/filters:format(png)/pic8662670.png",
+    "thumbnail": "https://cf.geekdo-images.com/scw36iBIad7l-rGzxPGcGg__small/img/dyMBa6SBkPwpWfA4FINqbX8RNDQ=/fit-in/200x150/filters:strip_icc()/pic8662670.png",
+    "link": "https://boardgamegeek.com/thing/436217",
+    "minPlayers": "1",
+    "maxPlayers": "5",
+    "yearPublished": "2025",
+    "playingTime": "150",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "150",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "8.33982",
+    "averageWeight": "3.1115",
+    "boardGameRank": "43",
+    "mechanics": [
+      "Action Points",
+      "Cooperative Game",
+      "Dice Rolling",
+      "Hand Management",
+      "Set Collection",
+      "Solo / Solitaire Game",
+      "Tags",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Fantasy",
+      "Novel-based"
+    ],
+    "designers": [
+      "Matt Leacock"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=OhCfFQVlT7M"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-21T19:53:55.742Z",
+  "gameDetails": {
+    "id": "458770",
+    "name": "Minikin City",
+    "type": "boardgame",
+    "description": "Minikin City is a strategic game where every card you play has a double meaning. Colors and values give you rewards each round, while icons and effects give you points at the end, but only if you fill the card with Minikins!\n\nReward cards at the center determine the best color for each round. The cards played in that round determine the players' ranking.\n\nChoose to play a card with a high value in the best color to get the most powerful reward, or play a card with an effect you like... or both!\n\nMany effects on the cards and rewards at the center give you Minikins that you can place on your cards. At the end of the game, only the cards that you have filled with the required number of Minikins will activate their scoring effect.\nCreate your cute city in this clever&nbsp;card&nbsp;game!\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/GSKRVWnk0rkwVWOUkS_wVQ__original/img/_uJEkrHlp5zI7MBtq4MC3way_Zg=/0x0/filters:format(png)/pic9249977.png",
+    "thumbnail": "https://cf.geekdo-images.com/GSKRVWnk0rkwVWOUkS_wVQ__small/img/jpjEOh96txlaLtrRyewJ46_asJI=/fit-in/200x150/filters:strip_icc()/pic9249977.png",
+    "link": "https://boardgamegeek.com/thing/458770",
+    "minPlayers": "2",
+    "maxPlayers": "5",
+    "yearPublished": "2026",
+    "playingTime": "30",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "30",
+    "bestAtCount": [
+      3,
+      4
+    ],
+    "averageRating": "7.18166",
+    "averageWeight": "1.7826",
+    "boardGameRank": "4230",
+    "mechanics": [
+      "Trick-taking"
+    ],
+    "categories": [
+      "Card Game",
+      "City Building"
+    ],
+    "designers": [
+      "Simone Luciani",
+      "Matthieu Verdier"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=E7YvNfzZ-X4"
+  }
+}

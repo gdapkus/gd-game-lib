@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-21T20:38:04.620Z",
+  "gameDetails": {
+    "id": "323392",
+    "name": "Paleo: The Terror Birds",
+    "type": "boardgameexpansion",
+    "description": "Text says:\n\"You discover a new territory and find some strange big eggs. Your mission is to find these eggs before the birds hatch and cause unsuspected mischief\"\n\n",
+    "image": "https://cf.geekdo-images.com/NqIrL2CxPkUlBUiTZYxBeg__original/img/DfiF9rfcjoIoSJb-R67ZDiUYAGE=/0x0/filters:format(png)/pic7454903.png",
+    "thumbnail": "https://cf.geekdo-images.com/NqIrL2CxPkUlBUiTZYxBeg__small/img/JQBn11RBAY9A00UROIxurCQREPw=/fit-in/200x150/filters:strip_icc()/pic7454903.png",
+    "link": "https://boardgamegeek.com/thing/323392",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2020",
+    "playingTime": "60",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "60",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "7.75953",
+    "averageWeight": "2.7143",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Cooperative Game"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Animals",
+      "Card Game",
+      "Exploration",
+      "Prehistoric"
+    ],
+    "designers": [
+      "Peter Rustemeyer"
+    ],
+    "videoLink": null
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-18T00:13:55.800Z",
+  "timestamp": "2026-12-21T22:33:44.817Z",
   "gameDetails": {
     "id": "355483",
     "name": "Wandering Towers",
@@ -18,9 +18,9 @@
       4,
       5
     ],
-    "averageRating": "7.32365",
-    "averageWeight": "1.5959",
-    "boardGameRank": "719",
+    "averageRating": "7.3235",
+    "averageWeight": "1.5974",
+    "boardGameRank": "690",
     "mechanics": [
       "Hand Management",
       "Memory",
@@ -38,6 +38,6 @@
       "Michael Kiesling",
       "Wolfgang Kramer"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=9tOegMpJD6Y"
+    "videoLink": "https://www.youtube.com/watch?v=VX7UE1gsUbE"
   }
 }

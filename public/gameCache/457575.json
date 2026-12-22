@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-12-21T20:36:22.192Z",
+  "gameDetails": {
+    "id": "457575",
+    "name": "7th Seal",
+    "type": "boardgame",
+    "description": "7th Seal is a solo dice management boss battle-style game in which you will face the judgement of the end times. Your goal is to open the seals of a scroll and face the wrath of a supreme being who has unleashed an avalanche of furious beasts and demons that will attempt to wipe out humanity. Use your dice wisely and prove that you can convince the great maker to give humanity another chance.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/Tzp8TcoItzWAVboqcUVsOQ__original/img/QIFesC7Q-vQ5FFIhaBHQ7jZQRD0=/0x0/filters:format(jpeg)/pic9434134.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/Tzp8TcoItzWAVboqcUVsOQ__small/img/RiaagnZj3L27X5Y1TZp-GavNl5U=/fit-in/200x150/filters:strip_icc()/pic9434134.jpg",
+    "link": "https://boardgamegeek.com/thing/457575",
+    "minPlayers": "1",
+    "maxPlayers": "1",
+    "yearPublished": "2026",
+    "playingTime": "70",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "70",
+    "bestAtCount": [
+      1
+    ],
+    "averageRating": "7.35299",
+    "averageWeight": "2.4286",
+    "boardGameRank": "8766",
+    "mechanics": [
+      "Dice Rolling",
+      "Solo / Solitaire Game",
+      "Variable Set-up"
+    ],
+    "categories": [],
+    "designers": [
+      "Julio Falagán"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=NNrVumek7OE"
+  }
+}

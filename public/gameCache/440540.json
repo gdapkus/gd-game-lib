@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:06:39.914Z",
+  "timestamp": "2026-12-21T20:00:47.815Z",
   "gameDetails": {
     "id": "440540",
     "name": "Take Time",
@@ -18,9 +18,9 @@
       3,
       4
     ],
-    "averageRating": "7.7377",
-    "averageWeight": "1.7714",
-    "boardGameRank": "607",
+    "averageRating": "7.71521",
+    "averageWeight": "1.7857",
+    "boardGameRank": "472",
     "mechanics": [
       "Communication Limits",
       "Cooperative Game",
@@ -35,6 +35,6 @@
       "Alexi Piovesan",
       "Julien Prothière"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=pMHwAhANzgk"
+    "videoLink": "https://www.youtube.com/watch?v=NaTyYAZoheE"
   }
 }

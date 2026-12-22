@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-21T20:36:32.920Z",
+  "gameDetails": {
+    "id": "255262",
+    "name": "Agricola: Special Edition – All Creatures Big and Small",
+    "type": "boardgame",
+    "description": "Agricola: All Creatures Big and Small &ndash; The Big Box contains the Agricola: All Creatures Big and Small base game and everything from the two previously released expansions.\n\nIn the game, the players are animal farmers and want to extend their farms to hoard as many animals as possible on their pastures and in their stables. The 62 buildings from the base game and the two expansions provide unlimited strategies for each gaming round.\n\n",
+    "image": "https://cf.geekdo-images.com/5RE_3i7WzmfGPk_D_EZEYQ__original/img/qh9MGekoRCfmqApIoYl19QXBmWw=/0x0/filters:format(jpeg)/pic8922658.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/5RE_3i7WzmfGPk_D_EZEYQ__small/img/avSeE6FvtWTdpaP986Tc0BRb-oI=/fit-in/200x150/filters:strip_icc()/pic8922658.jpg",
+    "link": "https://boardgamegeek.com/thing/255262",
+    "minPlayers": "2",
+    "maxPlayers": "2",
+    "yearPublished": "2018",
+    "playingTime": "30",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "30",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "7.62167",
+    "averageWeight": "2.3377",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Automatic Resource Growth",
+      "Enclosure",
+      "Increase Value of Unchosen Resources",
+      "Tile Placement",
+      "Turn Order: Claim Action",
+      "Worker Placement"
+    ],
+    "categories": [
+      "Animals",
+      "Farming"
+    ],
+    "designers": [
+      "Uwe Rosenberg"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=ZMSmwDegH84"
+  }
+}

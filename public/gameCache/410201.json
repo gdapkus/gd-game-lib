@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:41:07.007Z",
+  "timestamp": "2026-12-21T20:25:50.113Z",
   "gameDetails": {
     "id": "410201",
     "name": "Wyrmspan",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.94673",
-    "averageWeight": "2.827",
-    "boardGameRank": "124",
+    "averageRating": "7.93103",
+    "averageWeight": "2.833",
+    "boardGameRank": "125",
     "mechanics": [
       "End Game Bonuses",
       "Hand Management",

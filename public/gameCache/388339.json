@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:05:18.044Z",
+  "timestamp": "2026-12-21T19:59:49.810Z",
   "gameDetails": {
     "id": "388339",
     "name": "Planta Nubo",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.20414",
-    "averageWeight": "3.9211",
-    "boardGameRank": "3030",
+    "averageRating": "7.1963",
+    "averageWeight": "3.9359",
+    "boardGameRank": "3010",
     "mechanics": [
       "Action Drafting",
       "Contracts",
@@ -37,6 +37,6 @@
       "Andreas Odendahl",
       "Uwe Rosenberg"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=1zkXKA8MVKo"
+    "videoLink": "https://www.youtube.com/watch?v=eb4KkV2QyzI"
   }
 }

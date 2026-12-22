@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T01:58:43.414Z",
+  "timestamp": "2026-12-21T19:59:28.599Z",
   "gameDetails": {
     "id": "378477",
     "name": "Awkward Guests 2: The Berwick Cases",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.73952",
-    "averageWeight": "2.2727",
-    "boardGameRank": "3801",
+    "averageRating": "7.69128",
+    "averageWeight": "2.3333",
+    "boardGameRank": "3751",
     "mechanics": [
       "Deduction",
       "Dice Rolling",
@@ -36,6 +36,6 @@
       "Ron Gonzalo García",
       "Paz Navarro Moreno"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=1aq3Ya5DVQk"
+    "videoLink": "https://www.youtube.com/watch?v=Ic2fK3XwvgY"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-11-26T20:28:20.110Z",
+  "timestamp": "2026-12-21T19:56:03.123Z",
   "gameDetails": {
     "id": "443195",
     "name": "Haunted Mouse",
@@ -14,10 +14,13 @@
     "playingTime": "45",
     "minPlayingTime": "20",
     "maxPlayingTime": "45",
-    "bestAtCount": null,
-    "averageRating": "7.26786",
-    "averageWeight": "0",
-    "boardGameRank": "Not Ranked",
+    "bestAtCount": [
+      3,
+      4
+    ],
+    "averageRating": "6.79951",
+    "averageWeight": "1.5714",
+    "boardGameRank": "8380",
     "mechanics": [
       "Hand Management",
       "Ladder Climbing"
@@ -29,6 +32,7 @@
     ],
     "designers": [
       "Jonathan Cox"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=jeYycf5aqZc"
   }
 }

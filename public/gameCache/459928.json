@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-07-15T16:47:29.283Z",
+  "timestamp": "2026-12-21T19:56:24.137Z",
   "gameDetails": {
     "id": "459928",
     "name": "Dungeon Crawler Carl: Unstoppable",
     "type": "boardgame",
-    "description": "Don&rsquo;t have a full party? No problem.\n\nDungeon Crawler Carl Unstoppable is a solo or 2-player co-op card-crafting deck-builder set in the World Dungeon. You&rsquo;ll battle against neighborhood, borough, and city bosses while gearing up and leveling your chosen hero to survive and reach the next floor. Play solo or bring along your own Princess Donut for a co-op run!\n\nKey Features:\n\nSolo or 2-player deck-building adventure based on John D. Clair&rsquo;s acclaimed Unstoppable system.\nCard-crafting mechanic allows you to upgrade abilities and equipment as you play.\nManage risk as upgrading your abilities and equipment also causes the boss to grow in power.\nLuciano Fleitas Returns for Artwork:\nWe&rsquo;re thrilled to confirm that Luciano Fleitas, the long-time artist for the Dungeon Crawler Carl series, is returning to illustrate for both games!\n\n",
-    "image": "https://cf.geekdo-images.com/MwwGAhHyHbuEWVg0z-aHGQ__original/img/x0g1M6ogz-dv3BkSfD0Z9uIaf1k=/0x0/filters:format(png)/pic9504120.png",
-    "thumbnail": "https://cf.geekdo-images.com/MwwGAhHyHbuEWVg0z-aHGQ__small/img/j-7vhBfJTFyiXwKQvduoCvZbhAc=/fit-in/200x150/filters:strip_icc()/pic9504120.png",
+    "description": "Don&rsquo;t have a full party? No problem.\n\nThis version of Unstoppable is set in the 18-floor World Dungeon of the Dungeon Crawler Carl novel. Fight your way through mobs and bosses as Carl or Princess Donut! Play solo or bring along a friend for a co-op crawl! You&rsquo;ll battle against neighborhood, borough, and city bosses while gearing up and leveling your chosen hero to survive and reach the next floor.\n\nKey Features:\n\nSolo or 2-player deck-building adventure based on Unstoppable system.\nCard-crafting mechanic allows you to upgrade abilities and equipment as you play.\nManage risk as upgrading your abilities and equipment also causes the boss to grow in power.\n\n",
+    "image": "https://cf.geekdo-images.com/Fmffs0284FvbRRM-2VqZdQ__original/img/F167k__u2bTtpIhM6Ka_thzL33o=/0x0/filters:format(png)/pic9745791.png",
+    "thumbnail": "https://cf.geekdo-images.com/Fmffs0284FvbRRM-2VqZdQ__small/img/QSa2JnhFDFEXEOaNKDZnotTSxW4=/fit-in/200x150/filters:strip_icc()/pic9745791.png",
     "link": "https://boardgamegeek.com/thing/459928",
     "minPlayers": "1",
     "maxPlayers": "2",
@@ -17,19 +17,23 @@
     "bestAtCount": [
       1
     ],
-    "averageRating": "7.92308",
-    "averageWeight": "2.5",
-    "boardGameRank": "Not Ranked",
+    "averageRating": "8.7566",
+    "averageWeight": "3.2188",
+    "boardGameRank": "2673",
     "mechanics": [
       "Cooperative Game",
       "Deck, Bag, and Pool Building",
       "Solo / Solitaire Game"
     ],
     "categories": [
+      "Card Game",
+      "Exploration",
+      "Fighting",
       "Novel-based"
     ],
     "designers": [
       "John D. Clair"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=U8eWfM-hB7w"
   }
 }

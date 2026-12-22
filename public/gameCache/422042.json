@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:06:50.731Z",
+  "timestamp": "2026-12-21T20:00:58.356Z",
   "gameDetails": {
     "id": "422042",
     "name": "Tea Garden",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.56403",
-    "averageWeight": "3.0909",
-    "boardGameRank": "1663",
+    "averageRating": "7.53957",
+    "averageWeight": "3.0855",
+    "boardGameRank": "1541",
     "mechanics": [
       "Automatic Resource Growth",
       "Deck, Bag, and Pool Building",

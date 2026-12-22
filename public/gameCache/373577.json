@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:10:35.125Z",
+  "timestamp": "2026-12-21T20:34:37.741Z",
   "gameDetails": {
     "id": "373577",
     "name": "Forage: A 9 card solitaire game",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       1
     ],
-    "averageRating": "7.1734",
-    "averageWeight": "1.2941",
-    "boardGameRank": "3488",
+    "averageRating": "7.19135",
+    "averageWeight": "1.3243",
+    "boardGameRank": "3373",
     "mechanics": [
       "Melding and Splaying",
       "Pattern Building",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:07:39.971Z",
+  "timestamp": "2026-12-21T20:01:45.724Z",
   "gameDetails": {
     "id": "368463",
     "name": "Rebuilding Seattle",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.48068",
+    "averageRating": "7.45179",
     "averageWeight": "2.3333",
-    "boardGameRank": "4130",
+    "boardGameRank": "4244",
     "mechanics": [
       "Grid Coverage",
       "Income",

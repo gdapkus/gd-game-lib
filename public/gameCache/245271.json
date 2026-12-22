@@ -1,1 +1,51 @@
-{"timestamp":"2024-11-13T00:12:28.939Z","gameDetails":{"id":"245271","name":"Forbidden Sky","type":"boardgame","description":"Soar to dizzying heights in the electrifying cooperative adventure. Work as a team to explore a mysterious platform that floats at the center of a savage storm. Connect a circuit of cables to launch a secret rocket &mdash; all before you are struck by lightning or blown off to the depths below. It's a high-wire act that will test your team's capacity for courage and cooperation. One false step and you all could be grounded&hellip;permanently!&#10;&#10;This latest installment in the Forbidden... game series takes you to new heights with several novel challenges, including collectively planning a terrain using only limited information and constructing a real electrical circuit.&#10;&#10;","image":"https://cf.geekdo-images.com/DkKz70oUiLhhGLSntEaOTw__original/img/aMR_0OJ0hb4JfWQQyaSNjkmTEC4=/0x0/filters:format(jpeg)/pic4177924.jpg","thumbnail":"https://cf.geekdo-images.com/DkKz70oUiLhhGLSntEaOTw__thumb/img/QFSJHD5hZ7F0PEt0AwYwDh0IcFY=/fit-in/200x150/filters:strip_icc()/pic4177924.jpg","link":"https://boardgamegeek.com/thing/245271","minPlayers":"2","maxPlayers":"5","yearPublished":"2018","playingTime":"60","minPlayingTime":"60","maxPlayingTime":"60","bestAtCount":[3,4],"averageRating":"6.38605","averageWeight":"2.5593","boardGameRank":"2784","mechanics":["Action Points","Cooperative Game","Grid Coverage","Grid Movement","Hand Management","Map Reduction","Modular Board","Pick-up and Deliver","Set Collection","Solo / Solitaire Game","Square Grid","Tile Placement","Variable Player Powers"],"categories":["Adventure","Electronic","Fantasy","Science Fiction"],"designers":["Matt Leacock"]}}
+{
+  "timestamp": "2026-12-21T20:41:37.954Z",
+  "gameDetails": {
+    "id": "245271",
+    "name": "Forbidden Sky",
+    "type": "boardgame",
+    "description": "Soar to dizzying heights in the electrifying cooperative adventure, Forbidden Sky. Work as a team to explore a mysterious platform that floats at the center of a savage storm. Connect a circuit of cables to launch a secret rocket &mdash; all before you are struck by lightning or blown off to the depths below. It's a high-wire act that will test your team's capacity for courage and cooperation. One false step and you all could be grounded permanently!\n\nPlayers move around the board tiles, exploring the platform and wiring together all the necessary components (capacitors, lightning rods, and the launch pad) into a true electrical circuit. Your problem? The platform is in the middle of a fierce storm that threatens every move with lightning and high winds. Will your team be able to power up the rocket before you&rsquo;re electrocuted or blown off to the depths below?\n\nThere are 4 possible ways to lose: If any players Falls, is Electrocuted, is Swept Away, or Abandoned, the game is lost. BUt, if all players make it to the ship with the circuit intact, it's a win!\n\nThe game comes with 4 difficulty levels and requires 3 button batteries.\n\n",
+    "image": "https://cf.geekdo-images.com/DkKz70oUiLhhGLSntEaOTw__original/img/aMR_0OJ0hb4JfWQQyaSNjkmTEC4=/0x0/filters:format(jpeg)/pic4177924.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/DkKz70oUiLhhGLSntEaOTw__small/img/QFSJHD5hZ7F0PEt0AwYwDh0IcFY=/fit-in/200x150/filters:strip_icc()/pic4177924.jpg",
+    "link": "https://boardgamegeek.com/thing/245271",
+    "minPlayers": "2",
+    "maxPlayers": "5",
+    "yearPublished": "2018",
+    "playingTime": "60",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "60",
+    "bestAtCount": [
+      3,
+      4
+    ],
+    "averageRating": "6.35222",
+    "averageWeight": "2.5075",
+    "boardGameRank": "3212",
+    "mechanics": [
+      "Action Points",
+      "Cooperative Game",
+      "Grid Coverage",
+      "Grid Movement",
+      "Hand Management",
+      "Map Reduction",
+      "Modular Board",
+      "Network and Route Building",
+      "Pick-up and Deliver",
+      "Set Collection",
+      "Solo / Solitaire Game",
+      "Square Grid",
+      "Tile Placement",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Adventure",
+      "Electronic",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "designers": [
+      "Matt Leacock"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=mtdn9J6JxMI"
+  }
+}

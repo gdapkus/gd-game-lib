@@ -1,1 +1,36 @@
-{"timestamp":"2024-11-12T18:47:20.430Z","gameDetails":{"id":"5274","name":"Triumphant Fox: Rommel's Finest Hour  – The Gazala Battles May-June 1942","type":"boardgame","description":"Triumphant Fox uses a player interactive formation activation system similar to that used in Tunisia 43 and Piercing the Reich: The Battle for Aachen, Siegfried Line Campaign, Sep-Oct 1944.&#10;&#10;Alea Magazine n&ordm;22 (Guerra Civil Espa&#195;&#177;ola: Expansi&#195;&#179;n no oficial para The Rise of the Luftwaffe) contained one new scenario, errata and additional rules&#10;&#10;","image":"https://cf.geekdo-images.com/KbzzWLjKYvENxR1fhWvY9Q__original/img/k9AhNa86-NEEMNQ0SJOFRJUlx4k=/0x0/filters:format(jpeg)/pic18216.jpg","thumbnail":"https://cf.geekdo-images.com/KbzzWLjKYvENxR1fhWvY9Q__thumb/img/4453W9tfomaeQ7OsFjAApOopoSM=/fit-in/200x150/filters:strip_icc()/pic18216.jpg","link":"https://boardgamegeek.com/thing/5274","minPlayers":"2","maxPlayers":"2","yearPublished":"1994","playingTime":"180","minPlayingTime":"180","maxPlayingTime":"180","bestAtCount":null,"averageRating":"7.42361","averageWeight":"3.6667","boardGameRank":"11614","mechanics":["Dice Rolling","Hexagon Grid","Ratio / Combat Results Table","Zone of Control"],"categories":["Wargame","World War II"],"designers":["Dirk Blennemann"]}}
+{
+  "timestamp": "2026-07-20T02:54:10.985Z",
+  "gameDetails": {
+    "id": "5274",
+    "name": "Triumphant Fox: Rommel's Finest Hour  – The Gazala Battles May-June 1942",
+    "type": "boardgame",
+    "description": "Triumphant Fox is an operational simulation of the Gazala battles which took place from 26 May to 21 June 1942.\n\nCONTENTS:\n\n     240 die-cut Counters\n     One 22 x 34 inch Game map\n     One Rules Booklet, with Historical Commentary\n     Player Aid Cards\n     One 10-sided die\n\n\n   \nSTANDARD FEATURES:\n\n     Unit Scale: Regiment/Batallion\n     Time Scale: Variable (one turn=l to 6 days)\n     Map Scale: 3.5 km per hex\n     Scenarios: Seven (Three Training)\n     Playing Time: 30 minutes - 10+ hours\n     Players: One or Two\n\n\nTriumphant Fox uses a player interactive formation activation system similar to that used in Tunisia 43 and Piercing the Reich: The Battle for Aachen, Siegfried Line Campaign, Sep-Oct 1944. \n\nAlea Magazine n&ordm;22 (Guerra Civil Española: Expansión no oficial para The Rise of the Luftwaffe) contained one new scenario, errata and additional rules.\n\n(from the rulebook, back of the box and user's description)\n\n",
+    "image": "https://cf.geekdo-images.com/KbzzWLjKYvENxR1fhWvY9Q__original/img/k9AhNa86-NEEMNQ0SJOFRJUlx4k=/0x0/filters:format(jpeg)/pic18216.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/KbzzWLjKYvENxR1fhWvY9Q__small/img/4453W9tfomaeQ7OsFjAApOopoSM=/fit-in/200x150/filters:strip_icc()/pic18216.jpg",
+    "link": "https://boardgamegeek.com/thing/5274",
+    "minPlayers": "2",
+    "maxPlayers": "2",
+    "yearPublished": "1994",
+    "playingTime": "180",
+    "minPlayingTime": "180",
+    "maxPlayingTime": "180",
+    "bestAtCount": null,
+    "averageRating": "7.5",
+    "averageWeight": "3.6667",
+    "boardGameRank": "12806",
+    "mechanics": [
+      "Dice Rolling",
+      "Hexagon Grid",
+      "Ratio / Combat Results Table",
+      "Zone of Control"
+    ],
+    "categories": [
+      "Wargame",
+      "World War II"
+    ],
+    "designers": [
+      "Dirk Blennemann"
+    ],
+    "videoLink": null
+  }
+}

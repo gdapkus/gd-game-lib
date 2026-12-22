@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-21T20:39:03.657Z",
+  "gameDetails": {
+    "id": "420315",
+    "name": "Tameri",
+    "type": "boardgame",
+    "description": "In Tameri, you will experience everyday life in ancient Egypt, exploring a classic theme from an original angle that emphasizes agriculture, traditional life, and the high importance of weather cycles in the Nile Valley. In this game, you will farm the land, construct buildings, assign priests in different temples, build sphinxes, and so much more!\n\nTameri is a competitive 1-4 player medium-weight game that utilizes a unique mechanism of marble balls flowing through a pyramid on the game board to determine the weather, which in turn determines the crops and farming output of each player. Tameri blends classic Eurogame mechanisms, including resource management, tableau building, set collection, worker placement, engine building, and more in a fresh and highly thematic way.\n\nAre you ready to outplay your opponents in ancient Egypt and rule the Nile Valley?\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/ZuxB7elva1qd9djCh76cqw__original/img/hXKktwhoBdBhgkO6K2rtS-6rzi0=/0x0/filters:format(png)/pic9568405.png",
+    "thumbnail": "https://cf.geekdo-images.com/ZuxB7elva1qd9djCh76cqw__small/img/OIJB3jM-Pte_upW7d-SkByRl09c=/fit-in/200x150/filters:strip_icc()/pic9568405.png",
+    "link": "https://boardgamegeek.com/thing/420315",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      3,
+      4
+    ],
+    "averageRating": "7.56419",
+    "averageWeight": "2.9231",
+    "boardGameRank": "8781",
+    "mechanics": [
+      "Closed Drafting",
+      "Hand Management",
+      "Hidden Victory Points",
+      "Open Drafting",
+      "Simultaneous Action Selection",
+      "Solo / Solitaire Game",
+      "Turn Order: Role Order",
+      "Worker Placement"
+    ],
+    "categories": [
+      "Ancient",
+      "Farming"
+    ],
+    "designers": [
+      "Tommaso Alisonno",
+      "P.S. Martensen"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=kKSf13Avxj8"
+  }
+}

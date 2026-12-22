@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-12-21T19:52:10.094Z",
+  "gameDetails": {
+    "id": "474888",
+    "name": "The Book Women",
+    "type": "boardgame",
+    "description": "During the Great Depression, thousands of families living in the remote Appalachian Mountains had little or no access to books, schools, or libraries. To address this challenge, the United States government launched the Pack Horse Library Project, employing women who traveled on horseback across Kentucky to deliver books and knowledge to isolated communities. These remarkable women became known as the Book Women.\n\nIn The Book Women, 1&ndash;4 players take on the role of these pioneering librarians. Over the course of three rounds, they will ride across the Appalachian countryside delivering books, establishing community libraries, supporting local families, and documenting their experiences in personal journals.\n\nThe Book Women is a medium-weight eurogame built around dice drafting and placement, resource management, route optimization, and engine building through a personal rondel.\n\nEach turn, players draft a die from a shared pool, gaining resources and actions based on its value and color. The chosen die is then placed in one of several locations, unlocking additional effects and creating meaningful tactical decisions.\n\nThroughout the game, players travel across a modular map delivering books to remote households, construct libraries in growing communities, recruit support from local authorities, and develop their personal journal board by adding new rondel tiles that enhance future turns.\n\nThe game combines short-term tactical choices with long-term strategic planning. Players must balance expanding their library network, fulfilling deliveries, collecting scoring opportunities, and improving their personal engine, all while adapting to the changing state of the board.\n\nAfter three rounds, players score points from completed rondel sections, libraries built, deliveries made, end-game objectives, collected rewards, and personal achievements. The player with the highest score wins.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/qGNu6iWQLVopKsaNGSC8KA__original/img/dG9I02oMY-894g2RW6REkp9pfgQ=/0x0/filters:format(jpeg)/pic9694582.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/qGNu6iWQLVopKsaNGSC8KA__small/img/gjGbaJf7P1k7ARE35VQDlKy1YPE=/fit-in/200x150/filters:strip_icc()/pic9694582.jpg",
+    "link": "https://boardgamegeek.com/thing/474888",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2027",
+    "playingTime": "120",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      1,
+      4
+    ],
+    "averageRating": "8.08846",
+    "averageWeight": "3.375",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Contracts",
+      "Dice Rolling",
+      "Pick-up and Deliver",
+      "Point to Point Movement",
+      "Worker Placement with Dice Workers"
+    ],
+    "categories": [
+      "Adventure",
+      "Dice",
+      "Territory Building",
+      "Travel"
+    ],
+    "designers": [
+      "David Bernal",
+      "Eugeni Castaño"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=QPqz55JlNfg"
+  }
+}

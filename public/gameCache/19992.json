@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-21T20:25:07.644Z",
+  "gameDetails": {
+    "id": "19992",
+    "name": "Age of Steam Expansion: The Moon",
+    "type": "boardgameexpansion",
+    "description": "Age of Steam: The Moon is a fan-made expansion for Age of Steam that presents players with an extremely challenging map set on the Moon in which half the cities are always black and the track can be built off one side of the board only to appear on the opposite side.\n\nThe Moon expansion was first released in a paper-only version of 180 copies for Essen 2005, with it being packaged with Age of Steam Expansion: Reunion Island in a special box. In 2007, AoS: Moon was reprinted as the flip side to Age of Steam Expansion: Mars – Global Surveyor with a print run of this second edition of 100 copies. In 2011, it was reprinted in a larger print run as part of Age of Steam Expansion: Moon and Berlin Wall. In 2014, AoS: Moon was printed once again, this time in a 100 copy edition with a steampunk look and a small satellite expansion that delivers new cubes for players to move.\n\n",
+    "image": "https://cf.geekdo-images.com/OVc59q07Ov4RLIp8GWT7fA__original/img/29mCLBDj3JdsUV6ahNZBCi6kjro=/0x0/filters:format(jpeg)/pic115702.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/OVc59q07Ov4RLIp8GWT7fA__small/img/89S8z5mVi4IXu0aKKApfTtBiYVs=/fit-in/200x150/filters:strip_icc()/pic115702.jpg",
+    "link": "https://boardgamegeek.com/thing/19992",
+    "minPlayers": "3",
+    "maxPlayers": "6",
+    "yearPublished": "2005",
+    "playingTime": "120",
+    "minPlayingTime": "120",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "7.74238",
+    "averageWeight": "4.1667",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Commodity Speculation",
+      "Pick-up and Deliver",
+      "Tile Placement"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Trains",
+      "Transportation"
+    ],
+    "designers": [
+      "Alban Viard"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=udRxaptt-yk"
+  }
+}

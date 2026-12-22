@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-15T16:47:44.873Z",
+  "timestamp": "2026-12-21T19:56:34.831Z",
   "gameDetails": {
     "id": "400498",
     "name": "Light Speed: Arena",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "7.52557",
-    "averageWeight": "1.1207",
-    "boardGameRank": "1994",
+    "averageRating": "7.42478",
+    "averageWeight": "1.1212",
+    "boardGameRank": "1733",
     "mechanics": [
       "Area Majority / Influence",
       "Elapsed Real Time Ending",
@@ -42,6 +42,7 @@
       "James Ernest",
       "Tom Jolly",
       "Emanuele Santellani"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=mQ1iM-2rDjU"
   }
 }

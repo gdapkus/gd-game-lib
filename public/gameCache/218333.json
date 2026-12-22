@@ -1,1 +1,44 @@
-{"timestamp":"2024-11-12T22:03:46.092Z","gameDetails":{"id":"218333","name":"Rhino Hero: Super Battle","type":"boardgame","description":"Rhino Hero is back on the job &mdash; and this time not only does the wobbly skyscraper need to be climbed, but there will also be fierce battles between the four super-heroes Rhino Hero, Giraffe Boy, Big E. and Batguin. Who will win the battles and not let themselves be bothered by the mean, hanging spider monkeys?&#10;&#10;Rhino Hero: Super Battle is a turbulent 3D stacking game.&#10;&#10;","image":"https://cf.geekdo-images.com/VTq3Cdf00f2S4VVLkEgl3g__original/img/3dBbH0KoPawwVdPW52LqGZj49L8=/0x0/filters:format(jpeg)/pic5726956.jpg","thumbnail":"https://cf.geekdo-images.com/VTq3Cdf00f2S4VVLkEgl3g__thumb/img/tMKmqEWGUe8mwOS8k1aEyrCsbEE=/fit-in/200x150/filters:strip_icc()/pic5726956.jpg","link":"https://boardgamegeek.com/thing/218333","minPlayers":"2","maxPlayers":"4","yearPublished":"2017","playingTime":"20","minPlayingTime":"10","maxPlayingTime":"20","bestAtCount":[3,4],"averageRating":"7.22538","averageWeight":"1.0964","boardGameRank":"843","mechanics":["Dice Rolling","Single Loser Game","Stacking and Balancing"],"categories":["Action / Dexterity","Animals","Children's Game"],"designers":["Scott Frisco","Steven Strumpf"]}}
+{
+  "timestamp": "2026-12-21T20:20:04.190Z",
+  "gameDetails": {
+    "id": "218333",
+    "name": "Rhino Hero: Super Battle",
+    "type": "boardgame",
+    "description": "Rhino Hero is back on the job &mdash; and this time not only does the wobbly skyscraper need to be climbed, but there will also be fierce battles between the four super-heroes Rhino Hero, Giraffe Boy, Big E. and Batguin. Who will win the battles and not let themselves be bothered by the mean, hanging spider monkeys?\n\nRhino Hero: Super Battle is a turbulent 3D stacking game.\n\n",
+    "image": "https://cf.geekdo-images.com/MC97m49MPrqU2lo_V3hdEw__original/img/zhaOA-ng8U1C3nWQ6JaiizQ9Euk=/0x0/filters:format(png)/pic9267014.png",
+    "thumbnail": "https://cf.geekdo-images.com/MC97m49MPrqU2lo_V3hdEw__small/img/cS57mlSzStvgPRbbWvXE3eLgeRg=/fit-in/200x150/filters:strip_icc()/pic9267014.png",
+    "link": "https://boardgamegeek.com/thing/218333",
+    "minPlayers": "2",
+    "maxPlayers": "4",
+    "yearPublished": "2017",
+    "playingTime": "20",
+    "minPlayingTime": "10",
+    "maxPlayingTime": "20",
+    "bestAtCount": [
+      3,
+      4
+    ],
+    "averageRating": "7.204",
+    "averageWeight": "1.0957",
+    "boardGameRank": "937",
+    "mechanics": [
+      "Dice Rolling",
+      "King of the Hill",
+      "Open Drafting",
+      "Single Loser Game",
+      "Stacking and Balancing",
+      "Three Dimensional Movement"
+    ],
+    "categories": [
+      "Action / Dexterity",
+      "Animals",
+      "Children's Game",
+      "Fighting"
+    ],
+    "designers": [
+      "Scott Frisco",
+      "Steven Strumpf"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=PvZ-g3rFqrs"
+  }
+}

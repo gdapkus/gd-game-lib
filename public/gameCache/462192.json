@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-21T19:52:25.916Z",
+  "gameDetails": {
+    "id": "462192",
+    "name": "The Crew: Journey to the Ends of the Earth",
+    "type": "boardgame",
+    "description": "Travel around the world in a race against time on the hunt for Charlemagne's secret treasure. Follow clues that will lead you up Mount Everest, through the Amazon Rainforest, and beyond. It's up to you how your story will end. Will you make it in time, or will you be too late? The only way to find out is by playing.\n\nThe Crew: Journey to the Ends of the Earth is a co-operative trick-taking game in which players attempt to complete missions together. This game features a 25-stage journey.\n\n",
+    "image": "https://cf.geekdo-images.com/SgRVzHG2LZUVhPsdZsL6xA__original/img/gZ0Tms-4H2SzzjnBCrk7NNFbbrQ=/0x0/filters:format(jpeg)/pic9328836.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/SgRVzHG2LZUVhPsdZsL6xA__small/img/RDCLY5F8V3Y5TYfC-R-69qYlVFI=/fit-in/200x150/filters:strip_icc()/pic9328836.jpg",
+    "link": "https://boardgamegeek.com/thing/462192",
+    "minPlayers": "2",
+    "maxPlayers": "5",
+    "yearPublished": "2026",
+    "playingTime": "20",
+    "minPlayingTime": "20",
+    "maxPlayingTime": "20",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "7.84404",
+    "averageWeight": "2.1",
+    "boardGameRank": "2895",
+    "mechanics": [
+      "Communication Limits",
+      "Cooperative Game",
+      "Hand Management",
+      "Scenario / Mission / Campaign Game",
+      "Trick-taking"
+    ],
+    "categories": [
+      "Card Game",
+      "Science Fiction"
+    ],
+    "designers": [
+      "Thomas Sing"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=wlww56BvGgQ"
+  }
+}

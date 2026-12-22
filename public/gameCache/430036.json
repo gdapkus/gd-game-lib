@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-21T20:37:32.296Z",
+  "gameDetails": {
+    "id": "430036",
+    "name": "The Lord of the Rings: Duel for Middle-earth – Grond Promo Tile",
+    "type": "boardgameexpansion",
+    "description": "Promo given for the early buy in store.\n\nDuring setup, after revealing 3 Landmark tiles, shuffle the Grond tile with the other remaining Landmark tiles and form a stack, facedown.\n\nGrond - Remove 1 enemy Fortress from any region.\nIf enemy Units are present in the region, they must retreat to a single adjacent region.\nNote: If this retreat triggers a conflict, resolve it as normal.\nFinally, place 1 Fortress and 1 Unit in the region.\n\n",
+    "image": "https://cf.geekdo-images.com/AsuMGeaCnJrQ-6IhT559eQ__original/img/bcQJAn5a2WAGaXFJ8tkoFQuPV6E=/0x0/filters:format(png)/pic8448727.png",
+    "thumbnail": "https://cf.geekdo-images.com/AsuMGeaCnJrQ-6IhT559eQ__small/img/9sj1HeAKXCtEZOpWPL46C2nivaY=/fit-in/200x150/filters:strip_icc()/pic8448727.png",
+    "link": "https://boardgamegeek.com/thing/430036",
+    "minPlayers": "2",
+    "maxPlayers": "2",
+    "yearPublished": "2024",
+    "playingTime": "45",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "45",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "6.78736",
+    "averageWeight": "2.3333",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [],
+    "categories": [
+      "Expansion for Base-game",
+      "Card Game",
+      "Fantasy",
+      "Novel-based"
+    ],
+    "designers": [
+      "Antoine Bauza",
+      "Bruno Cathala"
+    ],
+    "videoLink": null
+  }
+}

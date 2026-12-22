@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-12-21T20:36:38.382Z",
+  "gameDetails": {
+    "id": "454672",
+    "name": "Boss Fighters QR",
+    "type": "boardgame",
+    "description": "Dive into daring battles with 2 to 4 heroes as you face off against ten unique and intelligent boss monsters! What makes it special: All bosses are controlled by an app that dynamically responds to your actions. At the start of each battle, their tactics and abilities remain a mystery. Uncover their weaknesses, discover how to defeat them, and claim powerful loot cards to upgrade your deck and unlock new abilities!\n\nBoss Fighters QR is a cooperative fantasy campaign game where players battle against ten unique boss monsters that react tactically to their actions. This hybrid game combines elements of a classic card game with a digital app to create an interplay of strategic deck building and dynamic boss battles. The Scan&Play mechanic of Boss Fighters QR allows the game to instantly recognize player cards as they are scanned, which then triggers challenging responses &ndash; to the players&rsquo; choices, in real time.\n\nAt the start of the campaign, each player chooses a hero deck&mdash;Jungle Troll, Hill Halfling, Copper Dwarf or Wood Elf&mdash;and combines it with one of the four available classes: Warrior, Mage, Rogue or Druid. Every boss has its own unique tactics and abilities, strengths and weaknesses, which the group of heroes must first deduce and understand before they can effectively fight it. Upon successfully defeating a boss, players gain loot cards hidden in three secret loot boxes, which they can use to improve their decks and unlock new, powerful abilities. Each boss battle can be attempted at one of four levels of difficulty.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/a2z9VGqVHoXZ13fZtNfMdA__original/img/D9F8ICLytDgYtXw77G_e7dvIZSU=/0x0/filters:format(jpeg)/pic9114734.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/a2z9VGqVHoXZ13fZtNfMdA__small/img/oUh3wLrzC_MXgCfLIG0W9PWq8Eg=/fit-in/200x150/filters:strip_icc()/pic9114734.jpg",
+    "link": "https://boardgamegeek.com/thing/454672",
+    "minPlayers": "2",
+    "maxPlayers": "4",
+    "yearPublished": "2025",
+    "playingTime": "60",
+    "minPlayingTime": "40",
+    "maxPlayingTime": "60",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "7.92097",
+    "averageWeight": "2.1765",
+    "boardGameRank": "1148",
+    "mechanics": [
+      "Action Queue",
+      "Card Play Conflict Resolution",
+      "Cooperative Game",
+      "Deck, Bag, and Pool Building",
+      "Deduction",
+      "Events",
+      "Hand Management",
+      "Pattern Recognition",
+      "Scenario / Mission / Campaign Game",
+      "Variable Player Powers",
+      "Variable Set-up"
+    ],
+    "categories": [
+      "Card Game",
+      "Deduction",
+      "Fantasy",
+      "Fighting"
+    ],
+    "designers": [
+      "Michael Palm",
+      "Lukas Zach"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=aLUeHAx8UJ4"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-18T00:01:21.652Z",
+  "timestamp": "2026-12-21T20:26:11.206Z",
   "gameDetails": {
     "id": "398162",
     "name": "MicroMacro: Crime City – Showdown",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.86043",
+    "averageRating": "7.83081",
     "averageWeight": "1",
-    "boardGameRank": "2741",
+    "boardGameRank": "2653",
     "mechanics": [
       "Cooperative Game",
       "Deduction",
@@ -33,6 +33,6 @@
     "designers": [
       "Johannes Sich"
     ],
-    "videoLink": null
+    "videoLink": "https://www.youtube.com/watch?v=RCIHhSpP9gg"
   }
 }

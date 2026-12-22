@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:06:45.388Z",
+  "timestamp": "2026-12-21T20:00:53.084Z",
   "gameDetails": {
     "id": "406652",
     "name": "Compile: Main 1",
@@ -17,14 +17,15 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.7962",
-    "averageWeight": "2.3855",
-    "boardGameRank": "586",
+    "averageRating": "7.75578",
+    "averageWeight": "2.4227",
+    "boardGameRank": "529",
     "mechanics": [
       "Area Majority / Influence",
       "Card Play Conflict Resolution",
       "Deck Construction",
       "Hand Management",
+      "Lane Battler",
       "Multi-Use Cards",
       "Open Drafting",
       "Race"

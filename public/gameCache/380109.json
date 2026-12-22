@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-21T19:53:39.905Z",
+  "gameDetails": {
+    "id": "380109",
+    "name": "Gibberers: The Word Game of Language Invention and Civilization Development",
+    "type": "boardgame",
+    "description": "People with different knowledge and languages met and united as a new tribe, creating a new language and developing civilization.\n\nGibberers: Invention of Language and Civilization is a word game akin to field linguistics. In the game, players become primitive humans who meet aliens and create a new language that allows them to communicate. As the vocabulary grows and generations pass, the new language evolves like a tech tree.  Communication limits mean players will be limited to only the new language during most of the game.\n\nDuring Generation Zero, players construction their language using cave painting postcards and with one player acting as Mentor. Once the basic language has been created, players play for 7 rounds over 3 generations. At then end of the 7th round, the team wins or loses depending of if they can guess the final word in their new language.\n\nThe \"expert\" game increases to 15 rounds over 5 generations and also increases the communication limits during all generations. Points are assigned based on the number and types of development tokens.\n\n",
+    "image": "https://cf.geekdo-images.com/dbgGOeFt2ZUgKBEeoB_X-w__original/img/BUKHkH-uHKeMS-x3p06PULFER5Y=/0x0/filters:format(jpeg)/pic9030814.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/dbgGOeFt2ZUgKBEeoB_X-w__small/img/1Pwq7CsqPeQTXlz05QBqUa3fETQ=/fit-in/200x150/filters:strip_icc()/pic9030814.jpg",
+    "link": "https://boardgamegeek.com/thing/380109",
+    "minPlayers": "3",
+    "maxPlayers": "5",
+    "yearPublished": "2024",
+    "playingTime": "180",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "180",
+    "bestAtCount": [
+      4,
+      5
+    ],
+    "averageRating": "8.08604",
+    "averageWeight": "2.5294",
+    "boardGameRank": "3715",
+    "mechanics": [
+      "Communication Limits",
+      "Cooperative Game",
+      "Deduction",
+      "Paper-and-Pencil",
+      "Turn Order: Progressive"
+    ],
+    "categories": [
+      "Word Game"
+    ],
+    "designers": [
+      "Keisei"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=aVsJ8Pi4CIs"
+  }
+}

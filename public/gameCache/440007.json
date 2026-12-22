@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-21T19:52:41.822Z",
+  "gameDetails": {
+    "id": "440007",
+    "name": "The Druids of Edora",
+    "type": "boardgame",
+    "description": "The Druids of Edora is a game of strategic dice placement. Walk through ancient forests in the footsteps of fairy folk, past monolithic menhirs, and under strands of mistletoe. As druids you will place dice to take actions to gather provisions, gain knowledge, brew potions, and gain bonuses. Build stone structures, collect herbs, and leave your mark in the sacred wood.\n\nEach turn is a few simple steps that with the right strategy will earn you prestige points and bring you closer to victory.\n\nDive into this fantastic new strategy game from the team behind The Castles of Burgundy.\n\nProve yourself worthy of the ancient ones and bring glory to your forest.\n\n",
+    "image": "https://cf.geekdo-images.com/D15e2kNbfyDHZdjH7jq_iA__original/img/ibjO28gA16a8M_7kmWtMP-dr8n8=/0x0/filters:format(jpeg)/pic8883899.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/D15e2kNbfyDHZdjH7jq_iA__small/img/QljeEfAB2mle__6Rvi7AaE2M7t4=/fit-in/200x150/filters:strip_icc()/pic8883899.jpg",
+    "link": "https://boardgamegeek.com/thing/440007",
+    "minPlayers": "2",
+    "maxPlayers": "4",
+    "yearPublished": "2025",
+    "playingTime": "90",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "90",
+    "bestAtCount": [
+      3,
+      4
+    ],
+    "averageRating": "7.7961",
+    "averageWeight": "3.1418",
+    "boardGameRank": "981",
+    "mechanics": [
+      "Area Majority / Influence",
+      "Contracts",
+      "Dice Rolling",
+      "Worker Placement with Dice Workers"
+    ],
+    "categories": [
+      "Dice",
+      "Fantasy"
+    ],
+    "designers": [
+      "Stefan Feld"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=WpT3V2vUd5A"
+  }
+}

@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-07-15T16:47:24.113Z",
+  "timestamp": "2026-12-21T19:56:18.876Z",
   "gameDetails": {
     "id": "456440",
     "name": "Cozy Stickerville",
     "type": "boardgame",
-    "description": "Explore the land, uncover mysteries, and follow your residents&rsquo; personal stories. Build your Village with over 800 stickers featuring houses, farms, shops, animals, and so much more! As your village grows, so do your options: go fishing, explore the mine, find true love, and more!\n\nCreate your legacy as your choices unlock new options and can have lasting repercussions in future games. The buildings you choose have unique effects, and each decision creates new possibilities in future years.\n\nExplore and Discover as you help residents pursue personal stories, go fishing, explore the mine, and \nuncover hidden mysteries.\n\nA Game For Everyone!\n\n&mdash;description from the publisher\n\n",
+    "description": "Explore the land, uncover mysteries, and follow your residents&rsquo; personal stories. Build your Village with over 800 stickers featuring houses, farms, shops, animals, and so much more! As your village grows, so do your options: go fishing, explore the mine, find true love, and more!\n\nCreate your legacy as your choices unlock new options have lasting repercussions in future games. The buildings you choose have unique effects, and each decision creates new possibilities in future years. Explore and Discover as you help residents pursue personal stories, go fishing, explore the mine, and  uncover hidden mysteries.\n\nThere is no way to lose the game. You will play cards, accomplish milestones and gain happiness. The game is played over 10 years, and each year takes At the end of year 10, you will read a final resolution to your story. There are 5 different endings based on the choices you&rsquo;ve made.\nAfter year 10, you will also unlock the ability to play the game again using the other side of the map (explained after year 10).\n\n&mdash;description from the publisher\n\n",
     "image": "https://cf.geekdo-images.com/tQn8UU3A_zsi730zNQyNzA__original/img/9ai5WpyU0jn1cCwAiRaGIQy-VqQ=/0x0/filters:format(png)/pic9171780.png",
     "thumbnail": "https://cf.geekdo-images.com/tQn8UU3A_zsi730zNQyNzA__small/img/SRpAFFgh4mpyvCqzq8kc3B6_7F4=/fit-in/200x150/filters:strip_icc()/pic9171780.png",
     "link": "https://boardgamegeek.com/thing/456440",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "8.26334",
-    "averageWeight": "1.2222",
-    "boardGameRank": "751",
+    "averageRating": "8.14794",
+    "averageWeight": "1.2017",
+    "boardGameRank": "426",
     "mechanics": [
       "Cooperative Game",
       "Legacy Game",
@@ -34,6 +34,7 @@
     ],
     "designers": [
       "Corey Konieczka"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=g6QPO98CEPA"
   }
 }

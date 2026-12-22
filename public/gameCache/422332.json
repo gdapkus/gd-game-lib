@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-21T20:14:00.536Z",
+  "gameDetails": {
+    "id": "422332",
+    "name": "Star Wars: The Deckbuilding Game – Clone Wars Edition",
+    "type": "boardgame",
+    "description": "War! The discovery of the droid factories on Geonosis and the sudden deployment of the Clone Army has set off the Clone Wars. The countless droid legions deployed by the Separatist Alliance have proven to be a fair fight for the Jedi, the guardians of the Galactic Republic. With the fate of the Republic at stake, the galaxy anxiously awaits the outcome...\n\nIn Star Wars: The Deckbuilding Game &ndash; Clone Wars Edition, the galaxy-spanning war between the Galactic Republic and the Separatist Confederacy comes alive on your tabletop. In this easy-to-learn game, you and your opponent each choose a side, playing as either the Republic or the Separatists, and as the game progresses you both strengthen the power of your starting decks and work to destroy each other's bases. The first player to destroy three of their opponent's bases wins!\n\nThis game can be played on its own or combined with the original edition of Star Wars: The Deckbuilding Game.\n\n",
+    "image": "https://cf.geekdo-images.com/IUB2pVEHP164aYDqsRAJuQ__original/img/7wwt5Pht6dZSAtJK-IkgqBKZjAU=/0x0/filters:format(jpeg)/pic8273095.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/IUB2pVEHP164aYDqsRAJuQ__small/img/FnykNSMNDLO60YmIPQQPHUdiA88=/fit-in/200x150/filters:strip_icc()/pic8273095.jpg",
+    "link": "https://boardgamegeek.com/thing/422332",
+    "minPlayers": "2",
+    "maxPlayers": "2",
+    "yearPublished": "2024",
+    "playingTime": "90",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "90",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "8.03073",
+    "averageWeight": "2.2812",
+    "boardGameRank": "1162",
+    "mechanics": [
+      "Deck, Bag, and Pool Building",
+      "Open Drafting",
+      "Tug of War"
+    ],
+    "categories": [
+      "Card Game",
+      "Fighting",
+      "Movies / TV / Radio theme",
+      "Science Fiction"
+    ],
+    "designers": [
+      "Caleb Grace",
+      "Frank Brooks"
+    ],
+    "videoLink": null
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-21T20:13:07.783Z",
+  "gameDetails": {
+    "id": "482837",
+    "name": "Magical Athlete: Second Wind",
+    "type": "boardgame",
+    "description": "Magical Athlete: Second Wind is a standalone (or combine-able!) expansion to Magical Athlete. Recruit a team of absurd racers&mdash;Diva, Hog Knight, Stepdad&mdash;then just roll your die and move that many spaces. Except each racer has a deeply unfair, game breaking power.\n\nRace four times, then whoever has the most points wins!\n\nBefore the racing begins, players will draft the four racers they will have in the game and choose before each race which to use. Races alternate between the \"twisty\" side of the board and the \"whirly\" side of the board. A race ends once two racers have crossed the finish line &mdash; with, generally, only these two players receiving points.\n\n",
+    "image": "https://cf.geekdo-images.com/s2Fn8Tt7nhuoZim-FMQ9wA__original/img/2GytKAjNxaz4Rn5OUGGvQHp9KJ4=/0x0/filters:format(png)/pic9915876.png",
+    "thumbnail": "https://cf.geekdo-images.com/s2Fn8Tt7nhuoZim-FMQ9wA__small/img/SvxLaeflsNwyhY4yvUFhaVENpzg=/fit-in/200x150/filters:strip_icc()/pic9915876.png",
+    "link": "https://boardgamegeek.com/thing/482837",
+    "minPlayers": "2",
+    "maxPlayers": "6",
+    "yearPublished": "2026",
+    "playingTime": "30",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "30",
+    "bestAtCount": [
+      5,
+      6
+    ],
+    "averageRating": "8.18703",
+    "averageWeight": "1.36",
+    "boardGameRank": "4144",
+    "mechanics": [
+      "Dice Rolling",
+      "Open Drafting",
+      "Race",
+      "Roll / Spin and Move",
+      "Track Movement",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Animals",
+      "Dice",
+      "Humor",
+      "Party Game",
+      "Racing"
+    ],
+    "designers": [
+      "Christian Kudahl",
+      "Richard Garfield",
+      "Takashi Ishida"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=8B5Cl2tCuU0"
+  }
+}

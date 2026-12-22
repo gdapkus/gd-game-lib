@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-21T19:53:08.128Z",
+  "gameDetails": {
+    "id": "480357",
+    "name": "Feya's Swamp: Mushroom Forage",
+    "type": "boardgameexpansion",
+    "description": "Introducing Feya&rsquo;s Swamp Expansion!\n\nMushroom Forage introduces 2 new clans that you can add to your games, along with an exciting new resource: mushrooms.\n\nThere are 3 different types of mushrooms, each opening up new strategic possibilities. Use them to fulfill new objectives, spend them during the Trade action, or offer them while exploring a Temple to unlock powerful new benefits.\n\nThe expansion also introduces 2 new rules that you must use when playing with Feya&rsquo;s Swamp, although you can also add them to your base game if you want to spice things up:\n\nFishing Progress &mdash; a new way to advance and develop your strategy.\n\nConstruction Tax &mdash; an additional challenge to consider when expanding your domain.\n\nExplore the swamp, gather mushrooms, and discover new ways to play Mushroom Forage!\n\n",
+    "image": "https://cf.geekdo-images.com/j9jgaMpMpwg58-l_oJ3wrQ__original/img/Mtbq_Fw1g_xt7UssTOXVcQuuhfQ=/0x0/filters:format(png)/pic9834642.png",
+    "thumbnail": "https://cf.geekdo-images.com/j9jgaMpMpwg58-l_oJ3wrQ__small/img/_4lOowkJFfSWmrlMTqOfqKdNYsA=/fit-in/200x150/filters:strip_icc()/pic9834642.png",
+    "link": "https://boardgamegeek.com/thing/480357",
+    "minPlayers": "2",
+    "maxPlayers": "4",
+    "yearPublished": "2027",
+    "playingTime": "130",
+    "minPlayingTime": "100",
+    "maxPlayingTime": "130",
+    "bestAtCount": null,
+    "averageRating": "10",
+    "averageWeight": "0",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Area Movement",
+      "Hexagon Grid",
+      "Roles with Asymmetric Information"
+    ],
+    "categories": [
+      "Expansion for Base-game"
+    ],
+    "designers": [
+      "Helge Ostertag",
+      "Anselm Ostertag"
+    ],
+    "videoLink": null
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T22:51:43.328Z",
+  "timestamp": "2026-12-21T19:58:09.546Z",
   "gameDetails": {
     "id": "276086",
     "name": "Hamlet: The Village Building Game",
@@ -17,10 +17,11 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "6.81988",
-    "averageWeight": "2.9451",
-    "boardGameRank": "2384",
+    "averageRating": "6.80566",
+    "averageWeight": "2.9468",
+    "boardGameRank": "2425",
     "mechanics": [
+      "Increase Value of Unchosen Resources",
       "Market",
       "Modular Board",
       "Network and Route Building",

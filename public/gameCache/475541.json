@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-21T20:38:31.766Z",
+  "gameDetails": {
+    "id": "475541",
+    "name": "Pirates of Maracaibo: Shipbuilders",
+    "type": "boardgameexpansion",
+    "description": "Provisions, the crew, and above all, heaps of treasure: all of this takes up space on board. Now is the time to adapt your boat to meet every challenge and finally set sail across the Caribbean in a magnificent ship!\n\nWith Pirates of Maracaibo: Shipbuilders, you&rsquo;ll launch new ships and adorn them with two new figureheads. A stylish starting player token rounds out this third expansion for Pirates of Maracaibo.\n\nAnd once again, it&rsquo;s time to cast off&mdash;the treasures are calling!\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/OJ793K5vJdw4jwVce37M8Q__original/img/bghgM3QyHF4XqXQGZanXOwcVJU0=/0x0/filters:format(jpeg)/pic9903350.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/OJ793K5vJdw4jwVce37M8Q__small/img/DKYEw8B1SUDEv4fzF93MgT0bFro=/fit-in/200x150/filters:strip_icc()/pic9903350.jpg",
+    "link": "https://boardgamegeek.com/thing/475541",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "120",
+    "bestAtCount": null,
+    "averageRating": "8.33079",
+    "averageWeight": "0",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Dice Rolling",
+      "Increase Value of Unchosen Resources",
+      "Multi-Use Cards",
+      "Pieces as Map",
+      "Race",
+      "Stock Holding",
+      "Variable Player Powers",
+      "Variable Set-up"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Adventure",
+      "Exploration",
+      "Nautical",
+      "Pirates"
+    ],
+    "designers": [
+      "Ryan Hendrickson",
+      "Alexander Pfister"
+    ],
+    "videoLink": null
+  }
+}

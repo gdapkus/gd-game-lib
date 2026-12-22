@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-12-21T19:53:18.802Z",
+  "gameDetails": {
+    "id": "465097",
+    "name": "Forbidden Legacy",
+    "type": "boardgame",
+    "description": "You and your fellow adventurers have arrived in an empty, crumbling city floating high above the Earth. You must keep the city intact long enough to repair the portal so you can escape back in time. Will you survive long enough to uncover the secrets of the ancient city&mdash;and meet its ancient inhabitants?\n\nForbidden Legacy hurls your team into seven-episode quest where every choice counts. Work together through shifting moments in time, unlock abilities, reveal hidden components, and trigger lasting changes that reshape the game. Like the other Forbidden adventures, teamwork and daring moves are essential - but now the world evolves with you. New rules emerge, challenges escalate, and with each episode the city - and your path - transforms forever.\n\n",
+    "image": "https://cf.geekdo-images.com/R6sqPco71o2EnoJqZfeP6Q__original/img/UduV7WjzmLRiPlefZLTaIj0jtBE=/0x0/filters:format(jpeg)/pic9479940.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/R6sqPco71o2EnoJqZfeP6Q__small/img/B_OxDkF6lErwi0dZAymHs__dhhw=/fit-in/200x150/filters:strip_icc()/pic9479940.jpg",
+    "link": "https://boardgamegeek.com/thing/465097",
+    "minPlayers": "2",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "60",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "60",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "8.07884",
+    "averageWeight": "2.5",
+    "boardGameRank": "11236",
+    "mechanics": [
+      "Action Points",
+      "Cooperative Game",
+      "Events",
+      "Grid Coverage",
+      "Hand Management",
+      "Legacy Game",
+      "Map Reduction",
+      "Modular Board",
+      "Pick-up and Deliver",
+      "Set Collection",
+      "Square Grid",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Adventure",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "designers": [
+      "Rob Daviau",
+      "Matt Leacock"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=L8m9fziOaW0"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-21T19:52:52.315Z",
+  "gameDetails": {
+    "id": "469121",
+    "name": "Dungeon Crawler Carl: Unstoppable – The Iron Tangle",
+    "type": "boardgameexpansion",
+    "description": "Welcome to the Fourth Floor of the World Dungeon: The Iron Tangle!\n\nYou&rsquo;ll get lost in the thousands of interconnected subway tunnels, with new monsters popping up out of every corner. Luckily, you&rsquo;ve leveled up your game and have access to some new Tactics, Allies, and Upgrades to help you against these dangerous new threats.\n\nFind your way to the stairs, or look for alternate paths out, just don&rsquo;t get stuck in The Abyss!\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/RNCJ9RI6kfUhCeEliPsERg__original/img/lfAKnHfspfhV5AvXm3wA4BnDROs=/0x0/filters:format(png)/pic9745749.png",
+    "thumbnail": "https://cf.geekdo-images.com/RNCJ9RI6kfUhCeEliPsERg__small/img/Y0C2d_ZiUpwozw8oys8LeLM0muA=/fit-in/200x150/filters:strip_icc()/pic9745749.png",
+    "link": "https://boardgamegeek.com/thing/469121",
+    "minPlayers": "1",
+    "maxPlayers": "2",
+    "yearPublished": "2026",
+    "playingTime": "0",
+    "minPlayingTime": "0",
+    "maxPlayingTime": "0",
+    "bestAtCount": [
+      1,
+      2
+    ],
+    "averageRating": "8.72857",
+    "averageWeight": "3",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Cooperative Game",
+      "Deck, Bag, and Pool Building",
+      "Solo / Solitaire Game"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Novel-based"
+    ],
+    "designers": [
+      "John D. Clair"
+    ],
+    "videoLink": null
+  }
+}

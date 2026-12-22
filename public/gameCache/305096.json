@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T22:47:12.953Z",
+  "timestamp": "2026-12-21T19:57:48.526Z",
   "gameDetails": {
     "id": "305096",
     "name": "Endless Winter: Paleoamericans",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.61767",
-    "averageWeight": "3.3255",
-    "boardGameRank": "343",
+    "averageRating": "7.60471",
+    "averageWeight": "3.3187",
+    "boardGameRank": "353",
     "mechanics": [
       "Area Majority / Influence",
       "Deck, Bag, and Pool Building",
@@ -33,7 +33,8 @@
       "Tech Trees / Tech Tracks",
       "Turn Order: Auction",
       "Variable Player Powers",
-      "Variable Set-up"
+      "Variable Set-up",
+      "Worker Placement"
     ],
     "categories": [
       "Adventure",
@@ -43,6 +44,6 @@
     "designers": [
       "Stan Kordonskiy"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=bbUcKFZvbGQ"
+    "videoLink": "https://www.youtube.com/watch?v=YY7YPWHxCts"
   }
 }

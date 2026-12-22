@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-18T00:06:21.852Z",
+  "timestamp": "2026-12-21T22:33:23.235Z",
   "gameDetails": {
     "id": "400314",
     "name": "Apiary",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.6554",
-    "averageWeight": "3.0138",
-    "boardGameRank": "321",
+    "averageRating": "7.63653",
+    "averageWeight": "3.027",
+    "boardGameRank": "323",
     "mechanics": [
       "Income",
       "Multi-Use Cards",

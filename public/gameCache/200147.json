@@ -1,1 +1,42 @@
-{"timestamp":"2024-11-13T00:23:49.561Z","gameDetails":{"id":"200147","name":"Kanagawa","type":"boardgame","description":"1840: In Kanagawa, the great bay of Tokyo, the Master Hokusai decided to open a painting school to share his art with his disciples. You are one of these disciples, and more than anything, you want to prove yourself worthy of the &ldquo;crazy, old artist&rdquo;. Follow his teachings to expand your studio and paint your preferred subjects (Trees, Animals, Characters, Buildings), all while paying attention to the changing of the seasons in order to make the most harmonious print&hellip; the one that will become the work of your lifetime!&#10;&#10;","image":"https://cf.geekdo-images.com/Rr2JrRztCFzzikJ9YL5-Dw__original/img/-v_1QOvedVYSmOkWsmQuROJCHI0=/0x0/filters:format(jpeg)/pic3105168.jpg","thumbnail":"https://cf.geekdo-images.com/Rr2JrRztCFzzikJ9YL5-Dw__thumb/img/x9MtKEQlcQ_jS-5AVMeZ28NOC0s=/fit-in/200x150/filters:strip_icc()/pic3105168.jpg","link":"https://boardgamegeek.com/thing/200147","minPlayers":"2","maxPlayers":"4","yearPublished":"2016","playingTime":"45","minPlayingTime":"45","maxPlayingTime":"45","bestAtCount":[4],"averageRating":"7.02271","averageWeight":"2.0048","boardGameRank":"860","mechanics":["Hand Management","Open Drafting","Pattern Building","Push Your Luck","Set Collection","Turn Order: Claim Action","Worker Placement"],"categories":["Animals","Card Game"],"designers":["Bruno Cathala","Charles Chevallier"]}}
+{
+  "timestamp": "2026-12-21T20:50:44.839Z",
+  "gameDetails": {
+    "id": "200147",
+    "name": "Kanagawa",
+    "type": "boardgame",
+    "description": "1840: In Kanagawa, the great bay of Tokyo, the Master Hokusai decided to open a painting school to share his art with his disciples.\n\nYou are one of these disciples, and more than anything, you want to prove yourself worthy of the &ldquo;crazy, old artist&rdquo;. Follow his teachings to expand your studio and paint your preferred subjects (Trees, Animals, Characters, Buildings), all while paying attention to the changing of the seasons in order to make the most harmonious print - the one that will become the work of your lifetime!\n\nEach player randomly draws a starting tile that provides you with a landscape you've already mastered (Forest, Mountain, Plain, or Ocean), two brush pawns, one movement, and a plains Print with a season.\n\nEach round, the first player draws the same amount of Lesson Cards as there are players, and places them on the first row of the board. They are face up or face down based on how the mat tells you to lay them. The choice is then immediately made to either Broaden Your Knowledge (pass your turn and wait for more cards) or Put it into Practice (choose a column of Lesson cards, play the cards, take the appropriate Diploma.\n\nAnyway, the game continues until one of two conditions is met: The deck is empty or when one or more players have 11 cards in their Print. Points are awarded based on the point symbols in your Print and studio, total number of cards in your Print, longest sequence of identical Seasons, completed Diploma tiles, and ending with the Grand Master pawn. The player with the most points wins.\n\n",
+    "image": "https://cf.geekdo-images.com/Rr2JrRztCFzzikJ9YL5-Dw__original/img/-v_1QOvedVYSmOkWsmQuROJCHI0=/0x0/filters:format(jpeg)/pic3105168.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/Rr2JrRztCFzzikJ9YL5-Dw__small/img/x9MtKEQlcQ_jS-5AVMeZ28NOC0s=/fit-in/200x150/filters:strip_icc()/pic3105168.jpg",
+    "link": "https://boardgamegeek.com/thing/200147",
+    "minPlayers": "2",
+    "maxPlayers": "4",
+    "yearPublished": "2016",
+    "playingTime": "45",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "45",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "6.99728",
+    "averageWeight": "1.9914",
+    "boardGameRank": "979",
+    "mechanics": [
+      "Hand Management",
+      "Open Drafting",
+      "Pattern Building",
+      "Push Your Luck",
+      "Set Collection",
+      "Turn Order: Claim Action",
+      "Worker Placement"
+    ],
+    "categories": [
+      "Animals",
+      "Card Game"
+    ],
+    "designers": [
+      "Bruno Cathala",
+      "Charles Chevallier"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=2PlDA6RpZEs"
+  }
+}

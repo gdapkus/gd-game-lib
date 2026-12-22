@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-21T20:13:02.529Z",
+  "gameDetails": {
+    "id": "475207",
+    "name": "Lost Ruins of Arnak: Surprise Shipment",
+    "type": "boardgameexpansion",
+    "description": "A package with no sender&mdash;what could be inside? It appears there are still treasures to be unearthed and secrets to be unveiled. Gear up with new items and head back into the jungle. The island of Arnak is expecting your return.\n\nLost Ruins of Arnak: Surprise Shipment is the final addition to the vast and mysterious world of Arnak. The expansion is packed with 50 new cards (30 artifacts, 20 items), two new sites, and an updated site. It comes in a beautifully illustrated box that will complement every player's Arnak collection.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/NWDPiFiOQHtrmxQ4Sj_S6A__original/img/FMdnIUcvpUF5IS8Qgv09LivsZlU=/0x0/filters:format(png)/pic9702605.png",
+    "thumbnail": "https://cf.geekdo-images.com/NWDPiFiOQHtrmxQ4Sj_S6A__small/img/xn4tjAIqQG2RgjeKzPx_P0f0frg=/fit-in/200x150/filters:strip_icc()/pic9702605.png",
+    "link": "https://boardgamegeek.com/thing/475207",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      1,
+      4
+    ],
+    "averageRating": "8.53839",
+    "averageWeight": "2.75",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Deck Construction",
+      "Deck, Bag, and Pool Building",
+      "Open Drafting",
+      "Solo / Solitaire Game",
+      "Worker Placement"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Adventure",
+      "Exploration"
+    ],
+    "designers": [
+      "Elwen",
+      "Mín"
+    ],
+    "videoLink": null
+  }
+}

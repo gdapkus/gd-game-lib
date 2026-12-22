@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-21T20:37:11.009Z",
+  "gameDetails": {
+    "id": "421844",
+    "name": "Evenfall: The Crystal Path",
+    "type": "boardgameexpansion",
+    "description": "Once again, the World-Tree opens its gateways and the supernatural awakens. But this time it doesn&rsquo;t just mark the beginning of a new era. With the dawn of a new era, magic that was once believed to be lost flows through the land via the Crystal Path, drawing in new clans from far and wide. There is much to discover but the goal remains the same: Fight to secure a place on the magical throne!\n\nThis expansion to the base game Evenfall contains two new clans, a Crystal Path and many new Rituals, Specialists and Places of Power to explore. With a new catalyst - the crystal - you will unveil a new form of magic. Parts of this expansion can be modularly integrated into the base game.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/MSI2qFdYnLtWshyDatpSPA__original/img/LWIQeJOXqzxpsnotRAuTZhPyCSw=/0x0/filters:format(jpeg)/pic8224775.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/MSI2qFdYnLtWshyDatpSPA__small/img/4fLjLdW2863RS1W_pr8qA2GlwXI=/fit-in/200x150/filters:strip_icc()/pic8224775.jpg",
+    "link": "https://boardgamegeek.com/thing/421844",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2024",
+    "playingTime": "120",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      2,
+      3
+    ],
+    "averageRating": "8.16757",
+    "averageWeight": "3.5",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Chaining",
+      "End Game Bonuses",
+      "Hand Management",
+      "Multi-Use Cards",
+      "Variable Player Powers",
+      "Worker Placement, Different Worker Types"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Card Game",
+      "Fantasy"
+    ],
+    "designers": [
+      "Stefano Di Silvio"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=G62GJk8l3N8"
+  }
+}

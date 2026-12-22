@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T22:46:45.317Z",
+  "timestamp": "2026-12-21T19:57:38.087Z",
   "gameDetails": {
     "id": "350184",
     "name": "Earth",
@@ -18,9 +18,9 @@
       2,
       3
     ],
-    "averageRating": "7.61491",
-    "averageWeight": "2.9095",
-    "boardGameRank": "210",
+    "averageRating": "7.6063",
+    "averageWeight": "2.9072",
+    "boardGameRank": "217",
     "mechanics": [
       "Contracts",
       "End Game Bonuses",

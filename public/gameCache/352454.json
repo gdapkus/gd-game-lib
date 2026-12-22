@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:11:07.730Z",
+  "timestamp": "2026-12-21T20:34:59.130Z",
   "gameDetails": {
     "id": "352454",
     "name": "Trailblazers",
@@ -18,9 +18,9 @@
       1,
       3
     ],
-    "averageRating": "6.98429",
-    "averageWeight": "1.8",
-    "boardGameRank": "2050",
+    "averageRating": "6.96933",
+    "averageWeight": "1.7925",
+    "boardGameRank": "2066",
     "mechanics": [
       "Closed Drafting",
       "End Game Bonuses",

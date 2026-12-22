@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:30:47.905Z",
+  "timestamp": "2026-12-21T19:58:46.346Z",
   "gameDetails": {
     "id": "402663",
     "name": "Salton Sea",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.42941",
-    "averageWeight": "3.863",
-    "boardGameRank": "1673",
+    "averageRating": "7.43528",
+    "averageWeight": "3.859",
+    "boardGameRank": "1601",
     "mechanics": [
       "Contracts",
       "Hand Management",
@@ -30,6 +30,7 @@
       "Worker Placement"
     ],
     "categories": [
+      "Economic",
       "Industry / Manufacturing"
     ],
     "designers": [

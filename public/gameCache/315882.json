@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-21T19:54:43.342Z",
+  "gameDetails": {
+    "id": "315882",
+    "name": "Santa Cookie Elf Candy Snowman",
+    "type": "boardgame",
+    "description": "Are you ready for some Holiday Mayhem?! Dolphin Hat Games is pleased to announce we've added a little Ho-Ho-Ho to your family night festivities! This is the Christmas themed edition of our wildly popular hand-slapping party game, Taco Cat Goat Cheese Pizza!\n\nThe premise of these games is simple - say the next word in the pattern (in this version, \"Santa, cookie, elf, candy, snowman\") and at the same time flip a card from your personal deck. If it matches the pattern word you said then everyone slaps the card pile. Whoever is last takes the pile and adds it to their personal deck. Similarly, special cards require everyone do a specific action and then not be the last to slap the deck afterwards. The game ends when one player successfully plays all the cards in their personal deck.\n\nThis festive game includes new cards and special actions to add to your game night merriment. It's fast, fun & friendly...the Dolphin Hat way!\n\n",
+    "image": "https://cf.geekdo-images.com/c479S1mf_4Rk2tnKi1roSQ__original/img/RmV0fEGcaqMS8Eu0VL4nWMij0uc=/0x0/filters:format(jpeg)/pic9299636.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/c479S1mf_4Rk2tnKi1roSQ__small/img/K3_6KYXHlGIBc_jNnW1sUslQC6Y=/fit-in/200x150/filters:strip_icc()/pic9299636.jpg",
+    "link": "https://boardgamegeek.com/thing/315882",
+    "minPlayers": "3",
+    "maxPlayers": "8",
+    "yearPublished": "2019",
+    "playingTime": "10",
+    "minPlayingTime": "10",
+    "maxPlayingTime": "10",
+    "bestAtCount": [
+      4,
+      5
+    ],
+    "averageRating": "6.24806",
+    "averageWeight": "1",
+    "boardGameRank": "10455",
+    "mechanics": [
+      "Matching",
+      "Pattern Recognition",
+      "Real-Time",
+      "Speed Matching"
+    ],
+    "categories": [
+      "Action / Dexterity",
+      "Card Game",
+      "Humor",
+      "Party Game",
+      "Real-time"
+    ],
+    "designers": [
+      "Dave Campbell (II)"
+    ],
+    "videoLink": null
+  }
+}

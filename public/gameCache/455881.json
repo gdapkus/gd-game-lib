@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-21T20:13:55.194Z",
+  "gameDetails": {
+    "id": "455881",
+    "name": "Níjar",
+    "type": "boardgame",
+    "description": "Bathed by the crystal-clear waters of Cabo de Gata and under the white light of Andalusia stands N&iacute;jar, a small town in the province of Almer&iacute;a, Spain, with a pottery tradition dating back to the Bronze Age and which gained great significance during the Muslim period (10th&ndash;15th centuries).\n\nIn N&iacute;jar, we travel back to the 1920s, long before the tourism boom of the 1950s. The local economy revolved around ceramics, esparto weaving, and the making of jarapas, colorful textiles that remain a symbol of the region today.\nExperience the charm of rural Andalusia: its narrow whitewashed streets, the rhythmic hum of pottery wheels at work, and skilled hands weaving esparto and jarapas, bringing color and life to the traditions of N&iacute;jar.\n\nIn the game, each player expands their workshop by adding new wheels to produce more pieces. Extract clay, throw pots, fire them, paint them, and sell your creations at the market.\nThe game is played over three rounds, each with a decreasing number of action discs: 7 in round 1, 6 in round 2, and 5 in round 3. On their turn, players may choose one of the following:\n\n1.- Play craftswomen\n\nPlace one more craftswomen than currently present on an action space to perform it. Return all other craftswomens there to their owners. Actions include: Draw a card, play a card, extract clay, throw pots, fire pieces, paint, clean the workshop, sell esparto and claim the starting player marker\n\nDepending on where you play your craftswomen, you may also gain bonus rewards.\n\n2.- Discard a final scoring card\n\nDiscard one of your endgame scoring cards to perform an action of your choice.\n\n3.- Sell pieces at the market (max 2)\n\nExchange up to two fired pieces for victory points.\n\n4.- Close your shop / take a bonus\n\nIf you have no more craftswomen, pass and close your shop for the round. Take a bonus token. On your following turns, you may choose another bonus.\n\nTransform clay into art, fire into tradition, and your workshop into the soul of N&iacute;jar. Only those who master the rhythm of the wheel and the alchemy of color will be remembered as true master potters.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/4pLrKeNNGrKWdVzF2A-jUg__original/img/b4Hft6fwuz1WwbOVOker_5JVNfs=/0x0/filters:format(png)/pic9150899.png",
+    "thumbnail": "https://cf.geekdo-images.com/4pLrKeNNGrKWdVzF2A-jUg__small/img/JZR-cr2Py9oXrbwmVjTXKIbVAfQ=/fit-in/200x150/filters:strip_icc()/pic9150899.png",
+    "link": "https://boardgamegeek.com/thing/455881",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "7.93383",
+    "averageWeight": "3.2188",
+    "boardGameRank": "4720",
+    "mechanics": [
+      "Action Retrieval",
+      "End Game Bonuses",
+      "Hand Management",
+      "Market",
+      "Trading",
+      "Turn Order: Claim Action"
+    ],
+    "categories": [
+      "Card Game",
+      "Economic",
+      "Industry / Manufacturing"
+    ],
+    "designers": [
+      "David Bernal"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=XWhOiEplK7o"
+  }
+}

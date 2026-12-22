@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:06:01.659Z",
+  "timestamp": "2026-12-21T20:00:16.241Z",
   "gameDetails": {
     "id": "434495",
     "name": "The Werewolves bEat Robbers' Horror",
@@ -15,11 +15,11 @@
     "minPlayingTime": "20",
     "maxPlayingTime": "30",
     "bestAtCount": [
-      4
+      5
     ],
-    "averageRating": "6.80857",
+    "averageRating": "6.82683",
     "averageWeight": "2",
-    "boardGameRank": "19566",
+    "boardGameRank": "19155",
     "mechanics": [
       "Deduction",
       "Hidden Roles",

@@ -1,1 +1,48 @@
-{"timestamp":"2024-11-12T22:03:30.559Z","gameDetails":{"id":"217372","name":"The Quest for El Dorado","type":"boardgame","description":"In The Quest for El Dorado, players take the roles of expedition leaders who have embarked on a search for the legendary land of gold in the dense jungles of South America. Each player assembles and equips their own team, hiring various helpers from the scout to the scientist to the aborigine. All of them have one goal in mind: Reaching the golden border first and winning all of the riches for themselves. Whoever chooses the best tactics will be rewarded!&#10;&#10;","image":"https://cf.geekdo-images.com/b5VyYjNfAxJ4Z-Dx2UWlqg__original/img/-GqQ0EOfg9e3yFVpKgJbPdlunso=/0x0/filters:format(jpeg)/pic7945692.jpg","thumbnail":"https://cf.geekdo-images.com/b5VyYjNfAxJ4Z-Dx2UWlqg__thumb/img/TB_X7b0PIfykfnI12rm3bt6rnGY=/fit-in/200x150/filters:strip_icc()/pic7945692.jpg","link":"https://boardgamegeek.com/thing/217372","minPlayers":"2","maxPlayers":"4","yearPublished":"2017","playingTime":"60","minPlayingTime":"30","maxPlayingTime":"60","bestAtCount":[2,4],"averageRating":"7.69388","averageWeight":"1.9399","boardGameRank":"122","mechanics":["Deck, Bag, and Pool Building","Delayed Purchase","Grid Movement","Hand Management","Hexagon Grid","Modular Board","Multi-Use Cards","Open Drafting","Race","Variable Set-up"],"categories":["Adventure","Exploration","Racing"],"designers":["Reiner Knizia"]}}
+{
+  "timestamp": "2026-07-20T02:56:21.598Z",
+  "gameDetails": {
+    "id": "217372",
+    "name": "The Quest for El Dorado",
+    "type": "boardgame",
+    "description": "In The Quest for El Dorado, players take the roles of expedition leaders who have embarked on a search for the legendary land of gold in the dense jungles of South America.\n\nEach player assembles and equips their own team, hiring various helpers from the scout to the scientist to the aborigine. All of them have one goal in mind: Reaching the golden border first and winning all of the riches for themselves. Whoever chooses the best tactics will be rewarded!\n\nEach player starts with a face-down deck of 8 cards&mdash; his or her expedition &mdash;to draw from. You start each turn with 4 cards in your hand. Use expedition cards to move through the jungle or hire more people for your expedition. Each card in your hand can only be used once per turn - to  move or to buy 1 new card.\n\nWhen a player reaches one of the 3 finishing spaces, he moves to El Dorado and this triggers the final round. The other players will now play their final turn. Once the round is completed, the game is over. If the final round ends up with multiple players reaching El Dorado, the player who has collected the most blockades wins the game.\n\n",
+    "image": "https://cf.geekdo-images.com/b5VyYjNfAxJ4Z-Dx2UWlqg__original/img/-GqQ0EOfg9e3yFVpKgJbPdlunso=/0x0/filters:format(jpeg)/pic7945692.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/b5VyYjNfAxJ4Z-Dx2UWlqg__small/img/TB_X7b0PIfykfnI12rm3bt6rnGY=/fit-in/200x150/filters:strip_icc()/pic7945692.jpg",
+    "link": "https://boardgamegeek.com/thing/217372",
+    "minPlayers": "2",
+    "maxPlayers": "4",
+    "yearPublished": "2017",
+    "playingTime": "60",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "60",
+    "bestAtCount": [
+      2,
+      4
+    ],
+    "averageRating": "7.72023",
+    "averageWeight": "1.9422",
+    "boardGameRank": "122",
+    "mechanics": [
+      "Deck, Bag, and Pool Building",
+      "Delayed Purchase",
+      "Grid Movement",
+      "Hand Management",
+      "Hexagon Grid",
+      "Modular Board",
+      "Multi-Use Cards",
+      "Once-Per-Game Abilities",
+      "Open Drafting",
+      "Race",
+      "Resource to Move",
+      "Variable Set-up",
+      "Zone of Control"
+    ],
+    "categories": [
+      "Adventure",
+      "Exploration"
+    ],
+    "designers": [
+      "Reiner Knizia"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=B0QlCbAF6Dg"
+  }
+}

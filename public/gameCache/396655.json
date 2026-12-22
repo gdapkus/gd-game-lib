@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:05:23.587Z",
+  "timestamp": "2026-12-21T19:59:55.203Z",
   "gameDetails": {
     "id": "396655",
     "name": "Quicksand",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "6.70242",
-    "averageWeight": "1.125",
-    "boardGameRank": "5572",
+    "averageRating": "6.69452",
+    "averageWeight": "1.1176",
+    "boardGameRank": "5591",
     "mechanics": [
       "Cooperative Game"
     ],
@@ -30,6 +30,6 @@
       "Hjalmar Hach",
       "Lorenzo Silva"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=NsMQjIuAr8Y"
+    "videoLink": "https://www.youtube.com/watch?v=3XogoBaAK2o"
   }
 }

@@ -1,1 +1,39 @@
-{"timestamp":"2024-11-13T00:43:31.524Z","gameDetails":{"id":"206931","name":"Encore!","type":"boardgame","description":"In Encore!, first published as Noch mal!, the dice determine which color and how many spaces you can mark off on your playing sheet &mdash; but the starting player may first evaluate what everyone's doing, then remove two dice, leaving everyone else to make their choices with the dice that remain...&#10;&#10;","image":"https://cf.geekdo-images.com/3SDN2RboQKFA8Cwle7XaMA__original/img/5bZ8_EGeajhUlvMI7Ou6oPcLLjk=/0x0/filters:format(jpeg)/pic4731898.jpg","thumbnail":"https://cf.geekdo-images.com/3SDN2RboQKFA8Cwle7XaMA__thumb/img/XD7UyXcodX7Syxe33OEaVsevA2A=/fit-in/200x150/filters:strip_icc()/pic4731898.jpg","link":"https://boardgamegeek.com/thing/206931","minPlayers":"1","maxPlayers":"6","yearPublished":"2016","playingTime":"20","minPlayingTime":"20","maxPlayingTime":"20","bestAtCount":[2],"averageRating":"6.94129","averageWeight":"1.1441","boardGameRank":"1217","mechanics":["Dice Rolling","Grid Coverage","Paper-and-Pencil","Solo / Solitaire Game"],"categories":["Dice"],"designers":["Inka Brand","Markus Brand"]}}
+{
+  "timestamp": "2026-12-21T21:06:56.343Z",
+  "gameDetails": {
+    "id": "206931",
+    "name": "Encore!",
+    "type": "boardgame",
+    "description": "In Encore!, first published as Noch mal!, the dice determine which color and how many spaces you can mark off on your playing sheet &mdash; but the starting player may first evaluate what everyone's doing, then remove two dice, leaving everyone else to make their choices with the dice that remain.\n\nPlayers earn points by being the first to check off all boxes in a column, and all boxes of the same color. Players pick a combination of a Color die and a Number die, and check the respective boxes. Only boxes connected to other boxes can be checked.\n\nThe first to complete a column earns more points than those who complete them later. In addition to points for completed columns, a player can receive a bonus if they checked all the boxes of the same color. The game is over when a player has checked off all boxes of two colors.\n\n",
+    "image": "https://cf.geekdo-images.com/3SDN2RboQKFA8Cwle7XaMA__original/img/5bZ8_EGeajhUlvMI7Ou6oPcLLjk=/0x0/filters:format(jpeg)/pic4731898.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/3SDN2RboQKFA8Cwle7XaMA__small/img/XD7UyXcodX7Syxe33OEaVsevA2A=/fit-in/200x150/filters:strip_icc()/pic4731898.jpg",
+    "link": "https://boardgamegeek.com/thing/206931",
+    "minPlayers": "1",
+    "maxPlayers": "6",
+    "yearPublished": "2016",
+    "playingTime": "20",
+    "minPlayingTime": "20",
+    "maxPlayingTime": "20",
+    "bestAtCount": [
+      2,
+      3
+    ],
+    "averageRating": "6.92313",
+    "averageWeight": "1.1667",
+    "boardGameRank": "1377",
+    "mechanics": [
+      "Dice Rolling",
+      "Grid Coverage",
+      "Paper-and-Pencil",
+      "Solo / Solitaire Game"
+    ],
+    "categories": [
+      "Dice"
+    ],
+    "designers": [
+      "Inka Brand",
+      "Markus Brand"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=k4Dg2OzrVu8"
+  }
+}

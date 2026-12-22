@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:06:34.434Z",
+  "timestamp": "2026-12-21T20:00:42.481Z",
   "gameDetails": {
     "id": "399318",
     "name": "Joyride Duel: Next Gen",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.52058",
+    "averageRating": "7.48241",
     "averageWeight": "2",
-    "boardGameRank": "8661",
+    "boardGameRank": "8576",
     "mechanics": [
       "Dice Rolling",
       "Push Your Luck",
@@ -35,6 +35,6 @@
       "Duncan Molloy",
       "Pete Ward"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=ddmukA3Sx2w"
+    "videoLink": "https://www.youtube.com/watch?v=pmbtCYSNwPI"
   }
 }

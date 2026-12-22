@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-21T20:39:19.711Z",
+  "gameDetails": {
+    "id": "462479",
+    "name": "Timespan",
+    "type": "boardgame",
+    "description": "Timespan is a streamlined, friendly and highly varied civilization game from the designers of Automania and Bad Company.\n\nCombine one of six asymmetric civilizations with one of six unique technology boards, and customize your civilization further by recruiting among 175 historic persons, buildings, technologies and wonders.\n\nLarge parts of the game are played simultaneously, allowing you to lead your civilization from the stone age to the space age in about 90 minutes.\n\nThere is no warfare: Timespan focuses on the peaceful sides of civilization building, the exploration and on building an economic engine.\n\n>>>\n\nThe game is played over 5 rounds. Each round consists of an exploration phase and an action phase.\n\nIn the exploration phase players take turns (in order of their positions on the harmony track) to draft cards and discovery tiles from the current age.\n\nThen, players move their camels, possibly visiting the other players' wonders for various effects and rewards.\n\nThen follows the action phase, which is played simultaneously by all players:\n\nEach player has a civilization board with a timeline, where they can play up to 4 cards. As new cards are played, older cards are pushed out of the timeline, and goes into the player's heritage.\n\nPlayers use their workers to activate cards in their timeline, as well as action boxes on their civilization boards and their own wonders.\n\nAll activations provide various rewards such as resources or advancements on the culture track (to gain wonders and new workers), on the science track (to unlock technologies on the player's technology board), or on the ship track, the flight track or even the space track (giving access to various rare luxury resources). Luxuries can be used to upgrade your cards' effects, and when luxuries are moved into your heritage, they continue to provide permanent passive income.\n\nAt the end of the second and fourth round, a new age begins, and new cards and discovery tiles are introduced to the players.\n\n&mdash;description from the designer\n\n",
+    "image": "https://cf.geekdo-images.com/YrHXIu4shaLJ5zqQtHDc9w__original/img/l5vRstmSyuqv3-jnj_kGtEhAwdg=/0x0/filters:format(png)/pic9389424.png",
+    "thumbnail": "https://cf.geekdo-images.com/YrHXIu4shaLJ5zqQtHDc9w__small/img/oTfwOhvFJPqNsOwWs4obdw7Hbd4=/fit-in/200x150/filters:strip_icc()/pic9389424.png",
+    "link": "https://boardgamegeek.com/thing/462479",
+    "minPlayers": "1",
+    "maxPlayers": "5",
+    "yearPublished": "2026",
+    "playingTime": "90",
+    "minPlayingTime": "90",
+    "maxPlayingTime": "90",
+    "bestAtCount": [
+      1
+    ],
+    "averageRating": "7.60223",
+    "averageWeight": "2.86",
+    "boardGameRank": "4127",
+    "mechanics": [
+      "Tech Trees / Tech Tracks",
+      "Variable Player Powers",
+      "Worker Placement"
+    ],
+    "categories": [
+      "Civilization"
+    ],
+    "designers": [
+      "Kenneth Minde",
+      "Kristian Amundsen Østby"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=Qr-ORKnrtlg"
+  }
+}

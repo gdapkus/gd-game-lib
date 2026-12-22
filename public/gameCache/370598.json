@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-12-03T23:07:29.287Z",
+  "timestamp": "2026-12-21T20:27:25.041Z",
   "gameDetails": {
     "id": "370598",
     "name": "Trailblazers: Travel Edition",
@@ -15,12 +15,11 @@
     "minPlayingTime": "30",
     "maxPlayingTime": "30",
     "bestAtCount": [
-      3,
-      4
+      3
     ],
-    "averageRating": "7.17657",
-    "averageWeight": "1.8",
-    "boardGameRank": "5401",
+    "averageRating": "7.1305",
+    "averageWeight": "1.7778",
+    "boardGameRank": "4772",
     "mechanics": [
       "Closed Drafting",
       "End Game Bonuses",
@@ -40,6 +39,7 @@
     ],
     "designers": [
       "Ryan Courtney"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=TdeFvcms29E"
   }
 }

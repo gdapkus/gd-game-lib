@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:07:29.063Z",
+  "timestamp": "2026-12-21T20:01:35.164Z",
   "gameDetails": {
     "id": "446610",
     "name": "Flash Point: Golden State Heroes",
@@ -8,16 +8,16 @@
     "image": "https://cf.geekdo-images.com/vhrHG74NDEaPgR8YuxHJzw__original/img/3PycmDnsMzcwP-MB-9H1TbLwQes=/0x0/filters:format(jpeg)/pic8888273.jpg",
     "thumbnail": "https://cf.geekdo-images.com/vhrHG74NDEaPgR8YuxHJzw__small/img/BQ4g8Ce_gOkVi0_U5Z7oiW9eI2M=/fit-in/200x150/filters:strip_icc()/pic8888273.jpg",
     "link": "https://boardgamegeek.com/thing/446610",
-    "minPlayers": "2",
+    "minPlayers": "1",
     "maxPlayers": "6",
     "yearPublished": "2026",
     "playingTime": "45",
     "minPlayingTime": "45",
     "maxPlayingTime": "45",
     "bestAtCount": null,
-    "averageRating": "7.67802",
+    "averageRating": "7.76048",
     "averageWeight": "2.6667",
-    "boardGameRank": "15658",
+    "boardGameRank": "13260",
     "mechanics": [
       "Action Points",
       "Cooperative Game",
@@ -41,6 +41,6 @@
       "Chris Leder",
       "Kevin Rodgers"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=WWbHNx6ineQ"
+    "videoLink": "https://www.youtube.com/watch?v=_EtZ2cqtGTg"
   }
 }

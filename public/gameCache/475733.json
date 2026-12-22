@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-12-21T20:37:27.006Z",
+  "gameDetails": {
+    "id": "475733",
+    "name": "Inferno: Collector's Edition",
+    "type": "boardgame",
+    "description": "Inferno: Collector&rsquo;s Edition brings together Inferno, Inferno: 1348, Papal Bulls, Plutus & Phlegyas, and Virgil, Charon & Lucifer in a single deluxe box. Conceived as the definitive edition of Inferno, it combines the complete game system with exclusive modules, additional gameplay content, and extensively upgraded components.\n\nInferno\nIn Inferno, players lead rival Families competing to become the most infamous in medieval Florence and the underworld beneath it.\nIn Florence, Family Members visit Locations, gather resources, expand their Towers, and accuse Sinners. Below the city, their ancestors guide the Souls of the condemned through the nine circles of Hell, seeking to deliver each one to the punishment reserved for its Sin.\nEvery turn links both worlds. During the Hell Phase, a player moves a Soul deeper into Hell. Its destination determines where that player may act during the Florence Phase. \nThe Family with the most Infamy at the end of the game wins.\n\nInferno: 1348\nInferno: 1348 brings the Black Death to Florence through a collection of standalone modules, ranging from small additions to major new systems. Players can combine these modules as they wish to shape the complexity and style of each game.\n&bull;    The Great Pestilence: The plague spreads across Florence, infecting Locations and filling the city with Rats. Families must face Misfortunes, adapt to changing actions, and decide whether the creatures climbing their Scaffolds are a burden or an opportunity.\n&bull;    Merchants of Ravenna: This module extends the game beyond Florence with a new board. Players send Family Members east to claim Pacts, forge Alliances and gain asymmetric abilities.\n&bull;    Builders: This module introduces Alabaster floors that create new combos. Centaurs, Edicts, new Fraud cards, and double-sided Locations add further variety and replayability.\n&bull;    Solo Challenges: Inferno: 1348 also includes three additional Challenges for solo play, each with its own setup changes, restrictions, objectives, and three difficulty levels.\n\nAdditional Expansions and Exclusive Content\nPapal Bulls, Plutus & Phlegyas, and Virgil, Charon & Lucifer expand the game even further.\n&bull;    Plutus, Phlegyas, Charon, and Lucifer complete the Council of Guardians, increasing their number from six to ten. Each introduces a different way to manipulate the movement, order, or fate of Souls in Hell.\n&bull;    Papal Bulls and The Encounter: Papal Bulls grant their bearers exceptional privileges, allowing them to bend or bypass established rules. The Encounter introduces Virgil and an alternative ending in which he climbs through Hell as Dante descends, bringing the game to an end when the two poets finally meet.\n&bull;    Exclusive mini expansions:\n\n         The Kingdom of Rats\n         Temptations\n         New Edicts, contains 4 Edicts of Penance + 4 Edicts of Restraint\n    \n\n\n&bull;    Further exclusive content:\n\n         2 new Family cards\n         2 Alliances\n         2 Ravenna Pacts\n         4 additional Papal Bulls created specifically for this edition\n    \n\n\nDeluxe Components\nThe Collector&rsquo;s Edition includes extensive component upgrades:\n\n     2 three-dimensional Walls of Dis, one for games with one or two players and another for games with three or four players + 20 Spires in the player colors\n     Miniatures for all 10 Guardians\n     66 Guardian-specific three-dimensional PVC elements\n     Double-layered boards\n     Double-sided screen-printed meeples\n     Three-dimensional Rats\n     Numerous other component upgrades\n\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/4K6P22gttRenjYbx85bd2Q__original/img/nJE_oidqNRDB0sIi2zq4qo0187Q=/0x0/filters:format(png)/pic9715580.png",
+    "thumbnail": "https://cf.geekdo-images.com/4K6P22gttRenjYbx85bd2Q__small/img/Vg2O9-CQMkjMmxZBRt28bnpXY6A=/fit-in/200x150/filters:strip_icc()/pic9715580.png",
+    "link": "https://boardgamegeek.com/thing/475733",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      1,
+      4
+    ],
+    "averageRating": "9.39091",
+    "averageWeight": "3",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "End Game Bonuses",
+      "Grid Movement",
+      "Loans",
+      "Market",
+      "Matching",
+      "Movement Points",
+      "Multi-Use Cards",
+      "Race",
+      "Resource Queue",
+      "Variable Set-up",
+      "Worker Placement",
+      "Worker Placement, Different Worker Types"
+    ],
+    "categories": [
+      "Ancient",
+      "Economic",
+      "Fantasy",
+      "Horror",
+      "Medieval",
+      "Miniatures",
+      "Novel-based"
+    ],
+    "designers": [
+      "Fernando Eduardo Sánchez"
+    ],
+    "videoLink": null
+  }
+}

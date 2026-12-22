@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-21T19:52:15.322Z",
+  "gameDetails": {
+    "id": "462012",
+    "name": "Carl v. Linné",
+    "type": "boardgame",
+    "description": "Carl von Linn&eacute; is a strategic board game set in the early 18th century, where players take on the roles of natural historians inspired by the work of Carl Linnaeus and his contemporaries. Through exploring distant regions, collecting and researching specimens, cultivating botanical gardens, corresponding with scientific institutions, and publishing influential books, players gradually build knowledge and reputation. By carefully managing actions through a unique lens system and balancing fieldwork with scholarly study, players compete to contribute most to the emerging system of taxonomy and leave a lasting mark on the history of natural science.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/F1uoScNNSs4sSWbrjL3kEQ__original/img/JS1agp7EUXHR7mXf8VbLJgefdj0=/0x0/filters:format(jpeg)/pic9527999.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/F1uoScNNSs4sSWbrjL3kEQ__small/img/pWMcNxmCFj-5eRzs0DysBx395To=/fit-in/200x150/filters:strip_icc()/pic9527999.jpg",
+    "link": "https://boardgamegeek.com/thing/462012",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      2,
+      3
+    ],
+    "averageRating": "8.09846",
+    "averageWeight": "3.8511",
+    "boardGameRank": "4824",
+    "mechanics": [
+      "Action Points",
+      "Action Retrieval",
+      "Area Movement",
+      "End Game Bonuses",
+      "Income",
+      "Movement Points",
+      "Track Movement",
+      "Variable Player Powers",
+      "Worker Placement, Different Worker Types"
+    ],
+    "categories": [
+      "Educational",
+      "Exploration",
+      "Nautical",
+      "Travel"
+    ],
+    "designers": [
+      "Michal Peichl"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=RI6cTCad1Y0"
+  }
+}

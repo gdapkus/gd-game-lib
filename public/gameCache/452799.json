@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-21T20:39:53.518Z",
+  "gameDetails": {
+    "id": "452799",
+    "name": "De Zoektocht naar El Dorado: Dobbelavontuur",
+    "type": "boardgame",
+    "description": "Deep in the dense jungle of South America lies El Dorado, the city of gold. With a specialized team, you try to tame the jungle, win the trust of the indigenous population, and find this lost city. In this roll & explore game, you must cleverly navigate the path to victory by choosing the right dice. Through four expeditions, each with its own playing field and story, you race against your fellow players for the win. Exciting, adventurous, and above all, super fun; with this dice edition of the famous board game, you will unravel the secrets of El Dorado like never before!\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/2c6xVxJx4ZPAuJYr2Y9zaQ__original/img/qqWHP6exe4NW7ceaTvt_4_d4yas=/0x0/filters:format(jpeg)/pic9062343.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/2c6xVxJx4ZPAuJYr2Y9zaQ__small/img/sU6y3aTDC0M92a38vBtXp8yzGbE=/fit-in/200x150/filters:strip_icc()/pic9062343.jpg",
+    "link": "https://boardgamegeek.com/thing/452799",
+    "minPlayers": "2",
+    "maxPlayers": "4",
+    "yearPublished": "2025",
+    "playingTime": "45",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "45",
+    "bestAtCount": null,
+    "averageRating": "6.27",
+    "averageWeight": "2",
+    "boardGameRank": "19490",
+    "mechanics": [
+      "Dice Rolling",
+      "Paper-and-Pencil"
+    ],
+    "categories": [
+      "Adventure",
+      "Dice",
+      "Exploration",
+      "Racing"
+    ],
+    "designers": [
+      "Reiner Knizia"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=Ln6yehCP-fY"
+  }
+}

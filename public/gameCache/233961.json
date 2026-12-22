@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-21T19:52:20.581Z",
+  "gameDetails": {
+    "id": "233961",
+    "name": "Claim",
+    "type": "boardgame",
+    "description": "The King is dead! What happened? Nobody really knows, but he was found face down in a wine barrel this morning. It could have been either foul play or his own thirst that did him in. Regardless, the King is dead without any known heirs, so it's up to the five factions of the realm to decide who will be the new king: Will it be you or your opponent? Do you have what it takes to win over the realm's factions?\n\nClaim is played in two distinct phases. In phase one, each player gets a hand of cards that they use to recruit followers. In phase two, they use the followers from phase one to compete and win over the five factions of the realms. Each faction has a special power that affects play, and powers can be different in each phase! At the end of the game, the player who has the majority of followers of a faction wins that faction's vote, and whoever wins the vote of at least three factions wins the game!\n\n",
+    "image": "https://cf.geekdo-images.com/XTnU0KdAC1l4WxxGr46F-g__original/img/HpGvBwJ-yjUkDT3Y0ZQuJgYY84s=/0x0/filters:format(jpeg)/pic3714302.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/XTnU0KdAC1l4WxxGr46F-g__small/img/68PxtuISom2wysDawXSuHaIdT5U=/fit-in/200x150/filters:strip_icc()/pic3714302.jpg",
+    "link": "https://boardgamegeek.com/thing/233961",
+    "minPlayers": "2",
+    "maxPlayers": "2",
+    "yearPublished": "2017",
+    "playingTime": "25",
+    "minPlayingTime": "25",
+    "maxPlayingTime": "25",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "6.88887",
+    "averageWeight": "1.65",
+    "boardGameRank": "1464",
+    "mechanics": [
+      "Area Majority / Influence",
+      "Auction / Bidding",
+      "Auction: Once Around",
+      "Trick-taking"
+    ],
+    "categories": [
+      "Card Game",
+      "Fantasy"
+    ],
+    "designers": [
+      "Scott Almes"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=WjWB6wyO0no"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-12-26T20:00:16.224Z",
+  "timestamp": "2026-12-21T22:35:17.475Z",
   "gameDetails": {
     "id": "349750",
     "name": "Molly House",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "7.43958",
-    "averageWeight": "3.7374",
-    "boardGameRank": "2257",
+    "averageRating": "7.28705",
+    "averageWeight": "3.75",
+    "boardGameRank": "2095",
     "mechanics": [
       "Multi-Use Cards",
       "Negotiation",
@@ -31,6 +31,7 @@
       "Traitor Game"
     ],
     "categories": [
+      "Age of Reason",
       "Bluffing",
       "Card Game",
       "Deduction"
@@ -38,6 +39,7 @@
     "designers": [
       "Jo Kelly",
       "Cole Wehrle"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=zerrKGAAH1M"
   }
 }

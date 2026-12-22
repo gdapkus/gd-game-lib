@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:07:07.028Z",
+  "timestamp": "2026-12-21T20:01:14.141Z",
   "gameDetails": {
     "id": "446699",
     "name": "Ants",
@@ -17,16 +17,17 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.79042",
-    "averageWeight": "3.7188",
-    "boardGameRank": "2125",
+    "averageRating": "7.7838",
+    "averageWeight": "3.6964",
+    "boardGameRank": "1552",
     "mechanics": [
       "End Game Bonuses",
       "Hand Management",
       "Hexagon Grid",
       "Income",
       "Open Drafting",
-      "Roles with Asymmetric Information",
+      "Tags",
+      "Variable Player Powers",
       "Variable Set-up",
       "Worker Placement, Different Worker Types"
     ],
@@ -39,6 +40,6 @@
       "Renato Ciervo",
       "Andrea Robbiani"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=xXtfGo7QXQQ"
+    "videoLink": "https://www.youtube.com/watch?v=5tBjRFvSe-M"
   }
 }

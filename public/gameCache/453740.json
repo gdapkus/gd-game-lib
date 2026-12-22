@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-15T16:47:18.915Z",
+  "timestamp": "2026-12-21T19:56:13.655Z",
   "gameDetails": {
     "id": "453740",
     "name": "Container",
@@ -17,16 +17,16 @@
     "bestAtCount": [
       5
     ],
-    "averageRating": "7.97754",
-    "averageWeight": "2.9189",
-    "boardGameRank": "2791",
+    "averageRating": "7.83209",
+    "averageWeight": "2.8734",
+    "boardGameRank": "1010",
     "mechanics": [
       "Auction / Bidding",
       "Closed Economy Auction",
       "Commodity Speculation",
       "Loans",
       "Pick-up and Deliver",
-      "Set Collection"
+      "Victory Points as a Resource"
     ],
     "categories": [
       "Economic",
@@ -37,6 +37,7 @@
       "Franz-Benno Delonge",
       "Thomas Ewert",
       "Kevin Nesbitt"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=jObOBbM0p9E"
   }
 }

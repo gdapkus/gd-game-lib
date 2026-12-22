@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T01:32:03.987Z",
+  "timestamp": "2026-12-21T19:59:07.523Z",
   "gameDetails": {
     "id": "363369",
     "name": "Starship Captains",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.11886",
+    "averageRating": "7.1082",
     "averageWeight": "2.3571",
-    "boardGameRank": "1599",
+    "boardGameRank": "1624",
     "mechanics": [
       "End Game Bonuses",
       "Open Drafting",
@@ -35,6 +35,6 @@
     "designers": [
       "Peter B. Hoffgaard"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=4_c7Z4MWqbo"
+    "videoLink": "https://www.youtube.com/watch?v=Xf2TNijKMwI"
   }
 }

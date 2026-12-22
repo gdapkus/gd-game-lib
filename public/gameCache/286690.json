@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:06:12.622Z",
+  "timestamp": "2026-12-21T20:00:21.487Z",
   "gameDetails": {
     "id": "286690",
     "name": "Shinjuku",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "7.25925",
+    "averageRating": "7.22368",
     "averageWeight": "2.5",
-    "boardGameRank": "5289",
+    "boardGameRank": "5189",
     "mechanics": [
       "Hand Management",
       "Network and Route Building",
@@ -34,6 +34,6 @@
     "designers": [
       "Gary Kacmarcik"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=zusBL8qNYOw"
+    "videoLink": "https://www.youtube.com/watch?v=UiZ0vxptsiU"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:10:24.312Z",
+  "timestamp": "2026-12-21T20:34:32.400Z",
   "gameDetails": {
     "id": "311900",
     "name": "Votes for Women",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.44202",
-    "averageWeight": "2.3182",
-    "boardGameRank": "2481",
+    "averageRating": "7.43305",
+    "averageWeight": "2.3235",
+    "boardGameRank": "2468",
     "mechanics": [
       "Area Majority / Influence",
       "Campaign / Battle Card Driven",

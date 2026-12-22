@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-21T19:55:20.294Z",
+  "gameDetails": {
+    "id": "479635",
+    "name": "The Travels of Isabella Lucy Bird",
+    "type": "boardgame",
+    "description": "In 1878, British traveler Isabella Lucy Bird set out on a journey through Japan, traveling from Yokohama through the northern regions of the country toward Biratori in Hokkaido. In The Travels of Isabella Bird, players follow in her footsteps &mdash; or take their own routes &mdash; while recording the places they visit and the experiences they gather along the way.\n\nThe game is a roll-and-write with dice drafting, played over 12 rounds. Each round, players choose a pair of colored dice and use them to perform actions: gather materials representing horses, nature, culture, and faith; travel between connected towns on the map; or acquire journal cards. Higher die values generally allow stronger actions, but each die value is also recorded in a color-specific column on the player sheet. Creating long ascending sequences of numbers in these columns awards bonus points, so choosing the strongest die is not always the best option. Players can also complete journal cards by spending the required materials, gaining their effects and adding them to their record of the journey.\n\nAt the end of the game, players score points for completed journal cards, ascending sequences in their dice records, and the towns they have both visited and written about. A town counts as a &ldquo;documented town&rdquo; when the player has visited it on the map and completed a matching journal card, making it important to coordinate travel plans with the journals they choose to complete. Additional scoring comes from other elements of the journey, while overfilling dice-record columns can cause penalties. The player with the most points after 12 rounds wins.\n\n",
+    "image": "https://cf.geekdo-images.com/KH8tPrQcaR7trgqOhD9D-g__original/img/lCoTE8keD29jj3ynNMqYNHhpsMM=/0x0/filters:format(png)/pic9819868.png",
+    "thumbnail": "https://cf.geekdo-images.com/KH8tPrQcaR7trgqOhD9D-g__small/img/7u_nPJH6bSiFUrT88bb3-BFwjFw=/fit-in/200x150/filters:strip_icc()/pic9819868.png",
+    "link": "https://boardgamegeek.com/thing/479635",
+    "minPlayers": "1",
+    "maxPlayers": "6",
+    "yearPublished": "2026",
+    "playingTime": "60",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "60",
+    "bestAtCount": [
+      1,
+      4,
+      6
+    ],
+    "averageRating": "6.92931",
+    "averageWeight": "2.25",
+    "boardGameRank": "16619",
+    "mechanics": [
+      "Contracts",
+      "Dice Rolling",
+      "Paper-and-Pencil",
+      "Solo / Solitaire Game"
+    ],
+    "categories": [
+      "Travel"
+    ],
+    "designers": [
+      "Isao Mukai"
+    ],
+    "videoLink": null
+  }
+}

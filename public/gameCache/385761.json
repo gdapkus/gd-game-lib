@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-11-26T20:53:19.464Z",
+  "timestamp": "2026-12-21T22:34:55.934Z",
   "gameDetails": {
     "id": "385761",
     "name": "Faraway",
@@ -11,15 +11,15 @@
     "minPlayers": "2",
     "maxPlayers": "6",
     "yearPublished": "2023",
-    "playingTime": "30",
-    "minPlayingTime": "15",
-    "maxPlayingTime": "30",
+    "playingTime": "25",
+    "minPlayingTime": "25",
+    "maxPlayingTime": "25",
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.55173",
-    "averageWeight": "1.9111",
-    "boardGameRank": "266",
+    "averageRating": "7.53407",
+    "averageWeight": "1.9498",
+    "boardGameRank": "254",
     "mechanics": [
       "Constrained Bidding",
       "End Game Bonuses",
@@ -38,6 +38,7 @@
     "designers": [
       "Johannes Goupy",
       "Corentin Lebrat"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=VLlUMD7w6A4"
   }
 }

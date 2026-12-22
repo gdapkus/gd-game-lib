@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:48:36.517Z",
+  "timestamp": "2026-12-21T19:58:56.911Z",
   "gameDetails": {
     "id": "373106",
     "name": "Sky Team",
@@ -17,8 +17,8 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "8.11664",
-    "averageWeight": "2.0453",
+    "averageRating": "8.10355",
+    "averageWeight": "2.0435",
     "boardGameRank": "32",
     "mechanics": [
       "Communication Limits",

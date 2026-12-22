@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-21T20:37:53.971Z",
+  "gameDetails": {
+    "id": "462742",
+    "name": "Morty Sorty Magic Shop",
+    "type": "boardgame",
+    "description": "The 2 to 4 aspiring sorting masters must skillfully arrange the ingredient jars on the shelves. Competing for the owner's favor, the young magical talents gradually fill their own shelf board, which consists of three rows, with an ingredient jar from the selection drawn for the round.\n\nEveryone takes turns choosing a tile.\n\nStrict but simple rules apply: The lid color determines which shelf the jar can be placed on, while the numbers in each row must be in ascending order.\n\nThe magical kittens and special jars earned through gameplay give players small but significant advantages when stocking shelves.\n\nThus, the shelves fill up slowly but surely until the bag of ingredient jars is empty. Then comes the moment of truth for the apprentices: Who has organized their shelves most cleverly and collected the most star points through matching ingredients, complete rows of shelves, scoring scrolls, and badges?\n\nScoring rules: \nFor each ingredient you receive points according to the table depending on the number of tiles you have.\n\n",
+    "image": "https://cf.geekdo-images.com/jcaf3UgefVKOrIXt3ijpGA__original/img/t8_JD6Mbhevx9RVakmbph_A-cpE=/0x0/filters:format(jpeg)/pic9477824.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/jcaf3UgefVKOrIXt3ijpGA__small/img/VT10NUDvLqJUn6RuGu9KMdwZ5uY=/fit-in/200x150/filters:strip_icc()/pic9477824.jpg",
+    "link": "https://boardgamegeek.com/thing/462742",
+    "minPlayers": "2",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "30",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "30",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "7.10954",
+    "averageWeight": "1.7407",
+    "boardGameRank": "5416",
+    "mechanics": [
+      "Chaining",
+      "End Game Bonuses",
+      "Open Drafting",
+      "Set Collection",
+      "Tile Placement"
+    ],
+    "categories": [
+      "Fantasy"
+    ],
+    "designers": [
+      "Markus Slawitscheck"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=4TmqCI6kaiU"
+  }
+}

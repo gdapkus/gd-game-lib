@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-11-26T20:02:19.528Z",
+  "timestamp": "2026-12-21T20:33:49.172Z",
   "gameDetails": {
     "id": "322703",
     "name": "Death Valley",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "6.73819",
-    "averageWeight": "1.8367",
-    "boardGameRank": "3376",
+    "averageRating": "6.70316",
+    "averageWeight": "1.7963",
+    "boardGameRank": "3512",
     "mechanics": [
       "Pattern Building",
       "Push Your Luck",
@@ -33,6 +33,7 @@
     ],
     "designers": [
       "Kevin Ellenburg"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=m15xbpUfzb4"
   }
 }

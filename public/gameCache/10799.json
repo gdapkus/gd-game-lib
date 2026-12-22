@@ -1,1 +1,42 @@
-{"timestamp":"2024-11-13T00:44:36.921Z","gameDetails":{"id":"10799","name":"Old Maid","type":"boardgame","description":"Old Maid is a traditional children's game. You can buy a deck of cards designed for the game, but it can be easily played with a standard deck of cards:&#10;&#10;Throw away all but one of the queens from the deck. You won't use the &quot;extra queens&quot; during play. (You may also want to throw out all black cards or all red cards to speed up the game). Deal all the cards out to the players. Players put down any pairs they have, then keep the rest of their cards in their hand, hidden from their opponents. From here on, take turns; on your turn, draw a card from any other player. If you made a pair, then put it down.&#10;&#10;In the end, all cards except the &quot;old maid&quot; (the one queen left in the deck) will be down in pairs. Whoever holds that card loses! Everybody else wins!&#10;&#10;The best part of this game is seeing another player draw the old maid away from you. You're supposed to keep it a secret when this happens (because other players will avoid drawing from the victim if they know that they risk the old maid by doing so), but young children usually laugh or gloat when the old maid gets taken from them. Adults playing can make the victim feel better by trying to draw the maid away from them.&#10;&#10;","image":"https://cf.geekdo-images.com/9QL7TWE8aCatn3Lfm9sNUA__original/img/nrIXhAe4g7byRgwaQWJ9VU_MM7I=/0x0/filters:format(jpeg)/pic253001.jpg","thumbnail":"https://cf.geekdo-images.com/9QL7TWE8aCatn3Lfm9sNUA__thumb/img/WYee6FonUxloPHdMtoPqGq5dwVY=/fit-in/200x150/filters:strip_icc()/pic253001.jpg","link":"https://boardgamegeek.com/thing/10799","minPlayers":"2","maxPlayers":"6","yearPublished":"1874","playingTime":"5","minPlayingTime":"5","maxPlayingTime":"5","bestAtCount":[4],"averageRating":"3.70221","averageWeight":"1.0444","boardGameRank":"27415","mechanics":["Hand Management","Hot Potato","Set Collection"],"categories":["Animals","Bluffing","Card Game","Children's Game","Comic Book / Strip","Novel-based","Sports"],"designers":["(Uncredited)"]}}
+{
+  "timestamp": "2026-12-21T21:08:07.878Z",
+  "gameDetails": {
+    "id": "10799",
+    "name": "Old Maid",
+    "type": "boardgame",
+    "description": "Old Maid is a traditional children's game. You can buy a deck of cards designed for the game, but it can be easily played with a standard deck of cards:\n\nThrow away all but one of the queens from the deck. You won't use the \"extra queens\" during play. (You may also want to throw out all black cards or all red cards to speed up the game). Deal all the cards out to the players. Players put down any pairs they have, then keep the rest of their cards in their hand, hidden from their opponents. From here on, take turns; on your turn, draw a card from any other player. If you made a pair, then put it down.\n\nIn the end, all cards except the \"old maid\" (the one queen left in the deck) will be down in pairs. Whoever holds that card loses! Everybody else wins!\n\nThe best part of this game is seeing another player draw the old maid away from you. You're supposed to keep it a secret when this happens (because other players will avoid drawing from the victim if they know that they risk the old maid by doing so), but young children usually laugh or gloat when the old maid gets taken from them. Adults playing can make the victim feel better by trying to draw the maid away from them.\n\n",
+    "image": "https://cf.geekdo-images.com/UKKTv_tLR0BkO2SgJgaB1Q__original/img/131MQHrzm3gcaHsTknqTDagcq0s=/0x0/filters:format(png)/pic9453538.png",
+    "thumbnail": "https://cf.geekdo-images.com/UKKTv_tLR0BkO2SgJgaB1Q__small/img/LOg1eoqa1XGc2Zv8uE51yeggRL8=/fit-in/200x150/filters:strip_icc()/pic9453538.png",
+    "link": "https://boardgamegeek.com/thing/10799",
+    "minPlayers": "2",
+    "maxPlayers": "6",
+    "yearPublished": "1874",
+    "playingTime": "5",
+    "minPlayingTime": "5",
+    "maxPlayingTime": "5",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "3.77778",
+    "averageWeight": "1.0423",
+    "boardGameRank": "31989",
+    "mechanics": [
+      "Hand Management",
+      "Hot Potato",
+      "Set Collection"
+    ],
+    "categories": [
+      "Animals",
+      "Bluffing",
+      "Card Game",
+      "Children's Game",
+      "Comic Book / Strip",
+      "Novel-based",
+      "Sports"
+    ],
+    "designers": [
+      "(Uncredited)"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=jku2jfnFUu0"
+  }
+}

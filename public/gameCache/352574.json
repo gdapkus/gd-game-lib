@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:45:02.390Z",
+  "timestamp": "2026-12-21T20:34:10.872Z",
   "gameDetails": {
     "id": "352574",
     "name": "Fit to Print",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "7.30043",
-    "averageWeight": "2.1163",
-    "boardGameRank": "1053",
+    "averageRating": "7.28717",
+    "averageWeight": "2.1053",
+    "boardGameRank": "1061",
     "mechanics": [
       "Closed Drafting",
       "End Game Bonuses",

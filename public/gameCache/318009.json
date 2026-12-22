@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-11-26T19:57:36.791Z",
+  "timestamp": "2026-12-21T22:33:12.431Z",
   "gameDetails": {
     "id": "318009",
     "name": "Dinosaur Island: Rawr 'n Write",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.67243",
-    "averageWeight": "2.8407",
-    "boardGameRank": "615",
+    "averageRating": "7.64523",
+    "averageWeight": "2.8607",
+    "boardGameRank": "632",
     "mechanics": [
       "Connections",
       "Dice Rolling",
@@ -38,6 +38,7 @@
       "Brian Lewis",
       "David McGregor",
       "Marissa Misura"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=wIk1Qt7MyvU"
   }
 }

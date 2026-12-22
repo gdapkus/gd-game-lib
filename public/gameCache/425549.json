@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-11-06T04:13:35.601Z",
+  "timestamp": "2026-12-21T22:34:45.200Z",
   "gameDetails": {
     "id": "425549",
     "name": "Moon Colony Bloodbath",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "7.59374",
-    "averageWeight": "2.1702",
-    "boardGameRank": "1333",
+    "averageRating": "7.6202",
+    "averageWeight": "2.1749",
+    "boardGameRank": "384",
     "mechanics": [
       "Deck, Bag, and Pool Building",
       "Delayed Purchase",
@@ -33,6 +33,7 @@
     ],
     "designers": [
       "Donald X. Vaccarino"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=63YY5GwWeJU"
   }
 }

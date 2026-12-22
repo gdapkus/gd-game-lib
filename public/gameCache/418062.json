@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-21T19:54:16.835Z",
+  "gameDetails": {
+    "id": "418062",
+    "name": "Railroad Tiles",
+    "type": "boardgame",
+    "description": "Railroad Tiles, a sequel to the roll-and-write series Railroad Ink, is a quick-playing tile placement game in which you pick tiles and place routes to build an interconnected community.\n\nThe game is played over eight rounds. You start each round by drafting your tiles from the sets available in the common pool, then you place your routes in front of you, trying to make as many connections as possible; be careful not to lock yourself in with choices that are too constraining. Each round, you can also place cars, trains, or travelers to populate the tiny little landscape you're creating - as long as you have free space on your tiles. The available actions change from round to round, so you need to prepare in advance!\n\nThe more pieces of the same kind each new placement connects to, the more points you earn. You can also score bonus points at game's end for placing tiles in a large rectangle without gaps and for creating sets of three adjacent city tiles.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/yTbY__1knIb6nnekvUHGkw__original/img/pgU3b1X5P-SmmcMKfOw2SymLeQ4=/0x0/filters:format(png)/pic8296003.png",
+    "thumbnail": "https://cf.geekdo-images.com/yTbY__1knIb6nnekvUHGkw__small/img/m1JE8msKppM_dhkvocj1GlHHyTU=/fit-in/200x150/filters:strip_icc()/pic8296003.png",
+    "link": "https://boardgamegeek.com/thing/418062",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2025",
+    "playingTime": "45",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "45",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "7.44374",
+    "averageWeight": "1.7377",
+    "boardGameRank": "1620",
+    "mechanics": [
+      "Connections",
+      "Map Addition",
+      "Pattern Building",
+      "Tile Placement",
+      "Turn Order: Claim Action"
+    ],
+    "categories": [
+      "Trains",
+      "Transportation"
+    ],
+    "designers": [
+      "Hjalmar Hach",
+      "Lorenzo Silva"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=EnI5MzP2Hag"
+  }
+}

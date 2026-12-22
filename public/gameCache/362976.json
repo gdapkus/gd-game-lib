@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:43:50.665Z",
+  "timestamp": "2026-12-21T20:34:00.076Z",
   "gameDetails": {
     "id": "362976",
     "name": "Beacon Patrol",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.0742",
-    "averageWeight": "1.4342",
-    "boardGameRank": "1874",
+    "averageRating": "7.03448",
+    "averageWeight": "1.4198",
+    "boardGameRank": "1878",
     "mechanics": [
       "Cooperative Game",
       "Grid Movement",
@@ -33,6 +33,6 @@
     "designers": [
       "Torben Ratzlaff"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=VWX8l-kXxgM"
+    "videoLink": "https://www.youtube.com/watch?v=LG9xpPkyWOA"
   }
 }

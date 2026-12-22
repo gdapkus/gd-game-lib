@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-21T20:38:26.448Z",
+  "gameDetails": {
+    "id": "117663",
+    "name": "Dicey Waters",
+    "type": "boardgame",
+    "description": "Piraten Kapern (\"Capturing Pirates\") is the German version of the 2011 game Otsarot o Tsarot, published by Shafir Games in Hebrew and English. It's part of a line of combined dice-and-card games that publisher AMIGO Spiel introduced in 2012.\n\nAs you might expect with a game titled Piraten Kapern, players must set off in search of treasure, pushing themselves to find as much as possible without losing their heads.\n\nAt the start of a turn, the active player rolls the eight special dice. He must set aside any skulls rolled, and his turn ends immediately with no score if he rolls a third skull. The player is free to set aside any number of other dice, rerolling the rest. He may continue to do this until the skulls get him or he stops. He then scores for dice combinations, with a three-of-a-kind earning 100 points, a four-of-a-kind 200 points, and so on all the way up to an eight-of-a-kind earning 4,000 points. Each gold or diamond showing is worth 100 points on its own. A player earns a 500 point bonus if all eight dice score.\nIf a player is not able to set aside any valid dice, all points are lost.\n\nIf a player rolls four or more skulls on his first roll, he heads to Skull Island for the turn, setting aside those skulls and continuing to roll as long as he sets aside at least one skull each time. Once he stops, all other players lose 100 points for each skull showing.\n\nBefore a player starts to roll for his turn, however, he draws a card from the pirate deck, which affects what's possible on that turn: He might score double for the treasure he collects, or need to roll sabers to fight off other pirates, or receive a free diamond or gold coin, or be able to score treasure even if he collect three skulls.\n\nOnce a player reaches 6,000 points, all other players take one final turn, then the player with the most points wins.\n\n",
+    "image": "https://cf.geekdo-images.com/2YhHWIh5R0wbzowjIHseWg__original/img/IAEh3zHTMADIHj0qWodLYtYQhk0=/0x0/filters:format(png)/pic9745292.png",
+    "thumbnail": "https://cf.geekdo-images.com/2YhHWIh5R0wbzowjIHseWg__small/img/oUsuLm7a32cJo4gTBldD3g9QfCU=/fit-in/200x150/filters:strip_icc()/pic9745292.png",
+    "link": "https://boardgamegeek.com/thing/117663",
+    "minPlayers": "2",
+    "maxPlayers": "5",
+    "yearPublished": "2012",
+    "playingTime": "30",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "30",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "6.40371",
+    "averageWeight": "1.0965",
+    "boardGameRank": "3290",
+    "mechanics": [
+      "Dice Rolling",
+      "Die Icon Resolution",
+      "Push Your Luck",
+      "Race",
+      "Re-rolling and Locking",
+      "Score-and-Reset Game",
+      "Set Collection"
+    ],
+    "categories": [
+      "Dice",
+      "Fighting",
+      "Pirates"
+    ],
+    "designers": [
+      "Haim Shafir"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=AeaUMooXxW0"
+  }
+}

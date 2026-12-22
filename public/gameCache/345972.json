@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T19:49:55.787Z",
+  "timestamp": "2026-12-21T19:57:27.541Z",
   "gameDetails": {
     "id": "345972",
     "name": "Cat in the Box: Deluxe Edition",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "7.429",
-    "averageWeight": "2.0455",
-    "boardGameRank": "376",
+    "averageRating": "7.41929",
+    "averageWeight": "2.0518",
+    "boardGameRank": "388",
     "mechanics": [
       "Enclosure",
       "Hand Management",
@@ -33,6 +33,6 @@
     "designers": [
       "Muneyuki Yokouchi (横内宗幸)"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=yAFlEWiIw2M"
+    "videoLink": "https://www.youtube.com/watch?v=oZFK8iQZKTg"
   }
 }

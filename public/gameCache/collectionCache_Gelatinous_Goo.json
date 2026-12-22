@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-15T16:57:56.721Z",
+  "timestamp": "2026-12-21T20:12:27.832Z",
   "games": [
     {
       "id": "177590",
@@ -1249,7 +1249,7 @@
       "name": "Aquaria",
       "image": "https://cf.geekdo-images.com/44BwMuvFoPjaHHmLZH8sGQ__original/img/zVC4KVw2_QPAF0oQgpfxaMRo-wo=/0x0/filters:format(jpeg)/pic8822242.jpg",
       "thumbnail": "https://cf.geekdo-images.com/44BwMuvFoPjaHHmLZH8sGQ__small/img/ckCn6SFSeTdK_sE7njUJYQ0rPLw=/fit-in/200x150/filters:strip_icc()/pic8822242.jpg",
-      "lastmodified": "2026-02-08 14:56:33",
+      "lastmodified": "2026-09-18 11:56:28",
       "numplays": "0",
       "status": {
         "own": false,
@@ -1258,8 +1258,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 3,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2026-02-08 14:56:33",
@@ -1316,9 +1316,9 @@
       "id": "419279",
       "collid": "128248133",
       "name": "Arcs: Leaders & Lore Pack",
-      "image": "https://cf.geekdo-images.com/I7bZqrk7XuQ4GF6pPt5L6Q__original/img/dlWAkyUC4LSPKJ_4MknvR8Chj_c=/0x0/filters:format(png)/pic8147517.png",
-      "thumbnail": "https://cf.geekdo-images.com/I7bZqrk7XuQ4GF6pPt5L6Q__small/img/FvE_e9ZZ7W4I50MDI-v1s_6xr-8=/fit-in/200x150/filters:strip_icc()/pic8147517.png",
-      "lastmodified": "2025-11-20 17:55:50",
+      "image": "https://cf.geekdo-images.com/bwaxXq5yhQjr3sL-Uf550A__original/img/pS14DNPcuhfm_d0mYFXJ31ndTaU=/0x0/filters:format(png)/pic9926455.png",
+      "thumbnail": "https://cf.geekdo-images.com/bwaxXq5yhQjr3sL-Uf550A__small/img/Gytrt94kLgRSQlN9fVFuJIOjSbo=/fit-in/200x150/filters:strip_icc()/pic9926455.png",
+      "lastmodified": "2026-09-18 11:56:40",
       "numplays": "0",
       "status": {
         "own": false,
@@ -1327,8 +1327,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 4,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2025-01-17 15:14:58",
@@ -1339,9 +1339,9 @@
       "id": "363757",
       "collid": "128248126",
       "name": "Arcs: The Blighted Reach Expansion",
-      "image": "https://cf.geekdo-images.com/oYYhihuGrebXvGWOMzhapw__original/img/kFZ5A1g1rOPZQsjdRHWbUTo0R-U=/0x0/filters:format(png)/pic8145540.png",
-      "thumbnail": "https://cf.geekdo-images.com/oYYhihuGrebXvGWOMzhapw__small/img/-Com6BgA4Yxq4WCmuLZjRRofrj0=/fit-in/200x150/filters:strip_icc()/pic8145540.png",
-      "lastmodified": "2025-11-20 17:55:44",
+      "image": "https://cf.geekdo-images.com/vmTuXBtbroDClXAW6I8RNg__original/img/KEBvvaykNpeBGmVAAUH-v0__udg=/0x0/filters:format(jpeg)/pic9928525.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/vmTuXBtbroDClXAW6I8RNg__small/img/CnhTCzHuMbjchhi_i0JWUvTIS8U=/fit-in/200x150/filters:strip_icc()/pic9928525.jpg",
+      "lastmodified": "2026-09-18 11:56:37",
       "numplays": "0",
       "status": {
         "own": false,
@@ -1350,8 +1350,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 4,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2025-01-17 15:14:45",
@@ -1798,13 +1798,13 @@
     {
       "id": "470890",
       "collid": "146814455",
-      "name": "Arkham Horror: The Card Game – Children of Blood Small Campaign Expansion",
+      "name": "Arkham Horror: The Card Game – Children of Blood: Small Campaign Expansion",
       "image": "https://cf.geekdo-images.com/tuRhnHSF7gZOEaz5hYXMiA__original/img/9_fRH0mH7-nQafGjCxAwY2T6jA0=/0x0/filters:format(jpeg)/pic9647362.jpg",
       "thumbnail": "https://cf.geekdo-images.com/tuRhnHSF7gZOEaz5hYXMiA__small/img/xSeH8M2XL0NoyDOQMWqigi25Sxw=/fit-in/200x150/filters:strip_icc()/pic9647362.jpg",
-      "lastmodified": "2026-06-25 19:40:58",
+      "lastmodified": "2026-10-06 17:39:13",
       "numplays": "0",
       "status": {
-        "own": false,
+        "own": true,
         "prevowned": false,
         "fortrade": false,
         "want": false,
@@ -1812,7 +1812,7 @@
         "wanttobuy": false,
         "wishlist": false,
         "wishlistpriority": null,
-        "preordered": true
+        "preordered": false
       },
       "postdate": "2026-06-25 19:40:58",
       "rating": null,
@@ -2877,6 +2877,29 @@
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
     {
+      "id": "476751",
+      "collid": "149665463",
+      "name": "Arkham Horror: The Card Game – Traces to Nowhere Scenario Pack",
+      "image": "https://cf.geekdo-images.com/N9x983AcVjYDTS6jufuyFw__original/img/ue5vPLPGHlbm43bG9u_mIiwCEAA=/0x0/filters:format(jpeg)/pic9799692.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/N9x983AcVjYDTS6jufuyFw__small/img/vUVGVAiR5GxfMAQ4J9rlq0YcNTo=/fit-in/200x150/filters:strip_icc()/pic9799692.jpg",
+      "lastmodified": "2026-09-18 11:58:33",
+      "numplays": "0",
+      "status": {
+        "own": false,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": true
+      },
+      "postdate": "2026-09-18 11:58:33",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
       "id": "321101",
       "collid": "108006497",
       "name": "Arkham Horror: The Card Game – War of the Outer Gods: Scenario Pack",
@@ -3526,7 +3549,7 @@
       "name": "The Automata Initiative: Liberation – Part 1 (fan expansion for Android: Netrunner)",
       "image": "https://cf.geekdo-images.com/lJ1UDgAmRgCk5mDiI8HFqw__original/img/FcUePtzh6LHBvHnApSsA9fsdPlM=/0x0/filters:format(jpeg)/pic7684533.jpg",
       "thumbnail": "https://cf.geekdo-images.com/lJ1UDgAmRgCk5mDiI8HFqw__small/img/Pe8aPkBf3Yw5J5m8NUW-FWIGMKU=/fit-in/200x150/filters:strip_icc()/pic7684533.jpg",
-      "lastmodified": "2025-04-19 09:36:55",
+      "lastmodified": "2026-11-21 18:18:51",
       "numplays": "0",
       "status": {
         "own": false,
@@ -3536,7 +3559,7 @@
         "wanttoplay": false,
         "wanttobuy": false,
         "wishlist": true,
-        "wishlistpriority": 1,
+        "wishlistpriority": 5,
         "preordered": false
       },
       "postdate": "2024-02-04 15:00:03",
@@ -5297,7 +5320,7 @@
       "name": "Chicago & NorthWestern",
       "image": "https://cf.geekdo-images.com/ll51xrFT1X70WVb7eY1Zxg__original/img/W3F8plcfpngHpEhrGMZDYT8nC88=/0x0/filters:format(png)/pic7780118.png",
       "thumbnail": "https://cf.geekdo-images.com/ll51xrFT1X70WVb7eY1Zxg__small/img/YE_DCUKN2Gl_2ArB5BBO0Q7ey5g=/fit-in/200x150/filters:strip_icc()/pic7780118.png",
-      "lastmodified": "2025-11-18 12:49:16",
+      "lastmodified": "2026-11-21 18:19:28",
       "numplays": "0",
       "status": {
         "own": false,
@@ -5307,7 +5330,7 @@
         "wanttoplay": false,
         "wanttobuy": false,
         "wishlist": true,
-        "wishlistpriority": 3,
+        "wishlistpriority": 1,
         "preordered": false
       },
       "postdate": "2023-10-11 14:11:42",
@@ -6309,7 +6332,7 @@
       "name": "Darwin's Journey: Fireland Expansion",
       "image": "https://cf.geekdo-images.com/9XeS-P2Ju413DNo5TGkjOQ__original/img/TegtI0DyMRyckB8riY1DPWoRaPs=/0x0/filters:format(png)/pic6924771.png",
       "thumbnail": "https://cf.geekdo-images.com/9XeS-P2Ju413DNo5TGkjOQ__small/img/hOMRa3WCLUB76X4SbYn3I5FJxhI=/fit-in/200x150/filters:strip_icc()/pic6924771.png",
-      "lastmodified": "2025-11-20 15:48:20",
+      "lastmodified": "2026-09-18 11:56:07",
       "numplays": "0",
       "status": {
         "own": false,
@@ -6318,11 +6341,34 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 2,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2025-11-20 15:48:20",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
+      "id": "474477",
+      "collid": "151141379",
+      "name": "Darwin's Journey: Galileo",
+      "image": "https://cf.geekdo-images.com/P07BZ8dXKEkCODNUNUSH8g__original/img/ZTlddqKe2-HyldvdC-dGUzkObMU=/0x0/filters:format(jpeg)/pic9769099.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/P07BZ8dXKEkCODNUNUSH8g__small/img/vas9C3HOWYffUp95e0X-DqOvXcM=/fit-in/200x150/filters:strip_icc()/pic9769099.jpg",
+      "lastmodified": "2026-11-20 18:17:58",
+      "numplays": "0",
+      "status": {
+        "own": false,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-10-31 11:23:34",
       "rating": null,
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
@@ -6332,7 +6378,7 @@
       "name": "Darwin's Journey: Oceania",
       "image": "https://cf.geekdo-images.com/Onzq0n_0KWoWxrBRQMrdxg__original/img/wi-n28_3cjWnTtD0YmNZx8p3Ghc=/0x0/filters:format(png)/pic8583996.png",
       "thumbnail": "https://cf.geekdo-images.com/Onzq0n_0KWoWxrBRQMrdxg__small/img/zvgU0f0tXG9NgTQiIRd7jpq1UIQ=/fit-in/200x150/filters:strip_icc()/pic8583996.png",
-      "lastmodified": "2025-11-20 15:48:26",
+      "lastmodified": "2026-11-21 18:58:03",
       "numplays": "0",
       "status": {
         "own": false,
@@ -6341,8 +6387,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 2,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2025-11-20 15:48:26",
@@ -7040,6 +7086,29 @@
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
     {
+      "id": "477334",
+      "collid": "149426349",
+      "name": "Earthborne Rangers: Into the Maw Valley Expansion",
+      "image": "https://cf.geekdo-images.com/X5ktKn2zpkjM11RahY4qnw__original/img/IbObGmpui8kOUeqXznAsoeCyJnM=/0x0/filters:format(jpeg)/pic9783762.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/X5ktKn2zpkjM11RahY4qnw__small/img/hhXS8pZCW9uWC_W-9cmre5fr0fE=/fit-in/200x150/filters:strip_icc()/pic9783762.jpg",
+      "lastmodified": "2026-09-10 16:23:10",
+      "numplays": "0",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-09-10 16:23:10",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
       "id": "354291",
       "collid": "112568512",
       "name": "Earthborne Rangers: Legacy of the Ancestors",
@@ -7252,7 +7321,7 @@
       "name": "Elevation (fan expansion for Android: Netrunner)",
       "image": "https://cf.geekdo-images.com/e26OA454Jl80DaXPlGkJYQ__original/img/BKRNktCyvZEednMoD8VAmCc-bHM=/0x0/filters:format(jpeg)/pic8852539.jpg",
       "thumbnail": "https://cf.geekdo-images.com/e26OA454Jl80DaXPlGkJYQ__small/img/NHqdeDPyCeuzkKd7Uck_1iu5K-g=/fit-in/200x150/filters:strip_icc()/pic8852539.jpg",
-      "lastmodified": "2025-11-20 15:01:01",
+      "lastmodified": "2026-11-21 18:19:17",
       "numplays": "0",
       "status": {
         "own": false,
@@ -7262,7 +7331,7 @@
         "wanttoplay": false,
         "wanttobuy": false,
         "wishlist": true,
-        "wishlistpriority": 1,
+        "wishlistpriority": 5,
         "preordered": false
       },
       "postdate": "2025-09-16 10:27:57",
@@ -8149,7 +8218,7 @@
       "name": "Furnace: Interbellum",
       "image": "https://cf.geekdo-images.com/7JL6HtyyMMhJLwCwKhxkow__original/img/0MIGZAoz-hfCuHMMIqXm18Ak8yo=/0x0/filters:format(jpeg)/pic6918521.jpg",
       "thumbnail": "https://cf.geekdo-images.com/7JL6HtyyMMhJLwCwKhxkow__small/img/vyttrUmO7Y0u-CMXK7gHD8GShHc=/fit-in/200x150/filters:strip_icc()/pic6918521.jpg",
-      "lastmodified": "2025-11-20 17:56:58",
+      "lastmodified": "2026-09-29 15:55:08",
       "numplays": "0",
       "status": {
         "own": false,
@@ -8158,8 +8227,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 3,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2023-03-14 13:54:45",
@@ -8195,7 +8264,7 @@
       "name": "Galaxy Trucker: Do What?!",
       "image": "https://cf.geekdo-images.com/IbXCzRnSRnEoANVKv0ps5w__original/img/hC0i1apzaNg67l7vnUJhDyha-yU=/0x0/filters:format(jpeg)/pic8857302.jpg",
       "thumbnail": "https://cf.geekdo-images.com/IbXCzRnSRnEoANVKv0ps5w__small/img/pX7jGTg-BnIWUXcbckbfVSiD9sA=/fit-in/200x150/filters:strip_icc()/pic8857302.jpg",
-      "lastmodified": "2025-11-20 17:53:41",
+      "lastmodified": "2026-09-29 15:55:17",
       "numplays": "0",
       "status": {
         "own": false,
@@ -8204,8 +8273,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 3,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2025-11-20 17:53:41",
@@ -8218,7 +8287,7 @@
       "name": "Galaxy Trucker: Keep on Trucking",
       "image": "https://cf.geekdo-images.com/kOMKBtn47LTovsYb1WGdfQ__original/img/GI2KbCPS0Me-jQH-RjjxOHrbCwQ=/0x0/filters:format(jpeg)/pic6795800.jpg",
       "thumbnail": "https://cf.geekdo-images.com/kOMKBtn47LTovsYb1WGdfQ__small/img/UBxfcn-vDFVjWJX2DR6hDWjE-Ow=/fit-in/200x150/filters:strip_icc()/pic6795800.jpg",
-      "lastmodified": "2025-11-20 17:53:51",
+      "lastmodified": "2026-09-29 15:55:20",
       "numplays": "0",
       "status": {
         "own": false,
@@ -8227,8 +8296,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 3,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2025-11-20 17:53:51",
@@ -8931,7 +9000,7 @@
       "name": "Heat: Heavy Rain",
       "image": "https://cf.geekdo-images.com/Vlbfl6z6JIwtAt-KjM_A3Q__original/img/-p2SASksKudVCoufG6R-3pltDD8=/0x0/filters:format(jpeg)/pic7947956.jpg",
       "thumbnail": "https://cf.geekdo-images.com/Vlbfl6z6JIwtAt-KjM_A3Q__small/img/pIHtymIWvfUZiJ-AB2C_62ci1Uw=/fit-in/200x150/filters:strip_icc()/pic7947956.jpg",
-      "lastmodified": "2025-11-20 17:47:40",
+      "lastmodified": "2026-09-18 11:55:59",
       "numplays": "0",
       "status": {
         "own": false,
@@ -8940,8 +9009,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 2,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2024-03-20 23:33:55",
@@ -8977,7 +9046,7 @@
       "name": "Heat: Rocky Roads",
       "image": "https://cf.geekdo-images.com/6DfO2EfUiXNmvdfKTIqqiw__original/img/Lryypg_nPwY94IMC4krQ0dHG8Hg=/0x0/filters:format(jpeg)/pic9288354.jpg",
       "thumbnail": "https://cf.geekdo-images.com/6DfO2EfUiXNmvdfKTIqqiw__small/img/NOzFaxdaBt8Y4qW6sBu3ztskRao=/fit-in/200x150/filters:strip_icc()/pic9288354.jpg",
-      "lastmodified": "2026-01-16 14:18:45",
+      "lastmodified": "2026-09-18 11:56:18",
       "numplays": "0",
       "status": {
         "own": false,
@@ -8986,8 +9055,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 2,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2026-01-16 14:18:45",
@@ -9000,7 +9069,7 @@
       "name": "Heat: Tunnel Vision",
       "image": "https://cf.geekdo-images.com/ez01nzXEqZgLn0lx714eqA__original/img/T5g0_z266YqhJzy2RKn61G4cqqU=/0x0/filters:format(jpeg)/pic8647210.jpg",
       "thumbnail": "https://cf.geekdo-images.com/ez01nzXEqZgLn0lx714eqA__small/img/sw29GPWLzh7y3edW8CPqw258wFo=/fit-in/200x150/filters:strip_icc()/pic8647210.jpg",
-      "lastmodified": "2025-11-20 17:47:48",
+      "lastmodified": "2026-09-18 11:56:02",
       "numplays": "0",
       "status": {
         "own": false,
@@ -9009,8 +9078,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 2,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2025-01-17 15:01:45",
@@ -9230,10 +9299,10 @@
       "name": "Horror on the Orient Express: The Board Game",
       "image": "https://cf.geekdo-images.com/XX-1reQpdOJzwgTbic-x4w__original/img/DW-1svEbML0yJoy-LGR5V7IQQlI=/0x0/filters:format(jpeg)/pic8080321.jpg",
       "thumbnail": "https://cf.geekdo-images.com/XX-1reQpdOJzwgTbic-x4w__small/img/mpFyAprLv6Nkp7Dv19AM8qBDWD8=/fit-in/200x150/filters:strip_icc()/pic8080321.jpg",
-      "lastmodified": "2026-01-27 20:50:53",
-      "numplays": "0",
+      "lastmodified": "2026-08-14 00:04:46",
+      "numplays": "1",
       "status": {
-        "own": false,
+        "own": true,
         "prevowned": false,
         "fortrade": false,
         "want": false,
@@ -9241,9 +9310,32 @@
         "wanttobuy": false,
         "wishlist": false,
         "wishlistpriority": null,
-        "preordered": true
+        "preordered": false
       },
       "postdate": "2024-03-20 23:34:31",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
+      "id": "418598",
+      "collid": "148489463",
+      "name": "Horror on the Orient Express: The Board Game – Investigators Unveiled Expansion",
+      "image": "https://cf.geekdo-images.com/3fNa3--APuAsmCXKfka2_w__original/img/xpQwnUUk8WbQKBNwTfnIZPvJFU0=/0x0/filters:format(png)/pic9901143.png",
+      "thumbnail": "https://cf.geekdo-images.com/3fNa3--APuAsmCXKfka2_w__small/img/wuydd7MZC9BM0W81PjLhxTaVRbU=/fit-in/200x150/filters:strip_icc()/pic9901143.png",
+      "lastmodified": "2026-08-14 00:05:08",
+      "numplays": "0",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-08-14 00:05:08",
       "rating": null,
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
@@ -9320,12 +9412,12 @@
       "id": "429836",
       "collid": "141872881",
       "name": "Hubworld: Aidalon",
-      "image": "https://cf.geekdo-images.com/W11EGC7sCVh2KcAmqD1EXw__original/img/Gt3WtH-4XdGGeSkbsyx2FQ5KMEQ=/0x0/filters:format(png)/pic8845643.png",
-      "thumbnail": "https://cf.geekdo-images.com/W11EGC7sCVh2KcAmqD1EXw__small/img/TiMckyBxqh7yG3T3cO_6ZoIwf8w=/fit-in/200x150/filters:strip_icc()/pic8845643.png",
-      "lastmodified": "2026-01-27 20:53:45",
-      "numplays": "0",
+      "image": "https://cf.geekdo-images.com/-dG6DLL5BMsNJDxsQWYSBQ__original/img/cExxmux1RNfGRVsVSXfj94UX8t8=/0x0/filters:format(png)/pic9784993.png",
+      "thumbnail": "https://cf.geekdo-images.com/-dG6DLL5BMsNJDxsQWYSBQ__small/img/mdNonJ5jEystesy462dcSyXd22o=/fit-in/200x150/filters:strip_icc()/pic9784993.png",
+      "lastmodified": "2026-11-10 16:06:54",
+      "numplays": "1",
       "status": {
-        "own": false,
+        "own": true,
         "prevowned": false,
         "fortrade": false,
         "want": false,
@@ -9333,7 +9425,7 @@
         "wanttobuy": false,
         "wishlist": false,
         "wishlistpriority": null,
-        "preordered": true
+        "preordered": false
       },
       "postdate": "2026-01-27 20:53:45",
       "rating": null,
@@ -9823,6 +9915,29 @@
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
     {
+      "id": "327778",
+      "collid": "152742397",
+      "name": "ito",
+      "image": "https://cf.geekdo-images.com/CaGsrg17dVTXSP_7sjbm9w__original/img/ihUpUOGP4Pms1ukM5GitbCeFni8=/0x0/filters:format(png)/pic8381709.png",
+      "thumbnail": "https://cf.geekdo-images.com/CaGsrg17dVTXSP_7sjbm9w__small/img/8ETGKUTLt4EU-wmmPZwoIcNmPxk=/fit-in/200x150/filters:strip_icc()/pic8381709.png",
+      "lastmodified": "2026-12-15 14:59:41",
+      "numplays": "2",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-12-15 14:59:40",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
       "id": "54043",
       "collid": "90676589",
       "name": "Jaipur",
@@ -9867,6 +9982,29 @@
       "postdate": "2008-02-03 23:16:02",
       "rating": 6,
       "ratingTimestamp": "2009-05-27 08:54:06"
+    },
+    {
+      "id": "400495",
+      "collid": "147549276",
+      "name": "JinxO",
+      "image": "https://cf.geekdo-images.com/oSfPNoH9s5wKpjBCRW3jPg__original/img/vRJx_GiiIV0SWYSJVZJreBshbnY=/0x0/filters:format(png)/pic9902268.png",
+      "thumbnail": "https://cf.geekdo-images.com/oSfPNoH9s5wKpjBCRW3jPg__small/img/tlOqEw8XEyTug-M8rIymduTUw9E=/fit-in/200x150/filters:strip_icc()/pic9902268.png",
+      "lastmodified": "2026-11-21 18:58:45",
+      "numplays": "1",
+      "status": {
+        "own": false,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-07-19 11:03:10",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
     },
     {
       "id": "211716",
@@ -10559,6 +10697,29 @@
       "ratingTimestamp": "2021-12-20 23:45:08"
     },
     {
+      "id": "45",
+      "collid": "2631984",
+      "name": "Perudo",
+      "image": "https://cf.geekdo-images.com/wX4cTWNjTG7XiGHGgSpiiw__original/img/86bXDwl4gmMb_GehNQ-9y6O9G0E=/0x0/filters:format(png)/pic8630033.png",
+      "thumbnail": "https://cf.geekdo-images.com/wX4cTWNjTG7XiGHGgSpiiw__small/img/vU6kaL3f06BaVfmwUV91trrvDng=/fit-in/200x150/filters:strip_icc()/pic8630033.png",
+      "lastmodified": "2012-10-22 11:11:40",
+      "numplays": "0",
+      "status": {
+        "own": false,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2005-10-04 07:19:21",
+      "rating": 6,
+      "ratingTimestamp": "2009-01-19 08:23:29"
+    },
+    {
       "id": "445673",
       "collid": "134748570",
       "name": "Lightning Train",
@@ -11157,6 +11318,29 @@
       "ratingTimestamp": "2010-10-18 11:01:01"
     },
     {
+      "id": "482565",
+      "collid": "151876033",
+      "name": "The Lord of the Rings: The Return of the King – Trick-Taking Game",
+      "image": "https://cf.geekdo-images.com/a1XKUEgyYfZMS31c7BAToA__original/img/bWJ1EdRihPhyZtPRTnu6B_DOSfg=/0x0/filters:format(png)/pic9912916.png",
+      "thumbnail": "https://cf.geekdo-images.com/a1XKUEgyYfZMS31c7BAToA__small/img/WLQh47ZgqmpML6wUIL55Qob5ju0=/fit-in/200x150/filters:strip_icc()/pic9912916.png",
+      "lastmodified": "2026-11-20 20:31:07",
+      "numplays": "0",
+      "status": {
+        "own": false,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": true,
+        "wishlistpriority": 1,
+        "preordered": false
+      },
+      "postdate": "2026-11-20 20:31:07",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
       "id": "448271",
       "collid": "141872620",
       "name": "The Lord of the Rings: The Two Towers – Trick-Taking Game",
@@ -11433,6 +11617,29 @@
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
     {
+      "id": "475207",
+      "collid": "148197527",
+      "name": "Lost Ruins of Arnak: Surprise Shipment",
+      "image": "https://cf.geekdo-images.com/NWDPiFiOQHtrmxQ4Sj_S6A__original/img/FMdnIUcvpUF5IS8Qgv09LivsZlU=/0x0/filters:format(png)/pic9702605.png",
+      "thumbnail": "https://cf.geekdo-images.com/NWDPiFiOQHtrmxQ4Sj_S6A__small/img/xn4tjAIqQG2RgjeKzPx_P0f0frg=/fit-in/200x150/filters:strip_icc()/pic9702605.png",
+      "lastmodified": "2026-10-05 18:07:35",
+      "numplays": "0",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-08-05 21:03:58",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
       "id": "382350",
       "collid": "104838661",
       "name": "Lost Ruins of Arnak: The Missing Expedition",
@@ -11682,6 +11889,29 @@
         "preordered": false
       },
       "postdate": "2026-03-06 13:44:04",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
+      "id": "482837",
+      "collid": "151531288",
+      "name": "Magical Athlete: Second Wind",
+      "image": "https://cf.geekdo-images.com/s2Fn8Tt7nhuoZim-FMQ9wA__original/img/2GytKAjNxaz4Rn5OUGGvQHp9KJ4=/0x0/filters:format(png)/pic9915876.png",
+      "thumbnail": "https://cf.geekdo-images.com/s2Fn8Tt7nhuoZim-FMQ9wA__small/img/SvxLaeflsNwyhY4yvUFhaVENpzg=/fit-in/200x150/filters:strip_icc()/pic9915876.png",
+      "lastmodified": "2026-11-10 16:06:43",
+      "numplays": "0",
+      "status": {
+        "own": false,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": true
+      },
+      "postdate": "2026-11-10 16:06:43",
       "rating": null,
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
@@ -12123,6 +12353,29 @@
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
     {
+      "id": "479509",
+      "collid": "150247060",
+      "name": "Marvel Champions: The Card Game – Elektra",
+      "image": "https://cf.geekdo-images.com/ROdz7FbpNz7rfkiZx_XjuQ__original/img/S93gO9JSfK6TNDPKCzc8Kpu3kTY=/0x0/filters:format(jpeg)/pic9824752.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/ROdz7FbpNz7rfkiZx_XjuQ__small/img/ROvX8Ookfx4Wz0Uy2b8OiU_40tU=/fit-in/200x150/filters:strip_icc()/pic9824752.jpg",
+      "lastmodified": "2026-11-20 22:34:21",
+      "numplays": "0",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-10-06 17:39:46",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
       "id": "446592",
       "collid": "134157139",
       "name": "Marvel Champions: The Card Game – Falcon Hero Pack",
@@ -12151,10 +12404,10 @@
       "name": "Marvel Champions: The Card Game – Fear No Evil Expansion",
       "image": "https://cf.geekdo-images.com/v40UUE1KyZoejQVc8npRSQ__original/img/c-_VY5lC3j5lNrcuFAsRoUl9tII=/0x0/filters:format(png)/pic9628571.png",
       "thumbnail": "https://cf.geekdo-images.com/v40UUE1KyZoejQVc8npRSQ__small/img/u6EUQ63GM0YmGf6k65MnUoN58CM=/fit-in/200x150/filters:strip_icc()/pic9628571.png",
-      "lastmodified": "2026-06-25 19:41:22",
+      "lastmodified": "2026-10-06 17:40:31",
       "numplays": "0",
       "status": {
-        "own": false,
+        "own": true,
         "prevowned": false,
         "fortrade": false,
         "want": false,
@@ -12162,7 +12415,7 @@
         "wanttobuy": false,
         "wishlist": false,
         "wishlistpriority": null,
-        "preordered": true
+        "preordered": false
       },
       "postdate": "2026-06-25 19:41:22",
       "rating": null,
@@ -12284,6 +12537,29 @@
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
     {
+      "id": "479510",
+      "collid": "150247063",
+      "name": "Marvel Champions: The Card Game – Iron Fist",
+      "image": "https://cf.geekdo-images.com/1qxwaJB8Cx7SkYEs_negfg__original/img/k9Yv5-JVsWQzLDFtTFe32djiAcw=/0x0/filters:format(jpeg)/pic9824756.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/1qxwaJB8Cx7SkYEs_negfg__small/img/zmb5I1vc0Vo3x53n5U2yP576DXg=/fit-in/200x150/filters:strip_icc()/pic9824756.jpg",
+      "lastmodified": "2026-11-20 22:34:37",
+      "numplays": "0",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-10-06 17:39:52",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
       "id": "357957",
       "collid": "108006358",
       "name": "Marvel Champions: The Card Game – Ironheart Hero Pack",
@@ -12303,6 +12579,29 @@
         "preordered": false
       },
       "postdate": "2023-07-07 18:55:39",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
+      "id": "473916",
+      "collid": "148866861",
+      "name": "Marvel Champions: The Card Game – Jessica Jones Hero Pack",
+      "image": "https://cf.geekdo-images.com/QFChMYbott5SQA0i533WGQ__original/img/orDLadVxcIE3jluKcxj23_cgxV0=/0x0/filters:format(png)/pic9667074.png",
+      "thumbnail": "https://cf.geekdo-images.com/QFChMYbott5SQA0i533WGQ__small/img/k945I6xSOVGhMxi63-1XF2gYRc0=/fit-in/200x150/filters:strip_icc()/pic9667074.png",
+      "lastmodified": "2026-08-24 18:07:00",
+      "numplays": "0",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-08-24 18:07:00",
       "rating": null,
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
@@ -12349,6 +12648,29 @@
         "preordered": false
       },
       "postdate": "2023-07-07 18:56:45",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
+      "id": "473963",
+      "collid": "148866857",
+      "name": "Marvel Champions: The Card Game – Luke Cage Hero Pack",
+      "image": "https://cf.geekdo-images.com/EPS74S0HjVy4UzBjp1lfBQ__original/img/4t21NRJiU82P8KlBQ2gXc2FdSbg=/0x0/filters:format(jpeg)/pic9667821.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/EPS74S0HjVy4UzBjp1lfBQ__small/img/ZadpRivtFbrn_-zhjLL5gPWZhRI=/fit-in/200x150/filters:strip_icc()/pic9667821.jpg",
+      "lastmodified": "2026-08-24 18:06:50",
+      "numplays": "0",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-08-24 18:06:50",
       "rating": null,
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
@@ -12652,6 +12974,29 @@
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
     {
+      "id": "477376",
+      "collid": "150246937",
+      "name": "Marvel Champions: The Card Game – Shadowland Scenario Pack",
+      "image": "https://cf.geekdo-images.com/FWPxiUeraZ77dg2GITVCaA__original/img/AZD606r2_oROhkWZM8xKFdD-TZk=/0x0/filters:format(jpeg)/pic9824743.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/FWPxiUeraZ77dg2GITVCaA__small/img/A8-RKjdTniG7aGJyzkKc05q8sK0=/fit-in/200x150/filters:strip_icc()/pic9824743.jpg",
+      "lastmodified": "2026-11-20 22:35:33",
+      "numplays": "0",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-10-06 17:36:11",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
       "id": "439508",
       "collid": "131982100",
       "name": "Marvel Champions: The Card Game – Silk Hero Pack",
@@ -12786,6 +13131,29 @@
         "preordered": false
       },
       "postdate": "2023-07-07 18:55:09",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
+      "id": "453128",
+      "collid": "152569775",
+      "name": "Marvel Champions: The Card Game – Synthezoid Smackdown Scenario Pack",
+      "image": "https://cf.geekdo-images.com/Lav6FwMXLe1Sh7K1F4BQQA__original/img/KinyyFkLtnj_sIavUbP5ekbQid0=/0x0/filters:format(jpeg)/pic9478973.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/Lav6FwMXLe1Sh7K1F4BQQA__small/img/_oVYUtXCd4lEeDURlRlLFA0fUU8=/fit-in/200x150/filters:strip_icc()/pic9478973.jpg",
+      "lastmodified": "2026-12-10 10:54:50",
+      "numplays": "0",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-12-10 10:54:50",
       "rating": null,
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
@@ -13485,7 +13853,7 @@
       "name": "Mille Fiori: The Masterpieces",
       "image": "https://cf.geekdo-images.com/Me9ZxfUekUPbLgGGTgb_Zg__original/img/cu2HiKRHv0UmIodnSxbpOa0FbKM=/0x0/filters:format(jpeg)/pic8365864.jpg",
       "thumbnail": "https://cf.geekdo-images.com/Me9ZxfUekUPbLgGGTgb_Zg__small/img/-GHEuv8iANz5pc2nv4qlm8A85qg=/fit-in/200x150/filters:strip_icc()/pic8365864.jpg",
-      "lastmodified": "2025-11-20 17:57:24",
+      "lastmodified": "2026-09-18 11:56:14",
       "numplays": "0",
       "status": {
         "own": false,
@@ -13494,8 +13862,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 2,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2025-11-20 17:57:24",
@@ -13807,8 +14175,31 @@
       "name": "Moon Colony Bloodbath",
       "image": "https://cf.geekdo-images.com/KDrRxEKQMmHyM0QQ2ONX4Q__original/img/XD-aeaMShk-TN_n0n6O9kbczxNY=/0x0/filters:format(jpeg)/pic8638247.jpg",
       "thumbnail": "https://cf.geekdo-images.com/KDrRxEKQMmHyM0QQ2ONX4Q__small/img/EusjojuWYxwkxaP7eAnaBn1QzLg=/fit-in/200x150/filters:strip_icc()/pic8638247.jpg",
-      "lastmodified": "2026-06-05 14:52:13",
-      "numplays": "2",
+      "lastmodified": "2026-11-21 19:29:37",
+      "numplays": "3",
+      "status": {
+        "own": false,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-06-05 14:52:13",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
+      "id": "478591",
+      "collid": "151873625",
+      "name": "Moon Colony Bloodbath: Aliens From Space",
+      "image": "https://cf.geekdo-images.com/8WEn5LM8ajuicpfcSGPFtQ__original/img/NIXR39vwXQnG9DD1XYe4pAWUj1Y=/0x0/filters:format(png)/pic9787751.png",
+      "thumbnail": "https://cf.geekdo-images.com/8WEn5LM8ajuicpfcSGPFtQ__small/img/RHg0cgMnQ6M2Qt3ZeY2R16Z6Gxw=/fit-in/200x150/filters:strip_icc()/pic9787751.png",
+      "lastmodified": "2026-11-20 18:28:42",
+      "numplays": "0",
       "status": {
         "own": false,
         "prevowned": false,
@@ -13820,7 +14211,7 @@
         "wishlistpriority": 3,
         "preordered": false
       },
-      "postdate": "2026-06-05 14:52:13",
+      "postdate": "2026-11-20 18:28:41",
       "rating": null,
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
@@ -14285,6 +14676,29 @@
       "ratingTimestamp": "2016-01-26 03:27:52"
     },
     {
+      "id": "421246",
+      "collid": "147500523",
+      "name": "Neon Hope",
+      "image": "https://cf.geekdo-images.com/cBJpTjzF-D4V5x-famoULA__original/img/YNJ4JrT93ysb_jr0p37YU4BG7Ao=/0x0/filters:format(jpeg)/pic9589195.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/cBJpTjzF-D4V5x-famoULA__small/img/-OjnBQEXMOvHezJdKPbfofLG1TY=/fit-in/200x150/filters:strip_icc()/pic9589195.jpg",
+      "lastmodified": "2026-11-20 19:36:47",
+      "numplays": "0",
+      "status": {
+        "own": false,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": true,
+        "wishlistpriority": 3,
+        "preordered": false
+      },
+      "postdate": "2026-07-18 01:13:08",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
       "id": "128898",
       "collid": "21237501",
       "name": "New Amsterdam",
@@ -14352,6 +14766,29 @@
       "postdate": "2007-12-10 18:58:52",
       "rating": 7,
       "ratingTimestamp": "2014-10-17 20:49:38"
+    },
+    {
+      "id": "455881",
+      "collid": "152739669",
+      "name": "Níjar",
+      "image": "https://cf.geekdo-images.com/4pLrKeNNGrKWdVzF2A-jUg__original/img/b4Hft6fwuz1WwbOVOker_5JVNfs=/0x0/filters:format(png)/pic9150899.png",
+      "thumbnail": "https://cf.geekdo-images.com/4pLrKeNNGrKWdVzF2A-jUg__small/img/JZR-cr2Py9oXrbwmVjTXKIbVAfQ=/fit-in/200x150/filters:strip_icc()/pic9150899.png",
+      "lastmodified": "2026-12-15 13:22:49",
+      "numplays": "0",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-12-15 13:22:49",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
     },
     {
       "id": "12942",
@@ -15157,29 +15594,6 @@
       "postdate": "2017-08-04 00:03:04",
       "rating": null,
       "ratingTimestamp": "0000-00-00 00:00:00"
-    },
-    {
-      "id": "45",
-      "collid": "2631984",
-      "name": "Perudo",
-      "image": "https://cf.geekdo-images.com/wX4cTWNjTG7XiGHGgSpiiw__original/img/86bXDwl4gmMb_GehNQ-9y6O9G0E=/0x0/filters:format(png)/pic8630033.png",
-      "thumbnail": "https://cf.geekdo-images.com/wX4cTWNjTG7XiGHGgSpiiw__small/img/vU6kaL3f06BaVfmwUV91trrvDng=/fit-in/200x150/filters:strip_icc()/pic8630033.png",
-      "lastmodified": "2012-10-22 11:11:40",
-      "numplays": "0",
-      "status": {
-        "own": false,
-        "prevowned": false,
-        "fortrade": false,
-        "want": false,
-        "wanttoplay": false,
-        "wanttobuy": false,
-        "wishlist": false,
-        "wishlistpriority": null,
-        "preordered": false
-      },
-      "postdate": "2005-10-04 07:19:21",
-      "rating": 6,
-      "ratingTimestamp": "2009-01-19 08:23:29"
     },
     {
       "id": "28620",
@@ -16176,7 +16590,7 @@
       "name": "Radlands",
       "image": "https://cf.geekdo-images.com/YpQUtpxNtDHBF5eVcwzBtQ__original/img/br-kw0KuyBfH1mrxZ0kgVrF9UMc=/0x0/filters:format(png)/pic6478338.png",
       "thumbnail": "https://cf.geekdo-images.com/YpQUtpxNtDHBF5eVcwzBtQ__small/img/tN06HL-O6O-ayKHxEio9xYoJym0=/fit-in/200x150/filters:strip_icc()/pic6478338.png",
-      "lastmodified": "2025-11-20 16:43:15",
+      "lastmodified": "2026-11-21 18:19:10",
       "numplays": "0",
       "status": {
         "own": false,
@@ -16186,7 +16600,7 @@
         "wanttoplay": false,
         "wanttobuy": false,
         "wishlist": true,
-        "wishlistpriority": 1,
+        "wishlistpriority": 3,
         "preordered": false
       },
       "postdate": "2025-05-06 23:21:49",
@@ -16199,7 +16613,7 @@
       "name": "Radlands: Cult of Chrome",
       "image": "https://cf.geekdo-images.com/J0c5LvGfmLF_d5miCaXbIQ__original/img/twAMWWozwOuEKJbN3d_uEOBsY_k=/0x0/filters:format(png)/pic8235293.png",
       "thumbnail": "https://cf.geekdo-images.com/J0c5LvGfmLF_d5miCaXbIQ__small/img/e9eQf5rV-CyzolBIVA9NttB8UaI=/fit-in/200x150/filters:strip_icc()/pic8235293.png",
-      "lastmodified": "2025-11-20 16:43:36",
+      "lastmodified": "2026-11-20 20:30:36",
       "numplays": "0",
       "status": {
         "own": false,
@@ -16208,8 +16622,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 1,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2025-11-20 16:43:35",
@@ -16291,7 +16705,7 @@
       "name": "Rebellion without Rehearsal: Liberation – Part 2 (fan expansion for Android: Netrunner)",
       "image": "https://cf.geekdo-images.com/iablh_d4oieZKTRBZFPXPw__original/img/RQ31QtJ4dAKuuQn1blnMPMUWlbQ=/0x0/filters:format(png)/pic8329806.png",
       "thumbnail": "https://cf.geekdo-images.com/iablh_d4oieZKTRBZFPXPw__small/img/k-VWpNHICGMPU8R-v6sh5qudbEQ=/fit-in/200x150/filters:strip_icc()/pic8329806.png",
-      "lastmodified": "2025-04-19 09:36:38",
+      "lastmodified": "2026-11-21 18:18:57",
       "numplays": "0",
       "status": {
         "own": false,
@@ -16301,10 +16715,33 @@
         "wanttoplay": false,
         "wanttobuy": false,
         "wishlist": true,
-        "wishlistpriority": 1,
+        "wishlistpriority": 5,
         "preordered": false
       },
       "postdate": "2024-08-16 13:00:40",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
+      "id": "417197",
+      "collid": "150214617",
+      "name": "Rebirth",
+      "image": "https://cf.geekdo-images.com/tyv6lPMlyU7YIUztlILQYQ__original/img/KUY_vKJZenJVl0cv05Qkt-Gx-ao=/0x0/filters:format(png)/pic8587890.png",
+      "thumbnail": "https://cf.geekdo-images.com/tyv6lPMlyU7YIUztlILQYQ__small/img/_CXQQbXsewUlde4R22XCRApxZ5k=/fit-in/200x150/filters:strip_icc()/pic8587890.png",
+      "lastmodified": "2026-10-05 18:06:29",
+      "numplays": "3",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-10-05 18:06:28",
       "rating": null,
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
@@ -16652,6 +17089,29 @@
       "postdate": "2006-08-25 14:02:33",
       "rating": 4,
       "ratingTimestamp": "2006-08-25 14:02:33"
+    },
+    {
+      "id": "399941",
+      "collid": "152739690",
+      "name": "River of Gold",
+      "image": "https://cf.geekdo-images.com/ysqfvJ1HckeCUTIyTMubWQ__original/img/VNiDkGDA9mEdFmWPCoH7lUBnG8E=/0x0/filters:format(jpeg)/pic7697889.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/ysqfvJ1HckeCUTIyTMubWQ__small/img/mrk3uMkr4tmCWUmqs0BR4cAycEo=/fit-in/200x150/filters:strip_icc()/pic7697889.jpg",
+      "lastmodified": "2026-12-15 13:23:15",
+      "numplays": "0",
+      "status": {
+        "own": true,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-12-15 13:23:15",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
     },
     {
       "id": "121921",
@@ -17441,8 +17901,8 @@
       "name": "Shackleton Base: A Journey to the Moon",
       "image": "https://cf.geekdo-images.com/XE4S_nXyHVvld2BOrDmA7Q__original/img/-QciIr30xD5cVmYZVZ_VwuigwSQ=/0x0/filters:format(jpeg)/pic7897060.jpg",
       "thumbnail": "https://cf.geekdo-images.com/XE4S_nXyHVvld2BOrDmA7Q__small/img/DAbZgOJbckBSg9Qq8rpdEhzpq_I=/fit-in/200x150/filters:strip_icc()/pic7897060.jpg",
-      "lastmodified": "2025-11-20 16:12:20",
-      "numplays": "0",
+      "lastmodified": "2026-09-18 11:55:42",
+      "numplays": "1",
       "status": {
         "own": false,
         "prevowned": false,
@@ -17450,8 +17910,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 1,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2025-07-07 22:46:53",
@@ -17878,7 +18338,7 @@
       "name": "Space Alert",
       "image": "https://cf.geekdo-images.com/tinE1f2lauIsEL4aC9aU-w__original/img/ccy5tGJK7WF9B6ykayJEm5cReTM=/0x0/filters:format(jpeg)/pic384313.jpg",
       "thumbnail": "https://cf.geekdo-images.com/tinE1f2lauIsEL4aC9aU-w__small/img/9tewdwxUKcqikj0QlVSUmwRPK68=/fit-in/200x150/filters:strip_icc()/pic384313.jpg",
-      "lastmodified": "2026-02-01 13:25:43",
+      "lastmodified": "2026-09-18 11:55:55",
       "numplays": "10",
       "status": {
         "own": false,
@@ -17887,8 +18347,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 2,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2014-01-07 03:51:45",
@@ -17901,7 +18361,7 @@
       "name": "Space Alert: The New Frontier",
       "image": "https://cf.geekdo-images.com/p5F-zCytffVVF6NUwCDuJg__original/img/jWVChpx7YFWDHCVjl8fw_feh1J8=/0x0/filters:format(jpeg)/pic830924.jpg",
       "thumbnail": "https://cf.geekdo-images.com/p5F-zCytffVVF6NUwCDuJg__small/img/CUJDrYBh7GL94ZLbJr1QxZXV5gc=/fit-in/200x150/filters:strip_icc()/pic830924.jpg",
-      "lastmodified": "2026-02-01 13:25:52",
+      "lastmodified": "2026-09-18 11:55:51",
       "numplays": "0",
       "status": {
         "own": false,
@@ -17910,8 +18370,8 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 1,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2026-02-01 13:25:52",
@@ -18062,10 +18522,10 @@
       "name": "Star Wars: The Deckbuilding Game",
       "image": "https://cf.geekdo-images.com/U6scsOGrPtVym4nCLaYjyw__original/img/bPFq87JbA919A2vxks_PFF2DwsY=/0x0/filters:format(png)/pic7387735.png",
       "thumbnail": "https://cf.geekdo-images.com/U6scsOGrPtVym4nCLaYjyw__small/img/0kgu-vLB9MQStlEyaR6bgKkemAQ=/fit-in/200x150/filters:strip_icc()/pic7387735.png",
-      "lastmodified": "2023-10-20 15:31:20",
+      "lastmodified": "2026-11-20 20:37:05",
       "numplays": "2",
       "status": {
-        "own": false,
+        "own": true,
         "prevowned": false,
         "fortrade": false,
         "want": false,
@@ -18080,12 +18540,35 @@
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
     {
+      "id": "422332",
+      "collid": "151873385",
+      "name": "Star Wars: The Deckbuilding Game – Clone Wars Edition",
+      "image": "https://cf.geekdo-images.com/IUB2pVEHP164aYDqsRAJuQ__original/img/7wwt5Pht6dZSAtJK-IkgqBKZjAU=/0x0/filters:format(jpeg)/pic8273095.jpg",
+      "thumbnail": "https://cf.geekdo-images.com/IUB2pVEHP164aYDqsRAJuQ__small/img/FnykNSMNDLO60YmIPQQPHUdiA88=/fit-in/200x150/filters:strip_icc()/pic8273095.jpg",
+      "lastmodified": "2026-11-20 20:36:50",
+      "numplays": "1",
+      "status": {
+        "own": false,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-11-20 18:17:45",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
       "id": "453918",
       "collid": "145027407",
       "name": "Star Wars: The Deckbuilding Game – Mandalorian Faction Pack",
       "image": "https://cf.geekdo-images.com/kfFVVstVXNGyfs5UGw7QTQ__original/img/V1MS2fEPb8sz4jxYxcOb6UI9RxM=/0x0/filters:format(jpeg)/pic9292165.jpg",
       "thumbnail": "https://cf.geekdo-images.com/kfFVVstVXNGyfs5UGw7QTQ__small/img/aUkRCzwpSH2j6P-sv3XCWKr9sD0=/fit-in/200x150/filters:strip_icc()/pic9292165.jpg",
-      "lastmodified": "2026-04-29 12:02:02",
+      "lastmodified": "2026-11-27 19:17:39",
       "numplays": "0",
       "status": {
         "own": false,
@@ -18094,11 +18577,34 @@
         "want": false,
         "wanttoplay": false,
         "wanttobuy": false,
-        "wishlist": true,
-        "wishlistpriority": 3,
+        "wishlist": false,
+        "wishlistpriority": null,
         "preordered": false
       },
       "postdate": "2026-04-29 12:02:02",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
+      "id": "469673",
+      "collid": "151873383",
+      "name": "Star Wars: The Deckbuilding Game – Rebels & Empire Reinforcements Expansion",
+      "image": "https://cf.geekdo-images.com/xa_h0zPCNPYQCpe4VjkcuQ__original/img/XD8y4XjjtkJ8nOY9xf1zcG0zVn8=/0x0/filters:format(png)/pic9580388.png",
+      "thumbnail": "https://cf.geekdo-images.com/xa_h0zPCNPYQCpe4VjkcuQ__small/img/toU9WsZa8t-7nmI9BIWWRSJ1ldE=/fit-in/200x150/filters:strip_icc()/pic9580388.png",
+      "lastmodified": "2026-11-27 19:17:43",
+      "numplays": "0",
+      "status": {
+        "own": false,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": false,
+        "wishlistpriority": null,
+        "preordered": false
+      },
+      "postdate": "2026-11-20 18:17:35",
       "rating": null,
       "ratingTimestamp": "0000-00-00 00:00:00"
     },
@@ -20477,7 +20983,7 @@
       "name": "Unfathomable: From the Abyss",
       "image": "https://cf.geekdo-images.com/WmiOlt9YijkQQ_DrkPv_HQ__original/img/-_xRgDnaiH-S9dW_jOq6MA5lGCU=/0x0/filters:format(jpeg)/pic8081905.jpg",
       "thumbnail": "https://cf.geekdo-images.com/WmiOlt9YijkQQ_DrkPv_HQ__small/img/sjtyVWEEsWaC_G5O7jlbxG3v9EY=/fit-in/200x150/filters:strip_icc()/pic8081905.jpg",
-      "lastmodified": "2025-11-20 18:01:32",
+      "lastmodified": "2026-11-21 18:26:23",
       "numplays": "0",
       "status": {
         "own": false,
@@ -20583,6 +21089,29 @@
         "preordered": false
       },
       "postdate": "2021-12-23 10:47:01",
+      "rating": null,
+      "ratingTimestamp": "0000-00-00 00:00:00"
+    },
+    {
+      "id": "467245",
+      "collid": "151875025",
+      "name": "Vantage Point (fan expansion for Android: Netrunner)",
+      "image": "https://cf.geekdo-images.com/bppNcZy4nrk0oNViMGcRZQ__original/img/KFjKwt-xpPXaXD4ILdIDOR5okEI=/0x0/filters:format(png)/pic9479357.png",
+      "thumbnail": "https://cf.geekdo-images.com/bppNcZy4nrk0oNViMGcRZQ__small/img/D6vxIvkYe9nHQ2ow3dBCwIMy-8c=/fit-in/200x150/filters:strip_icc()/pic9479357.png",
+      "lastmodified": "2026-11-21 18:27:07",
+      "numplays": "0",
+      "status": {
+        "own": false,
+        "prevowned": false,
+        "fortrade": false,
+        "want": false,
+        "wanttoplay": false,
+        "wanttobuy": false,
+        "wishlist": true,
+        "wishlistpriority": 5,
+        "preordered": false
+      },
+      "postdate": "2026-11-20 19:37:26",
       "rating": null,
       "ratingTimestamp": "0000-00-00 00:00:00"
     },

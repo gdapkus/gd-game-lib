@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T01:36:21.337Z",
+  "timestamp": "2026-12-21T20:26:21.697Z",
   "gameDetails": {
     "id": "310873",
     "name": "Carnegie",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "7.95455",
-    "averageWeight": "3.8176",
-    "boardGameRank": "127",
+    "averageRating": "7.94317",
+    "averageWeight": "3.8114",
+    "boardGameRank": "130",
     "mechanics": [
       "Action Retrieval",
       "Area Movement",

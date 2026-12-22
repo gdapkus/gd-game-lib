@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:26:03.628Z",
+  "timestamp": "2026-12-21T19:58:25.305Z",
   "gameDetails": {
     "id": "256713",
     "name": "One Deck Galaxy",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       1
     ],
-    "averageRating": "6.82803",
-    "averageWeight": "3.3333",
-    "boardGameRank": "5415",
+    "averageRating": "6.78038",
+    "averageWeight": "3.3636",
+    "boardGameRank": "5627",
     "mechanics": [
       "Cooperative Game",
       "Deck, Bag, and Pool Building",

@@ -1,12 +1,12 @@
 {
-  "timestamp": "2025-04-18T05:33:17.142Z",
+  "timestamp": "2026-12-21T20:27:14.469Z",
   "gameDetails": {
     "id": "359029",
     "name": "Nekojima",
     "type": "boardgame",
-    "description": "In Nekojima, &ldquo;The Island of Cats&rdquo; in Japan, an electricity network is developing to supply the various lively districts of the island. The installation of electric poles becomes more complex due to the narrowness of the territory and its curious population of cats strolling on the cables.&#10;&#10;Nekojima is a wooden game of skill and dexterity in which you have to keep an entire installation in balance. Players take turns placing or stacking denchuu &mdash; &#233;&#155;&#187;&#230;&#159;&#177;, or electrical poles &mdash; respecting the locations without any hanging cables touching. Be careful not to be the one to bring down the structure. This game requires reflection, concentration and skill.&#10;&#10;In competitive mode, the player who knocks down the structure loses.&#10;In cooperative mode, the goal is to go as far as possible.&#10;&#10;AWARDS:&#10;&#10;2023 - SWISS Gamers Award Family&#10;2023 - Major Fun Award&#10;2022 - 1st prize Alchimie in Toulouse&#10;2022 - 1st prize Pari Ludique in Paris&#10;2022 - Special Jury Prize at the FLIP in Parthenay&#10;&#10;&mdash;description from the publisher&#10;&#10;",
+    "description": "In Nekojima, &ldquo;The Island of Cats&rdquo; in Japan, an electricity network is developing to supply the various lively districts of the island. The installation of electric poles becomes more complex due to the narrowness of the territory and its curious population of cats strolling on the cables.\n\nNekojima is a wooden game of skill and dexterity in which you have to keep an entire installation in balance. Players take turns placing or stacking denchuu &mdash; 電柱, or electrical poles &mdash; respecting the locations without any hanging cables touching. Be careful not to be the one to bring down the structure. This game requires reflection, concentration and skill.\n\nIn competitive mode, the player who knocks down the structure loses.\nIn cooperative mode, the goal is to go as far as possible.\n\nAWARDS:\n\n2023 - SWISS Gamers Award Family\n2023 - Major Fun Award\n2022 - 1st prize Alchimie in Toulouse\n2022 - 1st prize Pari Ludique in Paris\n2022 - Special Jury Prize at the FLIP in Parthenay\n\n&mdash;description from the publisher\n\n",
     "image": "https://cf.geekdo-images.com/_HROmDrsHuVpvHVyXpyl6Q__original/img/U7X3ToeV78UkuxDQbmP-K4QPLiA=/0x0/filters:format(jpeg)/pic7344964.jpg",
-    "thumbnail": "https://cf.geekdo-images.com/_HROmDrsHuVpvHVyXpyl6Q__thumb/img/tUgGbmzOP27H2Vhjop_drDkS8m4=/fit-in/200x150/filters:strip_icc()/pic7344964.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/_HROmDrsHuVpvHVyXpyl6Q__small/img/tUgGbmzOP27H2Vhjop_drDkS8m4=/fit-in/200x150/filters:strip_icc()/pic7344964.jpg",
     "link": "https://boardgamegeek.com/thing/359029",
     "minPlayers": "1",
     "maxPlayers": "5",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.26034",
-    "averageWeight": "1.0667",
-    "boardGameRank": "2261",
+    "averageRating": "7.10392",
+    "averageWeight": "1.1",
+    "boardGameRank": "2019",
     "mechanics": [
       "Cooperative Game",
       "Dice Rolling",
@@ -34,6 +34,7 @@
     "designers": [
       "David Carmona",
       "Karen Nguyen"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=LQ48ohNMXlU"
   }
 }

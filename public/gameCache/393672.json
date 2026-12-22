@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T22:50:43.221Z",
+  "timestamp": "2026-12-21T19:58:04.304Z",
   "gameDetails": {
     "id": "393672",
     "name": "Gloomhaven: Buttons & Bugs",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       1
     ],
-    "averageRating": "7.4789",
-    "averageWeight": "3.3333",
-    "boardGameRank": "897",
+    "averageRating": "7.44979",
+    "averageWeight": "3.3356",
+    "boardGameRank": "871",
     "mechanics": [
       "Campaign / Battle Card Driven",
       "Card Play Conflict Resolution",
@@ -43,6 +43,6 @@
       "Joe Klipfel",
       "Nikki Valens"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=SDQdBQwOhew"
+    "videoLink": "https://www.youtube.com/watch?v=4P2leHNi5P0"
   }
 }

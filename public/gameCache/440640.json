@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-21T20:37:05.502Z",
+  "gameDetails": {
+    "id": "440640",
+    "name": "Even Deeper Regrets",
+    "type": "boardgameexpansion",
+    "description": "Gameplay in Even Deeper Regrets is the same as in the base game with one major exception: you can now choose to start each day Inland in addition to Sea and Port! Inland, you can fish from three River shoals or one Loch shoal, both of which have a higher risk/reward ratio than the Sea. 74 new fish and 25 dinks await inland!\n\nYou can also fish an entirely new sea of fish, with 117 brand-spanking new fish to discover. Mix them together with the base game fish or play with just the expansion fish, it's up to you!\n\nNew polyps introduce a new mechanic: every polyp is worth more for each other polyp in play.\n\nNew items and equipment are available including a new supply type: pets! Pets sit faithfully by your side and offer a persistent benefit - but they can still be lost at sea, so try not to get attached.\n\n&mdash;description from the designer\n\n",
+    "image": "https://cf.geekdo-images.com/vCazYrOYOzQKNqQHOT4log__original/img/xsrMIesjfV3YCVluShYfnigqqtU=/0x0/filters:format(png)/pic8754502.png",
+    "thumbnail": "https://cf.geekdo-images.com/vCazYrOYOzQKNqQHOT4log__small/img/YlO3oH6T-WQupsVjDiteVybHMKY=/fit-in/200x150/filters:strip_icc()/pic8754502.png",
+    "link": "https://boardgamegeek.com/thing/440640",
+    "minPlayers": "1",
+    "maxPlayers": "5",
+    "yearPublished": "2026",
+    "playingTime": "150",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "150",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "8.12759",
+    "averageWeight": "2.3333",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Dice Rolling",
+      "Push Your Luck",
+      "Re-rolling and Locking",
+      "Set Collection"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Dice",
+      "Horror",
+      "Nautical"
+    ],
+    "designers": [
+      "Judson Cowan"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=xJZF0pxzMhE"
+  }
+}

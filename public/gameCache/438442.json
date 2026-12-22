@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:07:23.372Z",
+  "timestamp": "2026-12-21T20:01:29.887Z",
   "gameDetails": {
     "id": "438442",
     "name": "Feya's Swamp",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "7.59528",
-    "averageWeight": "3.1974",
-    "boardGameRank": "2035",
+    "averageRating": "7.57949",
+    "averageWeight": "3.2091",
+    "boardGameRank": "1418",
     "mechanics": [
       "Area Movement",
       "End Game Bonuses",
@@ -31,6 +31,7 @@
       "Worker Placement"
     ],
     "categories": [
+      "Animals",
       "Civilization",
       "Economic",
       "Fantasy",

@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-21T20:37:21.712Z",
+  "gameDetails": {
+    "id": "468799",
+    "name": "Fishing 2",
+    "type": "boardgame",
+    "description": "&ldquo;This is like Fishing, but completely different.&rdquo; - Ordinary seaman Ronald after the first game\n\nAs in Fishing, your caught cards score points, then you use them to try to catch even more &mdash; but blowfish, two trump colors, and new buoys create a fresh game experience.\n\nIn Fishing 2, you try to catch as many tricks as possible in 8 rounds because each card you catch is worth 1 point. You use your caught cards as bait for the next round &mdash; but if you did not catch enough tricks to do so, you first fill your hand with fresh cards from the ocean stack.\n\nYou win Fishing 2 by scoring the most points. How many fresh cards will you need to succeed?\n\nFishing 2 is a standalone game, not an expansion for Fishing!\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/jHmHDca5EQ0Mhqmj_fOUPw__original/img/C_gCGRZxph0bhmrL2sFEUmDsQjQ=/0x0/filters:format(png)/pic9527782.png",
+    "thumbnail": "https://cf.geekdo-images.com/jHmHDca5EQ0Mhqmj_fOUPw__small/img/LgVdRB3crghe0uRR7XeJ1IZ3o6s=/fit-in/200x150/filters:strip_icc()/pic9527782.png",
+    "link": "https://boardgamegeek.com/thing/468799",
+    "minPlayers": "3",
+    "maxPlayers": "5",
+    "yearPublished": "2026",
+    "playingTime": "60",
+    "minPlayingTime": "40",
+    "maxPlayingTime": "60",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "7.31777",
+    "averageWeight": "1.8",
+    "boardGameRank": "8898",
+    "mechanics": [
+      "Deck, Bag, and Pool Building",
+      "Trick-taking"
+    ],
+    "categories": [
+      "Animals",
+      "Card Game",
+      "Nautical"
+    ],
+    "designers": [
+      "Friedemann Friese"
+    ],
+    "videoLink": null
+  }
+}

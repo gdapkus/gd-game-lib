@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-21T19:53:29.381Z",
+  "gameDetails": {
+    "id": "431493",
+    "name": "Forestry",
+    "type": "boardgame",
+    "description": "In Forestry, players take on the role of forest stewards dedicated to sustainable forest management. The game challenges players to balance the demands of harvesting resources and fulfilling contracts with the need for environmental conservation. Every action taken has a lasting impact on the forest's health, and players are encouraged to make responsible choices, from planting new trees to adjusting water streams for optimal moisture retention. Drawing from the expertise of real-life foresters, Forestry provides a realistic and educational glimpse into the work of forestry, making it as engaging as it is enlightening.\n\nAs a Eurogame focused on strategic action management, Forestry relies on a dual-worker system in which players control a harvester and a manager, each with distinct responsibilities. The harvester moves through the forest, felling trees to meet contract demands, replanting saplings, constructing infrastructure, and adjusting water retention to promote a healthy ecosystem. Meanwhile, the manager oversees resource collection, utilizes sawmill buildings, fulfills contracts, and optimizes wood processing. Players must carefully allocate action points between these workers to make sustainable choices, enhance infrastructure, and ensure the forest thrives while meeting demand.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/G8QE3IbgF41q75PY4kC1nA__original/img/ctCpy_u-PRR2do2MXIUDYi17zf8=/0x0/filters:format(jpeg)/pic9060310.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/G8QE3IbgF41q75PY4kC1nA__small/img/69pYEVOCWdrjpWuS18AkVpIdXrE=/fit-in/200x150/filters:strip_icc()/pic9060310.jpg",
+    "link": "https://boardgamegeek.com/thing/431493",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2025",
+    "playingTime": "120",
+    "minPlayingTime": "70",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "7.64858",
+    "averageWeight": "3.3378",
+    "boardGameRank": "2032",
+    "mechanics": [
+      "Action Points",
+      "Contracts",
+      "End Game Bonuses",
+      "Hexagon Grid",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Educational",
+      "Environmental",
+      "Farming",
+      "Industry / Manufacturing"
+    ],
+    "designers": [
+      "Michal Peichl"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=s6gSdunl3dk"
+  }
+}

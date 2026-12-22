@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T01:35:09.774Z",
+  "timestamp": "2026-12-21T19:59:23.370Z",
   "gameDetails": {
     "id": "362986",
     "name": "Tribes of the Wind",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.30643",
-    "averageWeight": "2.6541",
-    "boardGameRank": "1207",
+    "averageRating": "7.28633",
+    "averageWeight": "2.669",
+    "boardGameRank": "1213",
     "mechanics": [
       "Closed Drafting",
       "Contracts",

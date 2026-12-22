@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-12-21T20:38:09.964Z",
+  "gameDetails": {
+    "id": "400739",
+    "name": "Paleo: The White Whale",
+    "type": "boardgameexpansion",
+    "description": "Paleo: The White Whale is a mini-expansion for Paleo that allows you to take on an obsessive hunt for a whale. Storms, rough lakes, and other events await you, so is this journey into this scary and threatening sea worth it?\n\n",
+    "image": "https://cf.geekdo-images.com/IquDZslvflC7O-UugGR8Sg__original/img/DME0zgUhT6MBlv7gRsH-m6gaVe4=/0x0/filters:format(jpeg)/pic7778630.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/IquDZslvflC7O-UugGR8Sg__small/img/OgnYB-OszAtymbW6RBOuwAQfCC0=/fit-in/200x150/filters:strip_icc()/pic7778630.jpg",
+    "link": "https://boardgamegeek.com/thing/400739",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2023",
+    "playingTime": "60",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "60",
+    "bestAtCount": [
+      1,
+      2
+    ],
+    "averageRating": "8.05357",
+    "averageWeight": "2.75",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Action / Event",
+      "Cooperative Game",
+      "Memory",
+      "Scenario / Mission / Campaign Game",
+      "Simultaneous Action Selection",
+      "Variable Set-up"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Card Game",
+      "Exploration",
+      "Prehistoric"
+    ],
+    "designers": [
+      "Peter Rustemeyer"
+    ],
+    "videoLink": null
+  }
+}

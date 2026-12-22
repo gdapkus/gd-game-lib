@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T01:32:30.695Z",
+  "timestamp": "2026-12-21T19:59:12.789Z",
   "gameDetails": {
     "id": "350198",
     "name": "Terminus",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "7.10778",
-    "averageWeight": "3.7059",
-    "boardGameRank": "4005",
+    "averageRating": "7.0909",
+    "averageWeight": "3.7568",
+    "boardGameRank": "3970",
     "mechanics": [
       "Action Drafting",
       "Connections",
@@ -49,6 +49,6 @@
       "Earl Aspiras",
       "Tom Volpe"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=8hyi5HHxctA"
+    "videoLink": "https://www.youtube.com/watch?v=iiSQ8jw-aZo"
   }
 }

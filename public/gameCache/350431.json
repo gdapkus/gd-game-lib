@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:06:56.164Z",
+  "timestamp": "2026-12-21T20:01:03.634Z",
   "gameDetails": {
     "id": "350431",
     "name": "Railways",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       1
     ],
-    "averageRating": "6.00165",
+    "averageRating": "5.97011",
     "averageWeight": "2.25",
-    "boardGameRank": "21656",
+    "boardGameRank": "22490",
     "mechanics": [
       "Die Icon Resolution",
       "Modular Board",

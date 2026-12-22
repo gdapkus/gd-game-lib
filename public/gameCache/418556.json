@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-21T19:54:32.678Z",
+  "gameDetails": {
+    "id": "418556",
+    "name": "Rebel Princess: Deluxe Edition",
+    "type": "boardgame",
+    "description": "Snow White, The Little Mermaid, Cinderella, and many other legendary princesses are celebrating a five-day party. The prince charmings of the land, who have not been invited, have infiltrated the ball to propose marriage. As an independent princess, you have to avoid marriage proposals and remain single. Avoid the most proposals and become the Rebel Princess!\n\nRebel Princess takes place over five rounds, representing the five days of a party, and each round has a special rule that makes each game totally different. The general mechanisms are those of trick-taking games, in which each player plays a numbered card into each trick, following one of the four suits in the game. The player with the highest number of the suit that started the trick takes all the cards of that trick &mdash; but that's not necessarily good as players want to avoid taking cards with prince charmings, who each bring one marriage proposal, aside from the enchanted frog who brings five proposals. The player with the fewest marriage proposals after five rounds wins.\n\nImportantly, each player assumes the role of a different princess and has a special ability that they can use once per round.\n\nCompared to the original edition, Rebel Princess Deluxe Edition features:\n\n     Two new Princesses and six new Round cards\n     Princess cards upgraded to thick punchboard tiles\n     Round cards upgraded to Tarot-sized cards with rules text on each card\n     Balance tweaks to existing rules, rounds, and princesses\n     A new \"Rebel of the Ball\" mechanism to allow players to catch up if they are falling too far behind\n\n\n",
+    "image": "https://cf.geekdo-images.com/-DehugU8es22rqjlVIb1IA__original/img/VNuTF0Db5DqL9ktQPnh7GqPEkBs=/0x0/filters:format(png)/pic8139863.png",
+    "thumbnail": "https://cf.geekdo-images.com/-DehugU8es22rqjlVIb1IA__small/img/Bfno9oYMDboabYHirpjMKVTINtQ=/fit-in/200x150/filters:strip_icc()/pic8139863.png",
+    "link": "https://boardgamegeek.com/thing/418556",
+    "minPlayers": "3",
+    "maxPlayers": "6",
+    "yearPublished": "2024",
+    "playingTime": "45",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "45",
+    "bestAtCount": [
+      4,
+      5
+    ],
+    "averageRating": "7.81186",
+    "averageWeight": "1.8182",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Events",
+      "Trick-taking",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Card Game"
+    ],
+    "designers": [
+      "Daniel Byrne",
+      "José Gerardo Guerrero",
+      "Kevin Peláez",
+      "Tirso Virgós"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=9cthJ1YweXw"
+  }
+}

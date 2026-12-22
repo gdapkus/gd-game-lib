@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:07:45.488Z",
+  "timestamp": "2026-12-21T20:01:51.034Z",
   "gameDetails": {
     "id": "441696",
     "name": "Sanctuary",
@@ -18,9 +18,9 @@
       2,
       3
     ],
-    "averageRating": "7.6626",
-    "averageWeight": "2.8133",
-    "boardGameRank": "799",
+    "averageRating": "7.63462",
+    "averageWeight": "2.847",
+    "boardGameRank": "677",
     "mechanics": [
       "Action Queue",
       "Hand Management",
@@ -39,6 +39,6 @@
     "designers": [
       "Mathias Wigge"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=dm3cp7lHvvs"
+    "videoLink": "https://www.youtube.com/watch?v=c_aYY0eH8vI"
   }
 }

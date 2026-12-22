@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-21T20:14:11.158Z",
+  "gameDetails": {
+    "id": "467245",
+    "name": "Vantage Point (fan expansion for Android: Netrunner)",
+    "type": "boardgameexpansion",
+    "description": "Vantage Point is the first standalone rotating set, and is not a part of a larger cycle. It was designed from the ground up to fill in some of the gaps left by the large rotation that accompanied the release of Elevation, injecting both variety and powerful effects back into the card pool. It features four new identity cards (for the Shaper, Criminal, NBN, and Jinteki factions), and support cards for returning mechanics such as stealth and bad publicity.\n\nSystem Gateway, Elevation and Vantage Point together constitute the core card pool that forms the basis for Null Signal Games Standard and Startup game formats, and is the ideal foundation for all levels of Netrunner play.\n\nVantage Point explores several of the locales featured in our previous sets, and checks in on some familiar characters from them. Most prominently, we revisit the Lunar surface and marvel at the starlit domes of the hitherto-unexplored city of M&eacute;li&egrave;s, while deep beneath them Corps hide some of their deepest secrets.\n\n",
+    "image": "https://cf.geekdo-images.com/bppNcZy4nrk0oNViMGcRZQ__original/img/KFjKwt-xpPXaXD4ILdIDOR5okEI=/0x0/filters:format(png)/pic9479357.png",
+    "thumbnail": "https://cf.geekdo-images.com/bppNcZy4nrk0oNViMGcRZQ__small/img/D6vxIvkYe9nHQ2ow3dBCwIMy-8c=/fit-in/200x150/filters:strip_icc()/pic9479357.png",
+    "link": "https://boardgamegeek.com/thing/467245",
+    "minPlayers": "2",
+    "maxPlayers": "2",
+    "yearPublished": "2026",
+    "playingTime": "60",
+    "minPlayingTime": "15",
+    "maxPlayingTime": "60",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "9.076",
+    "averageWeight": "4",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Action Points",
+      "Deck Construction",
+      "Hand Management",
+      "Roles with Asymmetric Information",
+      "Secret Unit Deployment",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Fan Expansion",
+      "Card Game",
+      "Print & Play"
+    ],
+    "designers": [],
+    "videoLink": null
+  }
+}

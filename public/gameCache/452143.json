@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-21T19:54:53.901Z",
+  "gameDetails": {
+    "id": "452143",
+    "name": "Snowp",
+    "type": "boardgame",
+    "description": "Snowp is a fast-paced dexterity and set-collection game where players flick metal rings across a snowy board to capture colorful bells.\n\nOn your turn, place your ring on your starting arc, aim, and flick! Any bells that land inside your ring are yours to keep. Collect multiples of the same color for higher scores, but beware &mdash; the color left on the board at the end of the round is worth nothing. Clever timing and accurate shots are key to snatching high-value sets and triggering the Color Clear Bonus by removing the last bell of a color.\n\nPlay lasts over three rounds, with players carrying over a limited number of bells between rounds. At the end, the player (or team) with the highest total score wins.\n\nWith its mix of precision flicking, tactical collection, and unpredictable rebounds, Snowp delivers a refreshing, winter-themed competition that keeps kids and adults alike hooked until the very last shot.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/Xqbk91x8b68ODkF_I2WGDw__original/img/mSyD98mtV7UL5HoWBAwNQz6B178=/0x0/filters:format(png)/pic9992259.png",
+    "thumbnail": "https://cf.geekdo-images.com/Xqbk91x8b68ODkF_I2WGDw__small/img/tG7EsSB9p0Jwg7CMTdX21sRaVt0=/fit-in/200x150/filters:strip_icc()/pic9992259.png",
+    "link": "https://boardgamegeek.com/thing/452143",
+    "minPlayers": "2",
+    "maxPlayers": "6",
+    "yearPublished": "2025",
+    "playingTime": "30",
+    "minPlayingTime": "20",
+    "maxPlayingTime": "30",
+    "bestAtCount": [
+      4,
+      5
+    ],
+    "averageRating": "7.45374",
+    "averageWeight": "1",
+    "boardGameRank": "11245",
+    "mechanics": [
+      "Flicking",
+      "Set Collection"
+    ],
+    "categories": [
+      "Action / Dexterity"
+    ],
+    "designers": [
+      "Eisuke Fujinawa (藤縄英佑)",
+      "Kazunori Hori (堀和紀)"
+    ],
+    "videoLink": null
+  }
+}

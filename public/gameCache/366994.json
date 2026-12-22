@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:41:45.087Z",
+  "timestamp": "2026-12-21T20:33:54.501Z",
   "gameDetails": {
     "id": "366994",
     "name": "Bonsai",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.16276",
-    "averageWeight": "1.7925",
-    "boardGameRank": "1308",
+    "averageRating": "7.15234",
+    "averageWeight": "1.7838",
+    "boardGameRank": "1294",
     "mechanics": [
       "Contracts",
       "End Game Bonuses",

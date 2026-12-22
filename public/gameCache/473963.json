@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-12-21T20:13:28.902Z",
+  "gameDetails": {
+    "id": "473963",
+    "name": "Marvel Champions: The Card Game – Luke Cage Hero Pack",
+    "type": "boardgameexpansion",
+    "description": "While wrongly imprisoned, Luke Cage was subjected to an experimental treatment that gave him superhuman strength and impenetrable skin. With his newfound powers, he took to the streets as a hero-for-hire, working side-by-side with his friends to protect their city from the criminals vying to control it. Now serving as both a Defender and as Mayor of New York, Luke uses his natural skills as a leader to keep his hometown safe.\n\n",
+    "image": "https://cf.geekdo-images.com/EPS74S0HjVy4UzBjp1lfBQ__original/img/4t21NRJiU82P8KlBQ2gXc2FdSbg=/0x0/filters:format(jpeg)/pic9667821.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/EPS74S0HjVy4UzBjp1lfBQ__small/img/ZadpRivtFbrn_-zhjLL5gPWZhRI=/fit-in/200x150/filters:strip_icc()/pic9667821.jpg",
+    "link": "https://boardgamegeek.com/thing/473963",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "90",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "90",
+    "bestAtCount": null,
+    "averageRating": "8.44382",
+    "averageWeight": "0",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Hand Management"
+    ],
+    "categories": [
+      "Expansion for Base-game"
+    ],
+    "designers": [
+      "Tony Fanchi",
+      "Aaron Haltom"
+    ],
+    "videoLink": null
+  }
+}

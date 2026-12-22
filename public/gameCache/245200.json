@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-21T20:38:21.085Z",
+  "gameDetails": {
+    "id": "245200",
+    "name": "Heckmeck Deluxe",
+    "type": "boardgame",
+    "description": "Heckmeck Deluxe contains both the Heckmeck am Bratwurmeck base game and the Heckmeck Extrawurm expansion plus a new apple specialist.\n\n",
+    "image": "https://cf.geekdo-images.com/oHISv77BmY6GlUKKBfkmvQ__original/img/IUvHWtqy00ROuGO2y9wSYFvAJMs=/0x0/filters:format(jpeg)/pic4242833.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/oHISv77BmY6GlUKKBfkmvQ__small/img/yMwZwz1tNGVLbH3lZ-9yhWMRNLM=/fit-in/200x150/filters:strip_icc()/pic4242833.jpg",
+    "link": "https://boardgamegeek.com/thing/245200",
+    "minPlayers": "2",
+    "maxPlayers": "7",
+    "yearPublished": "2018",
+    "playingTime": "30",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "30",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "7.01476",
+    "averageWeight": "1.2273",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Contracts",
+      "Dice Rolling",
+      "Push Your Luck",
+      "Re-rolling and Locking",
+      "Take That"
+    ],
+    "categories": [
+      "Dice"
+    ],
+    "designers": [
+      "Reiner Knizia"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=VYIRn-MBhKk"
+  }
+}

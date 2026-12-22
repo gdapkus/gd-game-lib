@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T01:58:48.816Z",
+  "timestamp": "2026-12-21T19:59:33.827Z",
   "gameDetails": {
     "id": "382828",
     "name": "Blob Party",
@@ -18,9 +18,9 @@
       6,
       8
     ],
-    "averageRating": "6.9325",
-    "averageWeight": "1.1429",
-    "boardGameRank": "6737",
+    "averageRating": "6.92673",
+    "averageWeight": "1.1111",
+    "boardGameRank": "6608",
     "mechanics": [
       "Communication Limits",
       "Cooperative Game"

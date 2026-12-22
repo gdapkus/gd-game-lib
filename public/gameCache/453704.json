@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-15T16:48:16.169Z",
+  "timestamp": "2026-12-21T19:56:45.425Z",
   "gameDetails": {
     "id": "453704",
     "name": "Triangulation",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       6
     ],
-    "averageRating": "7.04192",
-    "averageWeight": "1",
-    "boardGameRank": "11883",
+    "averageRating": "6.9342",
+    "averageWeight": "1.125",
+    "boardGameRank": "6829",
     "mechanics": [
       "Communication Limits",
       "Targeted Clues",
@@ -32,6 +32,7 @@
     ],
     "designers": [
       "Peter C. Hayward"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=pX_3p4pzuKc"
   }
 }

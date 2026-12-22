@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T22:49:20.891Z",
+  "timestamp": "2026-12-21T19:57:59.038Z",
   "gameDetails": {
     "id": "295770",
     "name": "Frosthaven",
@@ -17,15 +17,14 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "8.72558",
-    "averageWeight": "4.4078",
+    "averageRating": "8.70899",
+    "averageWeight": "4.4052",
     "boardGameRank": "20",
     "mechanics": [
       "Campaign / Battle Card Driven",
       "Communication Limits",
       "Cooperative Game",
       "Deck Construction",
-      "Deck, Bag, and Pool Building",
       "Grid Movement",
       "Hand Management",
       "Hexagon Grid",

@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-21T19:53:45.186Z",
+  "gameDetails": {
+    "id": "469383",
+    "name": "Greenwood",
+    "type": "boardgame",
+    "description": "The beautiful peninsula of Greenwood is run by a circle of druids and advertised as a sanctuary for magical animals and ideal vacation spot. But that version of Greenwood is a lie.\n\nIn Greenwood, you play as Primal Spirits and lead your companions to save Greenwood.\n\nOn each turn, you face the difficult decision of whether to use the abilities of your own companions, to use the abilities of other players&rsquo; companions, or to send one of your companions into the forest to improve your wayfinding and rescue mystical creatures.\n\nIn the advanced game, each clan has a unique ability &ndash; a small additional rule that has a major impact on the game. What makes this special is that players can use the unique ability of any clan currently in play, not just their own.\n\nThe game is played over the course of 3 nights and whoever scored the most victory points wins.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/oEOArg1-7vVbKQMZQsiiaw__original/img/I6FXIOMxNLtYLu7dFQIVwVv0iU4=/0x0/filters:format(jpeg)/pic9564394.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/oEOArg1-7vVbKQMZQsiiaw__small/img/xkNUsqg23QVzTda2qtogqB7fqjA=/fit-in/200x150/filters:strip_icc()/pic9564394.jpg",
+    "link": "https://boardgamegeek.com/thing/469383",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "160",
+    "minPlayingTime": "40",
+    "maxPlayingTime": "160",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "7.92227",
+    "averageWeight": "3.3",
+    "boardGameRank": "2133",
+    "mechanics": [
+      "Pick-up and Deliver",
+      "Variable Player Powers",
+      "Worker Placement",
+      "Worker Placement, Different Worker Types"
+    ],
+    "categories": [
+      "Fantasy"
+    ],
+    "designers": [
+      "Christos Giannakoulas",
+      "Manolis Zachariadis"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=hHssGacwC5I"
+  }
+}

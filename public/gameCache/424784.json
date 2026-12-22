@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:08:12.713Z",
+  "timestamp": "2026-12-21T20:02:17.356Z",
   "gameDetails": {
     "id": "424784",
     "name": "Arkham Horror: Lovecraft Letter",
@@ -17,10 +17,11 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "7.46552",
-    "averageWeight": "1.4194",
-    "boardGameRank": "2342",
+    "averageRating": "7.45405",
+    "averageWeight": "1.4054",
+    "boardGameRank": "2078",
     "mechanics": [
+      "Deduction",
       "Hand Management",
       "Player Elimination",
       "Score-and-Reset Game",
@@ -28,6 +29,7 @@
     ],
     "categories": [
       "Card Game",
+      "Deduction",
       "Horror"
     ],
     "designers": [

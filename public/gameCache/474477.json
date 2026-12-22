@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-21T20:12:36.224Z",
+  "gameDetails": {
+    "id": "474477",
+    "name": "Darwin's Journey: Galileo",
+    "type": "boardgameexpansion",
+    "description": "Unlock this special worker to use already occupied spaces for a small fee.\n\n",
+    "image": "https://cf.geekdo-images.com/P07BZ8dXKEkCODNUNUSH8g__original/img/ZTlddqKe2-HyldvdC-dGUzkObMU=/0x0/filters:format(jpeg)/pic9769099.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/P07BZ8dXKEkCODNUNUSH8g__small/img/vas9C3HOWYffUp95e0X-DqOvXcM=/fit-in/200x150/filters:strip_icc()/pic9769099.jpg",
+    "link": "https://boardgamegeek.com/thing/474477",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2027",
+    "playingTime": "0",
+    "minPlayingTime": "0",
+    "maxPlayingTime": "0",
+    "bestAtCount": null,
+    "averageRating": "5",
+    "averageWeight": "0",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [],
+    "categories": [
+      "Expansion for Base-game"
+    ],
+    "designers": [],
+    "videoLink": null
+  }
+}

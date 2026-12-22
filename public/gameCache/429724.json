@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-21T19:54:27.419Z",
+  "gameDetails": {
+    "id": "429724",
+    "name": "Railroad Tiles: Energy Expansion",
+    "type": "boardgameexpansion",
+    "description": "Your goal is to create a power grid by building Wind Turbines and using Energy Cables to connect them to Town tiles and bring them energy. Wind Turbines have their own pin points, and can be placed by using any Placement token as a wild card, instead of placing the corresponding standard pawn, like gondolas in the Canals Expansion and Lookout Towers in the Forest Expansion.\n\nYou will need to use Energy Cables to connect the Wind Turbines you have built to the Town tiles you placed. Energy Cables can be thought of as an additional kind of \"route\"... but they have a peculiarity: they don't run across the middle of the sides of tiles, like railways and highways, but rather across their corners.\n\nThis adds a whole new layer to your strategies, because while managing the network of cables can complicate things for you, bringing one to the right corner can allow you to connect three tiles to the power grid in one go!\n\nWind Turbines don't score any point when you build them, but at the end of the game, each of your Town tiles scores 1 point for each 2 Wind Turbines it is connected to. Placing Town tiles smartly and sending Energy Cables to the right corners in order to maximize the Town tiles powered by the least amount of cables is the key to score a lot of points.\n\nAdditionally, the Energy Expansion comes with a few Objectives as well: for example, the Solar Farm want to be connected to Energy Cables on all 4 corners, while the Casino must have at least 2 electrified Town tiles around it.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/k6499n2LOb7tjdeQEC01jQ__original/img/7yEU9wduDh1QWvruK47ZsyloLRo=/0x0/filters:format(jpeg)/pic8451646.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/k6499n2LOb7tjdeQEC01jQ__small/img/J0o6LX5X7V_Wj0f8O4qyqU9EEYc=/fit-in/200x150/filters:strip_icc()/pic8451646.jpg",
+    "link": "https://boardgamegeek.com/thing/429724",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2025",
+    "playingTime": "30",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "30",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "7.36636",
+    "averageWeight": "2.3333",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Connections",
+      "Map Addition",
+      "Pattern Building",
+      "Tile Placement"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Environmental",
+      "Trains",
+      "Transportation"
+    ],
+    "designers": [
+      "Hjalmar Hach",
+      "Lorenzo Silva"
+    ],
+    "videoLink": null
+  }
+}

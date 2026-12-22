@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-21T19:53:34.636Z",
+  "gameDetails": {
+    "id": "457557",
+    "name": "Gaudí",
+    "type": "boardgame",
+    "description": "Step into a world where art defies gravity and stone becomes dream. Shape forms, balance light and nature, and bring to life the visionary style that redefined architecture.\n\nAntoni Gaud&iacute; was a visionary Catalan architect born in 1852, renowned for his imaginative and distinctive style that blended Gothic and Art Nouveau influences. Players will travel through Gaud&iacute;'s life and work, earning Victory Points in the three pillars that shaped his works: Nature, Catalonia, and Religion. To succeed, players must keep their progress balanced&mdash;only their two lowest VP scores among the three pillars will count toward final scoring. Points are gained by playing cards and placing 'Trencad&iacute;s' tiles on their personal boards. 'Trencad&iacute;s' is a Catalan word that means &ldquo;a lot of little broken things&rdquo;. While playing, you&rsquo;ll discover some of these intricate details depicted on the cards and experience the creative joy of arranging your own trencad&iacute;s patterns on your personal board. ). Each pillar awards VP differently: Nature points are mainly earned through Nature cards, Catalonia points are mostly scored at the end of each round, and Religion points are primarily tallied at the end of the game.\n The game unfolds over three rounds. In each round, players take turns moving around the central Chandelier on the main board, carefully choosing where to stop in order to perform key actions&mdash;drawing cards and collecting various types of Trencad&iacute;s tiles. These resources are then used to play cards and progress up the Chimneys on their personal boards. Each round concludes once all players have completed a full circuit around the Chandelier. At the end of the third round, the player with the highest and most balanced combination of VP will be declared the winner!\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/-U9k9Xp6HjBu5XtzQHgr2A__original/img/Zgm32FYEceIfGxIIRZ1W3YF-yEg=/0x0/filters:format(jpeg)/pic9200434.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/-U9k9Xp6HjBu5XtzQHgr2A__small/img/nD-8XUSl-nYLDBlXjkWa_ppK00k=/fit-in/200x150/filters:strip_icc()/pic9200434.jpg",
+    "link": "https://boardgamegeek.com/thing/457557",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "100",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "100",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "7.36834",
+    "averageWeight": "2.9783",
+    "boardGameRank": "3701",
+    "mechanics": [
+      "Tile Placement"
+    ],
+    "categories": [],
+    "designers": [
+      "Dani Garcia"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=hiJQe8GrD1k"
+  }
+}

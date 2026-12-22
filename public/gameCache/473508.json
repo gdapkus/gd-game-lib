@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-15T16:48:31.711Z",
+  "timestamp": "2026-12-21T19:56:56.006Z",
   "gameDetails": {
     "id": "473508",
     "name": "Wingspan Pocket",
@@ -14,11 +14,14 @@
     "playingTime": "35",
     "minPlayingTime": "25",
     "maxPlayingTime": "35",
-    "bestAtCount": null,
-    "averageRating": "7.14615",
-    "averageWeight": "2",
-    "boardGameRank": "16512",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "7.83275",
+    "averageWeight": "2.0235",
+    "boardGameRank": "724",
     "mechanics": [
+      "End Game Bonuses",
       "Hand Management",
       "Open Drafting"
     ],
@@ -28,6 +31,7 @@
     ],
     "designers": [
       "Elizabeth Hargrave"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=C0TnQ7Osv68"
   }
 }

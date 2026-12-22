@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-21T19:51:54.061Z",
+  "gameDetails": {
+    "id": "451980",
+    "name": "Amarok",
+    "type": "boardgame",
+    "description": "To understand Amarok, the wolf spirit, your logic alone won't suffice. Guardian of forests and symbols, he is a reflection of your instincts. You'll have to think like him and read the souls of your opponents!\n\nIn this competitive deduction game, you will have to win successive rounds by having the best two-card combination. But be careful, with each round you win, your knowledge of the cards will decrease to the benefit of your opponents.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/abD53LquwWU2fW9f1nXBqw__original/img/TGw-a-d8vUSv-4oKFDIAlVC_km4=/0x0/filters:format(jpeg)/pic9197527.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/abD53LquwWU2fW9f1nXBqw__small/img/vwIqZIkIJ3mzYtXAytQn--Y4Uws=/fit-in/200x150/filters:strip_icc()/pic9197527.jpg",
+    "link": "https://boardgamegeek.com/thing/451980",
+    "minPlayers": "3",
+    "maxPlayers": "6",
+    "yearPublished": "2026",
+    "playingTime": "15",
+    "minPlayingTime": "15",
+    "maxPlayingTime": "15",
+    "bestAtCount": [
+      4,
+      6
+    ],
+    "averageRating": "7.11474",
+    "averageWeight": "1.1818",
+    "boardGameRank": "7438",
+    "mechanics": [
+      "Deduction",
+      "Hand Management"
+    ],
+    "categories": [
+      "Animals",
+      "Bluffing",
+      "Card Game",
+      "Environmental"
+    ],
+    "designers": [
+      "Charlène Chaps"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=51wG5F05M8Q"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-21T20:12:30.964Z",
+  "gameDetails": {
+    "id": "476751",
+    "name": "Arkham Horror: The Card Game – Traces to Nowhere Scenario Pack",
+    "type": "boardgameexpansion",
+    "description": "A new Scenario Pack for Arkham Horror: The Card Game, in which the players try to unravel the mystery behind a series of disappearances.\n\n",
+    "image": "https://cf.geekdo-images.com/N9x983AcVjYDTS6jufuyFw__original/img/ue5vPLPGHlbm43bG9u_mIiwCEAA=/0x0/filters:format(jpeg)/pic9799692.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/N9x983AcVjYDTS6jufuyFw__small/img/vUVGVAiR5GxfMAQ4J9rlq0YcNTo=/fit-in/200x150/filters:strip_icc()/pic9799692.jpg",
+    "link": "https://boardgamegeek.com/thing/476751",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "7.57176",
+    "averageWeight": "3.75",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Cooperative Game",
+      "Hand Management",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Card Game",
+      "Horror"
+    ],
+    "designers": [
+      "Nicholas Kory",
+      "Waleed Ma'arouf"
+    ],
+    "videoLink": null
+  }
+}

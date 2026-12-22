@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-21T20:39:35.967Z",
+  "gameDetails": {
+    "id": "438936",
+    "name": "The White Castle Duel",
+    "type": "boardgame",
+    "description": "Following the arrival of the Portuguese in Japan, daimyos competed for control of foreign trade and technology. Himeji Castle, a symbol of feudal power, became a strategic center for clans seeking to gain influence.\n\nIn The White Castle Duel, two clans compete to exert their influence in the White Heron's court, managing resources and building engines. On each turn, you will use their lamp tokens to obtain resources and activate actions. Among the actions available, you can buy and upgrade influence cards, place clan seals on gardens and training grounds, move your courtier between circles of influence, or trade with the Portuguese. These actions will allow you to accumulate a series of icons &mdash; flags, katanas, kabutos, and origami figures &mdash; that will reward you with points, and whoever ends up with the most points wins.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/7jnU8jv4wym7vtDG3n4xYA__original/img/OsFQPGVCVWX60IA2L6YCTW9GE_U=/0x0/filters:format(jpeg)/pic8918307.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/7jnU8jv4wym7vtDG3n4xYA__small/img/Ep_GWy6XNlBV794L3lYwcK4dqoc=/fit-in/200x150/filters:strip_icc()/pic8918307.jpg",
+    "link": "https://boardgamegeek.com/thing/438936",
+    "minPlayers": "2",
+    "maxPlayers": "2",
+    "yearPublished": "2025",
+    "playingTime": "40",
+    "minPlayingTime": "20",
+    "maxPlayingTime": "40",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "7.79639",
+    "averageWeight": "3",
+    "boardGameRank": "1695",
+    "mechanics": [
+      "Action Drafting",
+      "End Game Bonuses",
+      "Income",
+      "Multi-Use Cards",
+      "Open Drafting",
+      "Variable Set-up",
+      "Worker Placement"
+    ],
+    "categories": [
+      "Economic",
+      "Medieval"
+    ],
+    "designers": [
+      "Isra C.",
+      "Shei S."
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=Orq8zcmgAwk"
+  }
+}

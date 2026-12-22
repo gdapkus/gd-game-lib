@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-21T20:36:49.293Z",
+  "gameDetails": {
+    "id": "462396",
+    "name": "Chimerium",
+    "type": "boardgame",
+    "description": "Enter the Chimerium and save magic itself in this strategic game.\n\nIn Chimerium, you must Draft dice to Study new species and Acquire powerful Artifacts for your laboratory. Manage your resources to Create unique Chimeras and trigger cascading chain reactions.\n\nReleasing your creatures into the Nexus is essential to expand your influence and score valuable points. Every decision counts as you manipulate your dice values: optimize your actions to become the true Master of the Chimerium!\n\nChimerium is a dice management and area majority game that offers intense strategic depth in both competitive and solo modes.\n\nDuring the game, players utilize their dice to Study creatures, Acquire Artifacts, or target specific locations in the Nexus to release their Chimeras.\n\nPlayers must manage their Gems and Scrolls to modify these dice and Create devastating combinations in their laboratory. However, timing is crucial! To release a Chimera at the perfect moment, you must select a die of the exact value and use your Elixirs to manipulate the rotation of the Nexus.\n\nEvery choice influences your standing in the majorities&mdash;adapt your strategy, watch your opponents, and win the Guild&rsquo;s favor.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/zoJPGrfwegEs0HFjzdfoZQ__original/img/rUY2CeqadPStuYeRRbgJC0aRS9M=/0x0/filters:format(png)/pic9719626.png",
+    "thumbnail": "https://cf.geekdo-images.com/zoJPGrfwegEs0HFjzdfoZQ__small/img/ZkO-9KmJnBHT0XxNatUAvaptF8w=/fit-in/200x150/filters:strip_icc()/pic9719626.png",
+    "link": "https://boardgamegeek.com/thing/462396",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2027",
+    "playingTime": "60",
+    "minPlayingTime": "45",
+    "maxPlayingTime": "60",
+    "bestAtCount": null,
+    "averageRating": "7.47857",
+    "averageWeight": "0",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Area Majority / Influence",
+      "Set Collection",
+      "Solo / Solitaire Game"
+    ],
+    "categories": [
+      "Dice",
+      "Fantasy"
+    ],
+    "designers": [
+      "Eric Dubus",
+      "Olivier Melison"
+    ],
+    "videoLink": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-21T19:51:59.411Z",
+  "gameDetails": {
+    "id": "173635",
+    "name": "Arcologies",
+    "type": "boardgame",
+    "description": "This board game is set in the Small City trilogy and expands the concepts of the games into the future.\n\nArcology\n\nThe 24th century&hellip;The quest for Happiness has become the ultimate holy grail for the entire population of the world. Thanks to your work at the town hall in the Clinic, Tramways, Card City, Town Center, and Small City games, your town is growing rapidly and you are attracting new Residents almost every day. You are now in charge of a new challenge: to arrange the towers of downtown Small City so that your dear citizens are as happy as possible and get their dose of happiness too!\nSucceed in the same tower, in coexisting apartments, Commerces, and offices on several floors. Develop green spaces and Relaxation and Recreation areas for the sake of harmony! But the most important thing, in such a tall tower, will remain the planning and management of the elevators so that your residents do not lose patience getting home at rush hour!\n\n",
+    "image": "https://cf.geekdo-images.com/-fl_vcXNTSXKIYGk2gT0RQ__original/img/zdZOqgE9XPHvLjKYKooHtY9jvvM=/0x0/filters:format(jpeg)/pic9094568.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/-fl_vcXNTSXKIYGk2gT0RQ__small/img/2VTT0B08U5UVsc64_80yNsGMTkM=/fit-in/200x150/filters:strip_icc()/pic9094568.jpg",
+    "link": "https://boardgamegeek.com/thing/173635",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "150",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "150",
+    "bestAtCount": null,
+    "averageRating": "10",
+    "averageWeight": "0",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Area Majority / Influence",
+      "Network and Route Building",
+      "Tile Placement",
+      "Worker Placement"
+    ],
+    "categories": [
+      "Abstract Strategy",
+      "City Building",
+      "Economic",
+      "Science Fiction"
+    ],
+    "designers": [
+      "Alban Viard"
+    ],
+    "videoLink": null
+  }
+}

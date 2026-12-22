@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-21T20:38:47.666Z",
+  "gameDetails": {
+    "id": "423291",
+    "name": "Small City Deluxe: Arcologies Expansion",
+    "type": "boardgameexpansion",
+    "description": "This expansion takes place in a near future. You will be able to build one Arcology tile if you respect the lay out !\nThen, you need to provide Hydrogen to take off and win the game!\n\n&mdash;description from the designer\n\n",
+    "image": "https://cf.geekdo-images.com/4KInD8q2Wg7qoQURq-UKSQ__original/img/TOKzrxwvyG0IQX4axAmyiDlizhQ=/0x0/filters:format(png)/pic8261117.png",
+    "thumbnail": "https://cf.geekdo-images.com/4KInD8q2Wg7qoQURq-UKSQ__small/img/-8X2Uk9V-InjGfBpYA9cENclraw=/fit-in/200x150/filters:strip_icc()/pic8261117.png",
+    "link": "https://boardgamegeek.com/thing/423291",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2024",
+    "playingTime": "180",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "180",
+    "bestAtCount": null,
+    "averageRating": "7.91667",
+    "averageWeight": "0",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Solo / Solitaire Game",
+      "Tile Placement",
+      "Variable Player Powers",
+      "Worker Placement"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "City Building",
+      "Economic"
+    ],
+    "designers": [
+      "Alban Viard"
+    ],
+    "videoLink": null
+  }
+}

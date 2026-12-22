@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:57:51.709Z",
+  "timestamp": "2026-12-21T20:25:55.364Z",
   "gameDetails": {
     "id": "368432",
     "name": "The Fox Experiment",
@@ -18,13 +18,14 @@
       3,
       4
     ],
-    "averageRating": "7.3102",
-    "averageWeight": "2.5825",
-    "boardGameRank": "1162",
+    "averageRating": "7.3012",
+    "averageWeight": "2.5905",
+    "boardGameRank": "1170",
     "mechanics": [
       "Dice Rolling",
       "End Game Bonuses",
       "Open Drafting",
+      "Paper-and-Pencil",
       "Solo / Solitaire Game",
       "Turn Order: Claim Action"
     ],

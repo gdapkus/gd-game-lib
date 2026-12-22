@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-21T19:51:43.476Z",
+  "gameDetails": {
+    "id": "130899",
+    "name": "12 Days",
+    "type": "boardgame",
+    "description": "The holiday-themed 12 Days takes the familiar \"Twelve Days of Christmas\" song and twists it into a quick-playing card game. Over twelve rounds, players try to re-gift unpopular cards while keeping cards that are strong enough to win the day, while also keeping a careful eye for bonus scoring at the end of the game.\n\nThe gift deck consists of eighty cards: one partridge in a pear tree, two turtle doves, and so on up to twelve drummers drumming, as well as one card each for Mr. and Mrs. Claus. Shuffle this deck, then deal each player twelve cards. Each round a new holiday card is up for grabs, with the cards ranked from 1 to 12 and being worth 1-12 points. In a round, a player:\n\n\n     Gifts a present to the player to his left,\n     Opens presents and tries to win the day with the best present, and\n     Buys a new gift to refill his hand.\n\n\nMore specifically, all players simultaneously pass one face-down gift card to their left-hand neighbor. Then everyone chooses one gift card in hand and reveals them simultaneously. Whoever plays the lowest gift card wins that round's holiday card; in the event of a tie for lowest, with the Clauses counting as zero, then the next lowest card wins. Each player then draws one card to bring their hand back to twelve cards.\n\nAfter twelve rounds, players score points for each holiday card they've collected. In addition, whoever holds the most gift cards for each rank scores as many points as that rank, with all tied players scoring in the event of a tie. Whoever has the most points wins. Happy holidays!\n\n",
+    "image": "https://cf.geekdo-images.com/kqyGO2Disn148SnEq-ga5g__original/img/SgZjhfWZIMCSjMvypq2tMmHGeE0=/0x0/filters:format(png)/pic6973669.png",
+    "thumbnail": "https://cf.geekdo-images.com/kqyGO2Disn148SnEq-ga5g__small/img/2Fe-VLy-N0n_ycoR1RywtBsgtak=/fit-in/200x150/filters:strip_icc()/pic6973669.png",
+    "link": "https://boardgamegeek.com/thing/130899",
+    "minPlayers": "3",
+    "maxPlayers": "5",
+    "yearPublished": "2011",
+    "playingTime": "15",
+    "minPlayingTime": "15",
+    "maxPlayingTime": "15",
+    "bestAtCount": [
+      4,
+      5
+    ],
+    "averageRating": "6.53425",
+    "averageWeight": "1.1972",
+    "boardGameRank": "3870",
+    "mechanics": [
+      "Auction / Bidding",
+      "Auction: Sealed Bid",
+      "Set Collection"
+    ],
+    "categories": [
+      "Card Game",
+      "Print & Play"
+    ],
+    "designers": [
+      "James Ernest",
+      "Mike Selinker"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=Rzo-dUu6B5g"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-21T20:13:49.942Z",
+  "gameDetails": {
+    "id": "421246",
+    "name": "Neon Hope",
+    "type": "boardgame",
+    "description": "Will the tech giants take over?\nOr is there still hope for an utopian future?\n\nIn Neon Hope, you have the chance to fight back against cyberpunk&rsquo;s grim vision of the future. Dystopia seems inevitable, but you can still change the world for the better. Do not lose hope!\n\nSet in the not-too-distant future, you and your friends take on the roles of everyday people stumbling into a plot much bigger than you could ever prepare for.\n\nThis game takes interactive storytelling to the next level, where your decisions will shape a branching narrative.\n\nPlay your cards right to avert a dystopian future!\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/cBJpTjzF-D4V5x-famoULA__original/img/YNJ4JrT93ysb_jr0p37YU4BG7Ao=/0x0/filters:format(jpeg)/pic9589195.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/cBJpTjzF-D4V5x-famoULA__small/img/-OjnBQEXMOvHezJdKPbfofLG1TY=/fit-in/200x150/filters:strip_icc()/pic9589195.jpg",
+    "link": "https://boardgamegeek.com/thing/421246",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "90",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      1,
+      2
+    ],
+    "averageRating": "8.25054",
+    "averageWeight": "3",
+    "boardGameRank": "7850",
+    "mechanics": [
+      "Action Points",
+      "Cooperative Game",
+      "Deck Construction",
+      "Events",
+      "Narrative Choice / Paragraph",
+      "Scenario / Mission / Campaign Game",
+      "Solo / Solitaire Game",
+      "Storytelling",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Adventure",
+      "Card Game",
+      "Collectible Components",
+      "Science Fiction"
+    ],
+    "designers": [
+      "Francesco Grothe",
+      "Dominik Schönleben"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=qi8avpUf0-Y"
+  }
+}

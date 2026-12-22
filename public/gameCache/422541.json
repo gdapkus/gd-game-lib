@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-21T19:55:04.435Z",
+  "gameDetails": {
+    "id": "422541",
+    "name": "Star Trek: Captain's Chair",
+    "type": "boardgame",
+    "description": "In Star Trek: Captain's Chair, you will go head-to-head with an opponent, each stepping into the shoes of an iconic captain from across Star Trek's galaxy and history. Command ships, crew, and away teams while you manage resources and alliances!\n\nEach of the six captains comes with a unique, asymmetric deck of cards themed to that captain's personality strategies, allies, and assets. Each deck creates different strategic directions based on which common cards are available and what strategy your opponent deploys. The captains to choose from are:\n\n\n     Jean-Luc Picard\n     Benjamin Sisko\n     Michael Burnham\n     Koloth, The Dahar Master\n     Sela\n     Thy'lek Shran\n\n\nTrue to Star Trek, antagonism will not win every game. You will need to pursue diplomacy, exploration, and science, with different captains excelling at different paths. With hundreds of unique, deeply thematic cards, you'll want to explore the galaxy again and again! The chair is yours, Captain!\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/Ft_wPFLBXESSipuF1-t8gQ__original/img/XboqICZYNz4Q0_6vKwAG8K8EN5w=/0x0/filters:format(jpeg)/pic8243925.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/Ft_wPFLBXESSipuF1-t8gQ__small/img/aHv8xdTra-JXSk0y77H-IXTvClY=/fit-in/200x150/filters:strip_icc()/pic8243925.jpg",
+    "link": "https://boardgamegeek.com/thing/422541",
+    "minPlayers": "1",
+    "maxPlayers": "2",
+    "yearPublished": "2025",
+    "playingTime": "120",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      1
+    ],
+    "averageRating": "8.66316",
+    "averageWeight": "4.0622",
+    "boardGameRank": "417",
+    "mechanics": [
+      "Area Majority / Influence",
+      "Deck, Bag, and Pool Building",
+      "Hand Management",
+      "Market",
+      "Move Through Deck",
+      "Solo / Solitaire Game",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Card Game",
+      "Movies / TV / Radio theme",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "designers": [
+      "Nigel Buckle",
+      "Dávid Turczi"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=fPxdRmGhRMM"
+  }
+}

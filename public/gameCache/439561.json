@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-15T16:47:34.472Z",
+  "timestamp": "2026-12-21T19:56:29.367Z",
   "gameDetails": {
     "id": "439561",
     "name": "Gruntz",
@@ -11,20 +11,21 @@
     "minPlayers": "2",
     "maxPlayers": "2",
     "yearPublished": "2026",
-    "playingTime": "30",
-    "minPlayingTime": "10",
-    "maxPlayingTime": "30",
+    "playingTime": "20",
+    "minPlayingTime": "20",
+    "maxPlayingTime": "20",
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.44386",
-    "averageWeight": "1.8571",
-    "boardGameRank": "9728",
+    "averageRating": "7.20772",
+    "averageWeight": "2.0667",
+    "boardGameRank": "5465",
     "mechanics": [
       "Action Points",
       "Area Majority / Influence",
       "Grid Movement",
       "King of the Hill",
+      "Square Grid",
       "Tug of War"
     ],
     "categories": [
@@ -33,6 +34,7 @@
     ],
     "designers": [
       "Carter Scott"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=1EeB_Mr0SaA"
   }
 }

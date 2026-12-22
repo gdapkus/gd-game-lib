@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-11-26T20:02:18.506Z",
+  "timestamp": "2026-12-21T22:34:50.581Z",
   "gameDetails": {
     "id": "416851",
     "name": "Castle Combo",
@@ -17,12 +17,11 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.6478",
-    "averageWeight": "1.7355",
-    "boardGameRank": "294",
+    "averageRating": "7.67297",
+    "averageWeight": "1.7378",
+    "boardGameRank": "195",
     "mechanics": [
       "End Game Bonuses",
-      "Multi-Use Cards",
       "Open Drafting",
       "Set Collection",
       "Tags",
@@ -35,6 +34,7 @@
     "designers": [
       "Grégory Grard",
       "Mathieu Roussel"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=W7D1JK_-HvU"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:45:57.031Z",
+  "timestamp": "2026-12-21T20:34:16.267Z",
   "gameDetails": {
     "id": "378117",
     "name": "The Last Lighthouse",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       1
     ],
-    "averageRating": "7.28705",
-    "averageWeight": "1.7407",
-    "boardGameRank": "3484",
+    "averageRating": "7.25843",
+    "averageWeight": "1.7586",
+    "boardGameRank": "3389",
     "mechanics": [
       "Hand Management",
       "Move Through Deck",
@@ -36,6 +36,6 @@
     "designers": [
       "Scott Almes"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=dws9-_1KU0I"
+    "videoLink": "https://www.youtube.com/watch?v=yRqaJd2uqgU"
   }
 }

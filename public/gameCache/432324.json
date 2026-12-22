@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-15T16:48:00.473Z",
+  "timestamp": "2026-12-21T19:56:40.185Z",
   "gameDetails": {
     "id": "432324",
     "name": "The Rail on the Hill",
@@ -15,9 +15,9 @@
     "minPlayingTime": "30",
     "maxPlayingTime": "60",
     "bestAtCount": null,
-    "averageRating": "7.03625",
+    "averageRating": "7.03977",
     "averageWeight": "2",
-    "boardGameRank": "17646",
+    "boardGameRank": "17581",
     "mechanics": [
       "Action Drafting",
       "Network and Route Building",
@@ -31,6 +31,7 @@
     ],
     "designers": [
       "Hisashi Hayashi"
-    ]
+    ],
+    "videoLink": null
   }
 }

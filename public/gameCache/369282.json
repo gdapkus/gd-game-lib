@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:29:53.401Z",
+  "timestamp": "2026-12-21T19:58:41.078Z",
   "gameDetails": {
     "id": "369282",
     "name": "Rise",
@@ -18,9 +18,9 @@
       2,
       3
     ],
-    "averageRating": "7.03999",
-    "averageWeight": "2.6286",
-    "boardGameRank": "3294",
+    "averageRating": "7.03803",
+    "averageWeight": "2.6389",
+    "boardGameRank": "3321",
     "mechanics": [
       "End Game Bonuses",
       "Track Movement",
@@ -35,6 +35,6 @@
       "Remo Conzadori",
       "Marco Pranzo"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=JJyIHFWgjqY"
+    "videoLink": "https://www.youtube.com/watch?v=yyKcIVHjLpE"
   }
 }

@@ -1,1 +1,46 @@
-{"timestamp":"2024-11-13T00:13:12.333Z","gameDetails":{"id":"311988","name":"Frostpunk: The Board Game","type":"boardgame","description":"In Frostpunk: The Board Game, up to four players will take on the role of leaders of a small colony of survivors in a post-apocalyptic world that was hit by a severe ice age. Their duty is to effectively manage both its infrastructure and citizens. The core gameplay will be brutal, challenging, and complex, but easy to learn. The citizens won&rsquo;t just be speechless pieces on the board. Society members will issue demands and react accordingly to the current mood, so every decision and action bears consequences.&#10;&#10;The players will decide the fate of their people. Will you treat them like another resource? Are you going to be an inspiring builder, a fearless explorer, or a bright scientist? Is your rule going to be a sting of tyranny or an era of law and equality?&#10;&#10;The game is based on a bestseller video game by 11bit studios, the creators of This War Of Mine. The original (digital) edition of Frostpunk is a highly successful strategy-survival-city-builder, a BAFTA-nominee that originally launched in 2018.&#10;&#10;&mdash;description from the publisher&#10;&#10;","image":"https://cf.geekdo-images.com/YYfgspTCAgBC0rqbD4U3pQ__original/img/vdnpP4PPsidTc7lBMnBBSujQMZc=/0x0/filters:format(jpeg)/pic7247536.jpg","thumbnail":"https://cf.geekdo-images.com/YYfgspTCAgBC0rqbD4U3pQ__thumb/img/y3eTVayRzfZrS5FPeh-egX_uFW8=/fit-in/200x150/filters:strip_icc()/pic7247536.jpg","link":"https://boardgamegeek.com/thing/311988","minPlayers":"1","maxPlayers":"4","yearPublished":"2022","playingTime":"150","minPlayingTime":"120","maxPlayingTime":"150","bestAtCount":[1],"averageRating":"8.23074","averageWeight":"4.3484","boardGameRank":"426","mechanics":["Cooperative Game","Cube Tower","Events","Modular Board","Scenario / Mission / Campaign Game","Solo / Solitaire Game","Variable Player Powers","Worker Placement, Different Worker Types"],"categories":["City Building","Economic","Exploration","Science Fiction","Video Game Theme"],"designers":["Adam Kwapiński"]}}
+{
+  "timestamp": "2026-12-21T20:42:26.494Z",
+  "gameDetails": {
+    "id": "311988",
+    "name": "Frostpunk: The Board Game",
+    "type": "boardgame",
+    "description": "In Frostpunk: The Board Game, is a cooperative game where players take on the role of leaders of a small colony of survivors in a post-apocalyptic world that was hit by a severe ice age. Their duty is to effectively manage both its infrastructure and citizens. The core gameplay will be brutal, challenging, and complex, but easy to learn. The citizens won&rsquo;t just be speechless pieces on the board. Society members will issue demands and react accordingly to the current mood, so every decision and action bears consequences.\n\nThe players will decide the fate of their people. Will you treat them like another resource? Are you going to be an inspiring builder, a fearless explorer, or a bright scientist? Is your rule going to be a sting of tyranny or an era of law and equality?\n\nThe game begins as players choose a scenario from the Scenario book and set the board up for that scenario. The game is played over several Rounds. Each Round is divided into 9 Phases, ending with the Night Phase. The game ends when one of the lose conditions has been met, or you completed the goal of the scenario and win.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/YYfgspTCAgBC0rqbD4U3pQ__original/img/vdnpP4PPsidTc7lBMnBBSujQMZc=/0x0/filters:format(jpeg)/pic7247536.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/YYfgspTCAgBC0rqbD4U3pQ__small/img/y3eTVayRzfZrS5FPeh-egX_uFW8=/fit-in/200x150/filters:strip_icc()/pic7247536.jpg",
+    "link": "https://boardgamegeek.com/thing/311988",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2022",
+    "playingTime": "150",
+    "minPlayingTime": "120",
+    "maxPlayingTime": "150",
+    "bestAtCount": [
+      1
+    ],
+    "averageRating": "8.10727",
+    "averageWeight": "4.4113",
+    "boardGameRank": "376",
+    "mechanics": [
+      "Cooperative Game",
+      "Cube Tower",
+      "Events",
+      "Modular Board",
+      "Scenario / Mission / Campaign Game",
+      "Solo / Solitaire Game",
+      "Variable Player Powers",
+      "Variable Set-up",
+      "Worker Placement, Different Worker Types"
+    ],
+    "categories": [
+      "City Building",
+      "Economic",
+      "Exploration",
+      "Science Fiction",
+      "Video Game Theme"
+    ],
+    "designers": [
+      "Adam Kwapiński"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=4I60xozX0Pc"
+  }
+}

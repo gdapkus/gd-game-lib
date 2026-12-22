@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-18T00:07:55.296Z",
+  "timestamp": "2026-12-21T22:33:28.568Z",
   "gameDetails": {
     "id": "336986",
     "name": "Flamecraft",
@@ -17,15 +17,16 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.36784",
-    "averageWeight": "2.1878",
-    "boardGameRank": "405",
+    "averageRating": "7.35533",
+    "averageWeight": "2.201",
+    "boardGameRank": "414",
     "mechanics": [
       "Contracts",
       "End Game Bonuses",
       "Hand Management",
       "Modular Board",
       "Multi-Use Cards",
+      "Open Drafting",
       "Set Collection",
       "Solo / Solitaire Game",
       "Tags",
@@ -40,6 +41,6 @@
     "designers": [
       "Manny Vega"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=CawPfLSgX4c"
+    "videoLink": "https://www.youtube.com/watch?v=c6NHtw-C-Ro"
   }
 }

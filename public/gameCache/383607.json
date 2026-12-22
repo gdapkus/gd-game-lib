@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:07:12.432Z",
+  "timestamp": "2026-12-21T20:01:19.377Z",
   "gameDetails": {
     "id": "383607",
     "name": "Barcelona",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.71809",
-    "averageWeight": "3.364",
-    "boardGameRank": "564",
+    "averageRating": "7.70571",
+    "averageWeight": "3.3514",
+    "boardGameRank": "554",
     "mechanics": [
       "End Game Bonuses",
       "Tile Placement",
@@ -31,6 +31,6 @@
     "designers": [
       "Dani Garcia"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=8zjh1urVN9o"
+    "videoLink": "https://www.youtube.com/watch?v=1NqNFoW2t7U"
   }
 }

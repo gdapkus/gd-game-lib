@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-18T00:03:46.113Z",
+  "timestamp": "2026-12-21T20:26:16.472Z",
   "gameDetails": {
     "id": "356414",
     "name": "Space Station Phoenix",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.36857",
-    "averageWeight": "3.0462",
-    "boardGameRank": "1818",
+    "averageRating": "7.36418",
+    "averageWeight": "3.0299",
+    "boardGameRank": "1860",
     "mechanics": [
       "Action Retrieval",
       "End Game Bonuses",

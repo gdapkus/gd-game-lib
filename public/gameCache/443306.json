@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:07:17.795Z",
+  "timestamp": "2026-12-21T20:01:24.625Z",
   "gameDetails": {
     "id": "443306",
     "name": "Deckers",
@@ -15,17 +15,20 @@
     "minPlayingTime": "60",
     "maxPlayingTime": "90",
     "bestAtCount": [
-      1
+      1,
+      2
     ],
-    "averageRating": "8.10643",
-    "averageWeight": "3.7639",
-    "boardGameRank": "2519",
+    "averageRating": "8.05037",
+    "averageWeight": "3.7966",
+    "boardGameRank": "1633",
     "mechanics": [
       "Command Cards",
       "Cooperative Game",
       "Deck, Bag, and Pool Building",
+      "Dice Rolling",
       "Modular Board",
       "Network and Route Building",
+      "Open Drafting",
       "Solo / Solitaire Game",
       "Variable Player Powers",
       "Variable Set-up"
@@ -36,6 +39,6 @@
     "designers": [
       "Richard Wilkins"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=DqP7qDDWkxM"
+    "videoLink": "https://www.youtube.com/watch?v=2vMu6GGLN2g"
   }
 }

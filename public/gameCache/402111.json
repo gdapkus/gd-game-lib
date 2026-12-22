@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T22:53:31.973Z",
+  "timestamp": "2026-12-21T19:58:14.809Z",
   "gameDetails": {
     "id": "402111",
     "name": "Kronologic: Paris 1920",
@@ -15,15 +15,18 @@
     "minPlayingTime": "30",
     "maxPlayingTime": "30",
     "bestAtCount": [
+      2,
       3
     ],
-    "averageRating": "7.48346",
-    "averageWeight": "2.037",
-    "boardGameRank": "1547",
+    "averageRating": "7.47088",
+    "averageWeight": "2.0345",
+    "boardGameRank": "1463",
     "mechanics": [
       "Deduction",
       "Grid Movement",
-      "Point to Point Movement"
+      "Paper-and-Pencil",
+      "Point to Point Movement",
+      "Race"
     ],
     "categories": [
       "Deduction",

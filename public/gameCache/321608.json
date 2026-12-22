@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-18T00:09:15.364Z",
+  "timestamp": "2026-12-21T22:33:33.910Z",
   "gameDetails": {
     "id": "321608",
     "name": "Hegemony: Lead Your Class to Victory",
@@ -17,8 +17,8 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "8.36238",
-    "averageWeight": "4.2579",
+    "averageRating": "8.33963",
+    "averageWeight": "4.2669",
     "boardGameRank": "41",
     "mechanics": [
       "Action / Event",
@@ -38,6 +38,6 @@
       "Vangelis Bagiartakis",
       "Varnavas Timotheou"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=oW024hSqFnw"
+    "videoLink": "https://www.youtube.com/watch?v=9_qcgLP7vcc"
   }
 }

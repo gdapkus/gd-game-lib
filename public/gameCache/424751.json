@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-15T16:50:49.248Z",
+  "timestamp": "2026-12-21T19:57:01.272Z",
   "gameDetails": {
     "id": "424751",
     "name": "Cat and the Tower",
@@ -15,12 +15,12 @@
     "minPlayingTime": "15",
     "maxPlayingTime": "30",
     "bestAtCount": [
-      2,
+      3,
       4
     ],
-    "averageRating": "7.35921",
-    "averageWeight": "1.3",
-    "boardGameRank": "3719",
+    "averageRating": "7.34629",
+    "averageWeight": "1.3182",
+    "boardGameRank": "3166",
     "mechanics": [
       "Cooperative Game",
       "Multi-Use Cards",
@@ -34,6 +34,7 @@
     ],
     "designers": [
       "Masakazu Takizawa (たきざわ まさかず)"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=3-i87wAROqo"
   }
 }

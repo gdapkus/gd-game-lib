@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-12-26T19:59:58.391Z",
+  "timestamp": "2026-12-21T22:35:06.642Z",
   "gameDetails": {
     "id": "440542",
     "name": "Botany: War of the Posies",
@@ -14,10 +14,12 @@
     "playingTime": "0",
     "minPlayingTime": "0",
     "maxPlayingTime": "0",
-    "bestAtCount": null,
-    "averageRating": "7.49545",
-    "averageWeight": "2",
-    "boardGameRank": "Not Ranked",
+    "bestAtCount": [
+      3
+    ],
+    "averageRating": "7.38701",
+    "averageWeight": "1.6667",
+    "boardGameRank": "13089",
     "mechanics": [
       "Deck, Bag, and Pool Building",
       "Open Drafting",
@@ -30,6 +32,7 @@
     "designers": [
       "Amy Droz",
       "Dusty Droz"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=SekhoKQHvkI"
   }
 }

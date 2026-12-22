@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-18T00:14:22.843Z",
+  "timestamp": "2026-12-21T20:34:21.615Z",
   "gameDetails": {
     "id": "352591",
     "name": "The Royal Limited",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       1
     ],
-    "averageRating": "7.03673",
+    "averageRating": "6.97766",
     "averageWeight": "1.875",
-    "boardGameRank": "5554",
+    "boardGameRank": "5653",
     "mechanics": [
       "Hand Management",
       "Solo / Solitaire Game"

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-21T19:52:57.581Z",
+  "gameDetails": {
+    "id": "462941",
+    "name": "Entropy",
+    "type": "boardgame",
+    "description": "For aeons, entropy was an inescapable force of nature. But then humanity evolved to understand it, harness it, and even bend it to their purpose. Your life has been devoted to learning how to shape the very workings of the universe to your will&hellip; or rather, to the will of your people. You are to become a scientist, a member of the most revered caste.\n\nNow the time has come for the final exam. You must prove you can create new solar systems, coax stars into life, shape a range of biomes, and ultimately seed planets with life. It may only be a simulation, there are limits to what you can do here; this is science, not magic.\n\nAnd you are not alone. Across the complex, fellow apprentices step into their own chambers, beginning the same trial. Only one will rise to join the caste. This is your moment of truth.\n\nEntropy plays out over a variable number of rounds. Each turn, you must move your Scientist between 1 to 3 spaces clockwise around the Main board. You must end your movement on either an inner Action space on the Main board or an outer space of an Action tile, and resolve it. You will build Solar Systems with Stars, Planets, and Asteroids, then fill them with Life, by playing cards. You may also gain various special abilities by adding Biomes and upgrading your Console.\n\nThe end game is triggered when any 2 out of 6 Main Objectives are Completed. The player with the most Victory Points at the end of the game is the winner.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/N6_JQSyPBMT4U7PYO05ZRg__original/img/RiIgSc49ZDKUe56YCEKIxvAhzBg=/0x0/filters:format(jpeg)/pic9357499.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/N6_JQSyPBMT4U7PYO05ZRg__small/img/XLzvvPI2lLO_wPkafEv_0jAz8Mo=/fit-in/200x150/filters:strip_icc()/pic9357499.jpg",
+    "link": "https://boardgamegeek.com/thing/462941",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "150",
+    "minPlayingTime": "90",
+    "maxPlayingTime": "150",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "7.62198",
+    "averageWeight": "3.6721",
+    "boardGameRank": "2012",
+    "mechanics": [
+      "End Game Bonuses",
+      "Multi-Use Cards",
+      "Race",
+      "Rondel",
+      "Set Collection",
+      "Solo / Solitaire Game",
+      "Variable Player Powers",
+      "Variable Set-up"
+    ],
+    "categories": [
+      "Economic",
+      "Science Fiction"
+    ],
+    "designers": [
+      "Tommaso Battista",
+      "Simone Luciani",
+      "Nestore Mangone"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=nm04IBHQeo0"
+  }
+}

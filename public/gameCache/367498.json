@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-07-20T02:05:50.813Z",
+  "timestamp": "2026-12-21T20:00:05.715Z",
   "gameDetails": {
     "id": "367498",
     "name": "Horizons of Spirit Island",
     "type": "boardgame",
-    "description": "Horizons of Spirit Island features the core mechanisms of Spirit Island, but features a new double-sided game board with a streamlined set-up, punchboard components, and five new Spirits designed to be ideal for those playing a Spirit Island game for the first time. These new Spirits are compatible with all existing Spirit Island components, but to play with expansions like Jagged Earth, you would need a copy of Spirit Island itself.\n\n",
+    "description": "Horizons of Spirit Island is a stand alone, entry level, streamlined playing experience for those playing a Spirit Island game for the first time.  It uses the same mechanics as Spirit Island but features a new double-sided game board with a streamlined set-up, punchboard components, and five new Spirits. These new Spirits are compatible with all existing Spirit Island components. The game does not feature any new adversaries.  And, if you wish to combine with others expansions like Jagged Earth, you would need a copy of the base game,  Spirit Island, itself.\n\nIn Spirit Island, players are different spirits of the land, each with its own unique elemental powers. defending your island home from colonizing Invaders  Every turn, players simultaneously choose which of their power cards to play, paying energy to do so.\n\nThe Invaders expand across the island map in a semi-predictable fashion. Each turn they explore into some lands (portions of the island); the next turn, they build in those lands, forming towns and cities. The turn after that, they ravage there, bringing blight to the land and attacking any native islanders present. The islanders fight back against the Invaders when attacked, and lend the spirits some other aid, but may not always do so exactly as you'd hoped.\n\nWinning requires destroying every last explorer, town and city on the board - but as you frighten the Invaders more and more, victory becomes easier: they'll run away even if explorers or even towns and cities remain. Defeat comes if any spirit is destroyed, if the island is overrun by blight, or if the Invader deck is depleted before achieving victory.\n\n",
     "image": "https://cf.geekdo-images.com/jQ9g8pqZZuchIX_Pv3bHRQ__original/img/3bufrC3AVthPgq80bD32sLS-TDs=/0x0/filters:format(jpeg)/pic6972881.jpg",
     "thumbnail": "https://cf.geekdo-images.com/jQ9g8pqZZuchIX_Pv3bHRQ__small/img/jIVtfyieZGB3j6WkwZEo8yteeok=/fit-in/200x150/filters:strip_icc()/pic6972881.jpg",
     "link": "https://boardgamegeek.com/thing/367498",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "8.11359",
-    "averageWeight": "3.5638",
-    "boardGameRank": "482",
+    "averageRating": "8.11276",
+    "averageWeight": "3.5633",
+    "boardGameRank": "462",
     "mechanics": [
       "Action Retrieval",
       "Area Majority / Influence",
@@ -40,12 +40,11 @@
       "Fantasy",
       "Fighting",
       "Mythology",
-      "Renaissance",
       "Territory Building"
     ],
     "designers": [
       "R. Eric Reuss"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=_LoMXliT3is"
+    "videoLink": "https://www.youtube.com/watch?v=H59qifSyDn8"
   }
 }

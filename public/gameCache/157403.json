@@ -1,1 +1,42 @@
-{"timestamp":"2024-11-12T22:25:12.623Z","gameDetails":{"id":"157403","name":"Black Fleet","type":"boardgame","description":"Pirates, merchants, and even the occasional captain of a Navy ship all seek glory and fortune on the Caribbean seas!&#10;&#10;In the tactical card-driven board game Black Fleet, you're in command of three different types of ships: your merchant ship earns you doubloons by conveying goods from one port to another, your pirate ship by attacking and stealing goods from merchants and burying them on islands, and the Navy ships by sinking your opponents' pirate ships. With your (not-always-honestly-won) money, you'll improve your ships by buying advancement cards, giving you powerful additional abilities.&#10;&#10;Outwit your opponents with fortune cards and combos, earn money faster than they do, and pay the ransom for the governor's daughter to win the game!&#10;&#10;","image":"https://cf.geekdo-images.com/A-KaF84pQ7V8IAZULQNqKg__original/img/jQSWb6LWCtAkGeLVlQDj6an6ED4=/0x0/filters:format(jpeg)/pic1987366.jpg","thumbnail":"https://cf.geekdo-images.com/A-KaF84pQ7V8IAZULQNqKg__thumb/img/t6JsS2kb5qfi0CVFe5o08WGlQ2M=/fit-in/200x150/filters:strip_icc()/pic1987366.jpg","link":"https://boardgamegeek.com/thing/157403","minPlayers":"3","maxPlayers":"4","yearPublished":"2014","playingTime":"60","minPlayingTime":"60","maxPlayingTime":"60","bestAtCount":[4],"averageRating":"6.99895","averageWeight":"1.9372","boardGameRank":"1111","mechanics":["Area Movement","Grid Movement","Hand Management","Pick-up and Deliver","Take That","Variable Player Powers"],"categories":["Nautical","Pirates","Transportation"],"designers":["Sebastian Bleasdale"]}}
+{
+  "timestamp": "2026-07-20T03:41:10.296Z",
+  "gameDetails": {
+    "id": "157403",
+    "name": "Black Fleet",
+    "type": "boardgame",
+    "description": "Pirates, merchants, and even the occasional captain of a Navy ship all seek glory and fortune on the Caribbean seas!\n\nIn the tactical card-driven board game Black Fleet, you're in command of three different types of ships: your merchant ship earns you doubloons by conveying goods from one port to another, your pirate ship by attacking and stealing goods from merchants and burying them on islands, and the Navy ships by sinking your opponents' pirate ships. With your (not-always-honestly-won) money, you'll improve your ships by buying advancement cards, giving you powerful additional abilities.\n\nOutwit your opponents with fortune cards and combos, earn money faster than they do, and pay the ransom for the governor's daughter to win the game!\n\n",
+    "image": "https://cf.geekdo-images.com/A-KaF84pQ7V8IAZULQNqKg__original/img/jQSWb6LWCtAkGeLVlQDj6an6ED4=/0x0/filters:format(jpeg)/pic1987366.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/A-KaF84pQ7V8IAZULQNqKg__small/img/t6JsS2kb5qfi0CVFe5o08WGlQ2M=/fit-in/200x150/filters:strip_icc()/pic1987366.jpg",
+    "link": "https://boardgamegeek.com/thing/157403",
+    "minPlayers": "3",
+    "maxPlayers": "4",
+    "yearPublished": "2014",
+    "playingTime": "60",
+    "minPlayingTime": "60",
+    "maxPlayingTime": "60",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "6.99306",
+    "averageWeight": "1.9381",
+    "boardGameRank": "1253",
+    "mechanics": [
+      "Area Movement",
+      "Grid Movement",
+      "Hand Management",
+      "Pick-up and Deliver",
+      "Take That",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Miniatures",
+      "Nautical",
+      "Pirates",
+      "Transportation"
+    ],
+    "designers": [
+      "Sebastian Bleasdale"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=3-0fGjA1fkw"
+  }
+}

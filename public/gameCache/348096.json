@@ -1,1 +1,36 @@
-{"timestamp":"2024-11-13T00:26:16.722Z","gameDetails":{"id":"348096","name":"Kites","type":"boardgame","description":"The sun is shining, the wind is blowing, and you know just what to do &mdash; gather your friends to fly some kites!&#10;&#10;In Kites, everyone works together to keep all their kites &mdash; represented by colorful sand timers &mdash; in the air. Take turns playing cards, flipping the sand timers, and coordinating with other players to ensure none of the timers run out. If it does, a kite has crashed! Add complication cards for additional challenges.&#10;&#10;Play all of the kite cards in the deck, and everybody wins!&#10;&#10;","image":"https://cf.geekdo-images.com/TIEYwnIRV6kvAEnFkYe2OA__original/img/F_I7FrEWXrTcl-3fYOgC4OZcryQ=/0x0/filters:format(png)/pic6858706.png","thumbnail":"https://cf.geekdo-images.com/TIEYwnIRV6kvAEnFkYe2OA__thumb/img/ysbEGf4Z0tNnYPSnGOH8tw5sa8Y=/fit-in/200x150/filters:strip_icc()/pic6858706.png","link":"https://boardgamegeek.com/thing/348096","minPlayers":"2","maxPlayers":"6","yearPublished":"2022","playingTime":"10","minPlayingTime":"10","maxPlayingTime":"10","bestAtCount":[4,6],"averageRating":"6.95156","averageWeight":"1.0545","boardGameRank":"1662","mechanics":["Cooperative Game"],"categories":["Real-time"],"designers":["Kevin Hamano"]}}
+{
+  "timestamp": "2026-12-21T20:52:16.253Z",
+  "gameDetails": {
+    "id": "348096",
+    "name": "Kites",
+    "type": "boardgame",
+    "description": "The sun is shining, the wind is blowing, and you know just what to do &mdash; gather your friends to fly some kites!\n\nIn Kites, everyone works together to keep all their kites &mdash; represented by colorful sand timers &mdash; in the air. Take turns playing cards, flipping the sand timers, and coordinating with other players to ensure none of the timers run out. If it does, a kite has crashed! Add complication cards for additional challenges.\n\nPlay all of the kite cards in the deck, and everybody wins!\n\n",
+    "image": "https://cf.geekdo-images.com/TIEYwnIRV6kvAEnFkYe2OA__original/img/F_I7FrEWXrTcl-3fYOgC4OZcryQ=/0x0/filters:format(png)/pic6858706.png",
+    "thumbnail": "https://cf.geekdo-images.com/TIEYwnIRV6kvAEnFkYe2OA__small/img/ysbEGf4Z0tNnYPSnGOH8tw5sa8Y=/fit-in/200x150/filters:strip_icc()/pic6858706.png",
+    "link": "https://boardgamegeek.com/thing/348096",
+    "minPlayers": "2",
+    "maxPlayers": "6",
+    "yearPublished": "2022",
+    "playingTime": "10",
+    "minPlayingTime": "10",
+    "maxPlayingTime": "10",
+    "bestAtCount": [
+      4,
+      6
+    ],
+    "averageRating": "6.83064",
+    "averageWeight": "1.0933",
+    "boardGameRank": "1772",
+    "mechanics": [
+      "Cooperative Game"
+    ],
+    "categories": [
+      "Card Game",
+      "Real-time"
+    ],
+    "designers": [
+      "Kevin Hamano"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=J0xOiFxEdag"
+  }
+}

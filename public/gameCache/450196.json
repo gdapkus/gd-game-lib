@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-21T20:36:27.521Z",
+  "gameDetails": {
+    "id": "450196",
+    "name": "Agent Avenue: Division M",
+    "type": "boardgameexpansion",
+    "description": "Division M has arrived in the neighborhood!\n\nThe Agent Avenue: Division M expansion introduces a new agent type to Agent Avenue, with these special agents creating a danger zone around your home space. Also included are fifteen unique black market cards, each adding fresh twists and unpredictable opportunities to every game.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/U5mlAenjOazDDotFVSofww__original/img/DrH57Cwfiuqdvu3fMX4sllgTX28=/0x0/filters:format(jpeg)/pic8992604.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/U5mlAenjOazDDotFVSofww__small/img/keFyS4NC8NyLf3pcYkFR8Q2KmEw=/fit-in/200x150/filters:strip_icc()/pic8992604.jpg",
+    "link": "https://boardgamegeek.com/thing/450196",
+    "minPlayers": "2",
+    "maxPlayers": "4",
+    "yearPublished": "2025",
+    "playingTime": "20",
+    "minPlayingTime": "10",
+    "maxPlayingTime": "20",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "7.71946",
+    "averageWeight": "1.1818",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Hand Management",
+      "I Cut, You Choose",
+      "Race",
+      "Relative Movement",
+      "Set Collection",
+      "Track Movement"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Animals",
+      "Bluffing",
+      "Card Game",
+      "Spies / Secret Agents"
+    ],
+    "designers": [
+      "Christian Kudahl",
+      "Laura Kudahl"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=LqUHLGHv_nc"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T01:31:15.817Z",
+  "timestamp": "2026-12-21T19:59:02.226Z",
   "gameDetails": {
     "id": "326538",
     "name": "Small City: Deluxe Edition",
@@ -15,12 +15,11 @@
     "minPlayingTime": "60",
     "maxPlayingTime": "180",
     "bestAtCount": [
-      2,
       3
     ],
-    "averageRating": "7.30851",
-    "averageWeight": "3.871",
-    "boardGameRank": "5331",
+    "averageRating": "7.31674",
+    "averageWeight": "3.9032",
+    "boardGameRank": "5291",
     "mechanics": [
       "Rondel",
       "Solo / Solitaire Game",

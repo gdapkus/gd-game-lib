@@ -1,5 +1,5 @@
 {
-  "timestamp": "2025-12-26T20:00:29.327Z",
+  "timestamp": "2026-12-21T22:35:44.929Z",
   "gameDetails": {
     "id": "316624",
     "name": "Stationfall",
@@ -18,16 +18,23 @@
       4,
       5
     ],
-    "averageRating": "7.72346",
-    "averageWeight": "3.9534",
-    "boardGameRank": "808",
+    "averageRating": "7.68221",
+    "averageWeight": "3.9571",
+    "boardGameRank": "786",
     "mechanics": [
       "Action Points",
+      "Area Movement",
+      "Bribery",
       "Deduction",
+      "End Game Bonuses",
       "Hidden Roles",
       "Hidden Victory Points",
+      "Once-Per-Game Abilities",
+      "Ownership",
       "Pick-up and Deliver",
+      "Role Playing",
       "Roles with Asymmetric Information",
+      "Sudden Death Ending",
       "Variable Player Powers"
     ],
     "categories": [
@@ -36,6 +43,7 @@
     ],
     "designers": [
       "Matt Eklund"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=GjuV1rTPkpw"
   }
 }

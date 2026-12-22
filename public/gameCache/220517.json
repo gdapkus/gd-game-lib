@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-21T20:38:42.388Z",
+  "gameDetails": {
+    "id": "220517",
+    "name": "The Shipwreck Arcana",
+    "type": "boardgame",
+    "description": "Trapped in a drowned world, you and your allies are doomed -- or are you? Using a mystical deck and a healthy dose of logic, you can predict each others' fates and escape unscathed.\n\nThe Shipwreck Arcana is a compact, co-operative game of deduction, evaluation, and logic. Each player's doom constantly changes as they draw numbered fate tiles from the bag. By choosing which fate to give up and which card to play it on, you can give your allies enough information to identify the fate you're holding - which is important, as the active player cannot communicate with their allies during their turn!\n\nEach card has strict rules governing what fates can be played on it. As doom builds up, the cards themselves fade, becoming one-time powers to help the players while new cards cycle in from the deck.\n\nSkilled play requires carefully rationing powers, hints, and cycling, while paying attention to not only where each fate was played -- but more importantly, where it wasn't.\n\nThe rotating active player creates a different group dynamic each turn, preventing any one player from dominating the game. Inexperienced players can still use the group deduction phase to ask questions (while they are not the active player).\n\n",
+    "image": "https://cf.geekdo-images.com/yv5EAl5uidhZ53WJI-bQ4g__original/img/M7dWeql-u4Xtcaff5tfSCa2AvSs=/0x0/filters:format(png)/pic4042715.png",
+    "thumbnail": "https://cf.geekdo-images.com/yv5EAl5uidhZ53WJI-bQ4g__small/img/97sqsQ6PTxfoHXd12xQG0hl0pqE=/fit-in/200x150/filters:strip_icc()/pic4042715.png",
+    "link": "https://boardgamegeek.com/thing/220517",
+    "minPlayers": "2",
+    "maxPlayers": "5",
+    "yearPublished": "2017",
+    "playingTime": "30",
+    "minPlayingTime": "10",
+    "maxPlayingTime": "30",
+    "bestAtCount": [
+      3,
+      4
+    ],
+    "averageRating": "7.40276",
+    "averageWeight": "2.2043",
+    "boardGameRank": "853",
+    "mechanics": [
+      "Communication Limits",
+      "Cooperative Game",
+      "Deduction",
+      "Hand Management",
+      "Pattern Building"
+    ],
+    "categories": [
+      "Card Game",
+      "Deduction",
+      "Fantasy",
+      "Math",
+      "Number",
+      "Print & Play"
+    ],
+    "designers": [
+      "Kevin Bishop"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=E3fwBVWdUiw"
+  }
+}

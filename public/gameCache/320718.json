@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T01:59:04.966Z",
+  "timestamp": "2026-12-21T19:59:44.520Z",
   "gameDetails": {
     "id": "320718",
     "name": "Hidden Leaders",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       4
     ],
-    "averageRating": "6.70204",
-    "averageWeight": "1.8182",
-    "boardGameRank": "2275",
+    "averageRating": "6.69137",
+    "averageWeight": "1.8416",
+    "boardGameRank": "2306",
     "mechanics": [
       "Betting and Bluffing",
       "Deduction",

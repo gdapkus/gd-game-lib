@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T19:47:28.975Z",
+  "timestamp": "2026-12-21T19:57:11.745Z",
   "gameDetails": {
     "id": "369880",
     "name": "Beer & Bread",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       2
     ],
-    "averageRating": "7.30224",
-    "averageWeight": "2.3538",
-    "boardGameRank": "736",
+    "averageRating": "7.2877",
+    "averageWeight": "2.3527",
+    "boardGameRank": "739",
     "mechanics": [
       "Closed Drafting",
       "Contracts",
@@ -39,6 +39,6 @@
     "designers": [
       "Scott Almes"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=ihSJv1t4gJ8"
+    "videoLink": "https://www.youtube.com/watch?v=QpSfZNdWs_A"
   }
 }

@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-21T20:14:05.831Z",
+  "gameDetails": {
+    "id": "469673",
+    "name": "Star Wars: The Deckbuilding Game – Rebels & Empire Reinforcements Expansion",
+    "type": "boardgameexpansion",
+    "description": "Serving as a direct expansion to the Star Wars Deckbuilding Game game, this box intensifies the conflict between the Rebels and the Empire with new units, capital ships, and bases joining the fray. \nA new feature included are the new mission cards that let you add new reinforcement cards mid-game and new game modes that shake up how you play. This expansion also comes with 10 new bases and 10 upgraded starter cards for each faction. \nThere are new game modes including a campaign mode which transforms Star Wars: The Deckbuilding Game from a fast, one-and-done skirmish into a five-part series of games where the results of each match carry into the next. Whoever manages to destroy 5 enemy bases in game 5 wins the campaign!\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/xa_h0zPCNPYQCpe4VjkcuQ__original/img/XD8y4XjjtkJ8nOY9xf1zcG0zVn8=/0x0/filters:format(png)/pic9580388.png",
+    "thumbnail": "https://cf.geekdo-images.com/xa_h0zPCNPYQCpe4VjkcuQ__small/img/toU9WsZa8t-7nmI9BIWWRSJ1ldE=/fit-in/200x150/filters:strip_icc()/pic9580388.png",
+    "link": "https://boardgamegeek.com/thing/469673",
+    "minPlayers": "2",
+    "maxPlayers": "2",
+    "yearPublished": "2026",
+    "playingTime": "90",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "90",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "8.28426",
+    "averageWeight": "2",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Deck, Bag, and Pool Building",
+      "Open Drafting",
+      "Tug of War"
+    ],
+    "categories": [
+      "Expansion for Base-game",
+      "Card Game",
+      "Fighting",
+      "Movies / TV / Radio theme",
+      "Science Fiction"
+    ],
+    "designers": [],
+    "videoLink": null
+  }
+}

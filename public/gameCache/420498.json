@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-15T16:48:21.355Z",
+  "timestamp": "2026-12-21T19:56:50.703Z",
   "gameDetails": {
     "id": "420498",
     "name": "Unstoppable",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       1
     ],
-    "averageRating": "8.35251",
-    "averageWeight": "2.9857",
-    "boardGameRank": "836",
+    "averageRating": "8.33549",
+    "averageWeight": "2.9778",
+    "boardGameRank": "614",
     "mechanics": [
       "Cooperative Game",
       "Deck Construction",
@@ -34,6 +34,7 @@
     ],
     "designers": [
       "John D. Clair"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=IAl61OjzCqA"
   }
 }

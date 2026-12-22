@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:06:18.060Z",
+  "timestamp": "2026-12-21T20:00:26.736Z",
   "gameDetails": {
     "id": "374542",
     "name": "Planepita",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "6.99905",
-    "averageWeight": "1.3846",
-    "boardGameRank": "7606",
+    "averageRating": "6.99138",
+    "averageWeight": "1.3571",
+    "boardGameRank": "7341",
     "mechanics": [
       "Area Majority / Influence",
       "Flicking"

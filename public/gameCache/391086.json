@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:44:56.828Z",
+  "timestamp": "2026-12-21T20:34:05.483Z",
   "gameDetails": {
     "id": "391086",
     "name": "Everything Ever",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       6
     ],
-    "averageRating": "6.02351",
-    "averageWeight": "1.25",
-    "boardGameRank": "13423",
+    "averageRating": "6.01768",
+    "averageWeight": "1.2",
+    "boardGameRank": "13517",
     "mechanics": [
       "Hand Management"
     ],
@@ -31,6 +31,6 @@
     "designers": [
       "Nathan Thornton"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=mTHfSNlCNwU"
+    "videoLink": "https://www.youtube.com/watch?v=r_8jOOBmMXQ"
   }
 }

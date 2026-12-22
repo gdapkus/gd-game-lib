@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-21T19:55:36.321Z",
+  "gameDetails": {
+    "id": "474481",
+    "name": "Wireless",
+    "type": "boardgame",
+    "description": "In Wireless, players take on the roles of pioneering inventors from the late 19th and early 20th centuries. They compete to build the world's first wireless networks. Marconi, Tesla, Braun and Edison are among the figures who drive forward the development of early telecommunications, competing for patents, financial backing and increasingly powerful connections across greater distances.\n\nOn the world map, players build radio stations, transmit and modulate signals, reach new nations and establish permanent connections. The strategic direction of each game is shaped by patents, scientists, magnates, factories and personal target nations.\n\nAt the heart of Wireless is a streamlined action system: building radio stations, transmitting signals, modulating connections, raising funds or preparing patents all require tiles from a player's display. The more an action is used, the more difficult it becomes to perform again in the short term, so precise timing is essential &mdash; players must reach the right locations on the world map while also developing and rebuilding their own engine at the right moment.\n\nThe game is played over a variable number of rounds, with each player taking one turn per round. At the end of the game, players score points based on their overall expansion across the world map. Each player focuses on a combination of four possible strategies: reaching specific nations, establishing permanent connections, acquiring patents and reaching personal target positions on their player board, as well as earning points from personal target tiles. The player with the most points wins.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/zMZ6aWnxUjNsAFccyMY9sQ__original/img/NNI6N4ZB4kK0PG48kHFD08JxQCU=/0x0/filters:format(jpeg)/pic9728996.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/zMZ6aWnxUjNsAFccyMY9sQ__small/img/3R7D0naOkZQTT9HnC9Q6IV2FaLA=/fit-in/200x150/filters:strip_icc()/pic9728996.jpg",
+    "link": "https://boardgamegeek.com/thing/474481",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "30",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      3,
+      4
+    ],
+    "averageRating": "7.21722",
+    "averageWeight": "3.4286",
+    "boardGameRank": "12950",
+    "mechanics": [
+      "Action Retrieval",
+      "Network and Route Building"
+    ],
+    "categories": [
+      "Economic",
+      "Industry / Manufacturing",
+      "Territory Building"
+    ],
+    "designers": [
+      "Marco Canetta",
+      "Stefania Niccolini"
+    ],
+    "videoLink": null
+  }
+}

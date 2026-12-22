@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-12-21T19:53:02.807Z",
+  "gameDetails": {
+    "id": "425024",
+    "name": "Falling",
+    "type": "boardgame",
+    "description": "One day, a tower fell from the sky, and in Falling you are an explorer searching for valuable relics and other items in that crumbling tower. By placing special devices in the tower, you increase the income of certain resources in the game, but as the round progresses, the towers collapse and these devices are returned to the players, granting them an even larger bonus! Additional bonuses can be obtained by converting resources using cards to create combos or by scoring victory points.\n\nDuring set-up, players choose one of twelve sidekicks that each provide a unique ability. Solo play is also available.\n\n",
+    "image": "https://cf.geekdo-images.com/g3FmRjNNBX3RBb7oa0w9iw__original/img/ToIKRch-H0_mHk0HZP21uZzHSx4=/0x0/filters:format(png)/pic8317240.png",
+    "thumbnail": "https://cf.geekdo-images.com/g3FmRjNNBX3RBb7oa0w9iw__small/img/b3Xgfrj-N_KYIpgbqRV0iVi1mxQ=/fit-in/200x150/filters:strip_icc()/pic8317240.png",
+    "link": "https://boardgamegeek.com/thing/425024",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2026",
+    "playingTime": "120",
+    "minPlayingTime": "90",
+    "maxPlayingTime": "120",
+    "bestAtCount": [
+      3,
+      4
+    ],
+    "averageRating": "7.95062",
+    "averageWeight": "2.5",
+    "boardGameRank": "3492",
+    "mechanics": [
+      "Area Movement",
+      "Modular Board",
+      "Variable Player Powers"
+    ],
+    "categories": [
+      "Exploration",
+      "Fantasy"
+    ],
+    "designers": [
+      "Kentaro Yazawa (矢沢 賢太郎)"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=gYntshXak0Q"
+  }
+}

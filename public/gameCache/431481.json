@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-15T17:45:15.100Z",
+  "timestamp": "2026-12-21T20:25:39.642Z",
   "gameDetails": {
     "id": "431481",
     "name": "A Place for All My Books",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.49456",
-    "averageWeight": "2.2162",
-    "boardGameRank": "2014",
+    "averageRating": "7.45496",
+    "averageWeight": "2.2222",
+    "boardGameRank": "1803",
     "mechanics": [
       "Pattern Building",
       "Solo / Solitaire Game",
@@ -31,6 +31,7 @@
     "designers": [
       "Alex Cutler",
       "Michael Mihealsick"
-    ]
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=1Xw9BjBs9bo"
   }
 }

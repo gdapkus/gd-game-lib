@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-21T19:52:31.260Z",
+  "gameDetails": {
+    "id": "437581",
+    "name": "La Cuenta",
+    "type": "boardgame",
+    "description": "In La Cuenta (\"The Bill\") you go tapas bar hopping with your little group.\n\nAt each bar someone will have to pay the bill - try not to be you! Inevitably, someone will run out of money. When that happens, whoever has the most money left wins.\n\nEach bar you visit is represented by a round, and each round consists of an indeterminate number of turns (orders you place in the kitchen). In each turn, the player in turn must play 1 card from their hand.\n\nIf you cannot play 1 card in your turn, you must ask for the bill. Whoever has paid the bill starts the next round. If you start a round and cannot play any cards, discard your entire hand, re-draw your maximum cards and start again.\n\nThe game is over when someone runs out of savings. Immediately the winner is the one with the most savings. In case of a tie, whoever has the most actual money on them wins.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/LJ-bH8ZCrVUZpwEhzjdE-Q__original/img/vplwH-lS7OGvzalcvQH8EqFbVZk=/0x0/filters:format(png)/pic8660315.png",
+    "thumbnail": "https://cf.geekdo-images.com/LJ-bH8ZCrVUZpwEhzjdE-Q__small/img/vcG7EyO10LjjtxlZuLL0SgkEijU=/fit-in/200x150/filters:strip_icc()/pic8660315.png",
+    "link": "https://boardgamegeek.com/thing/437581",
+    "minPlayers": "3",
+    "maxPlayers": "8",
+    "yearPublished": "2025",
+    "playingTime": "15",
+    "minPlayingTime": "5",
+    "maxPlayingTime": "15",
+    "bestAtCount": [
+      5,
+      6
+    ],
+    "averageRating": "7.38188",
+    "averageWeight": "1.1778",
+    "boardGameRank": "2159",
+    "mechanics": [
+      "Catch the Leader",
+      "Hand Management",
+      "Hot Potato",
+      "Push Your Luck",
+      "Set Collection",
+      "Take That"
+    ],
+    "categories": [
+      "Card Game",
+      "Humor",
+      "Party Game"
+    ],
+    "designers": [
+      "Carles Carreras"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=E4-aBJ1JYlc"
+  }
+}

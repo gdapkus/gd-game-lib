@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T23:23:03.650Z",
+  "timestamp": "2026-12-21T19:58:20.057Z",
   "gameDetails": {
     "id": "324914",
     "name": "Inside Job",
@@ -18,9 +18,9 @@
       4,
       5
     ],
-    "averageRating": "6.98267",
-    "averageWeight": "1.6604",
-    "boardGameRank": "2123",
+    "averageRating": "6.95576",
+    "averageWeight": "1.6964",
+    "boardGameRank": "2161",
     "mechanics": [
       "Communication Limits",
       "Deduction",

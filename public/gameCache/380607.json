@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-07-17T23:58:29.932Z",
+  "timestamp": "2026-12-21T20:26:05.910Z",
   "gameDetails": {
     "id": "380607",
     "name": "Great Western Trail: New Zealand",
     "type": "boardgame",
-    "description": "Kia ora, and welcome to Great Western Trail New Zealand!\n\nTowards the end of the 19th century, you established yourself as a runholder (owner of a sheep station) on the South Island of New Zealand. Recent years have seen your family farm prosper by diversifying your breeds of sheep and increasing the value of your wool.\n\nWith the dawn of the new century, difficult challenges have arisen. You must acquire improved and valuable breeds of sheep to ensure the prosperity of your family business and the labourers who work for you. Decide whether to focus on your past strengths or to diversify into new ventures. Will the beginning of the 20th century be as rewarding as earlier years, or will the efforts of others surpass your strategy? Good luck, and kia kaha!\n\nIn Great Western Trail New Zealand, you move your runholder along a trail that winds and forks from the lower left corner of the game board to Wellington in the upper right. Along your path, you perform actions that provide you with various ways to earn victory points.\n\nEach time your runholder reaches Wellington, you deliver sheep to a local or foreign trading post, which may also be worth victory points. Afterwards, your runholder continues its movement again.\n\n",
+    "description": "Kia ora, and welcome to Great Western Trail New Zealand!\n\nTowards the end of the 19th century, you established yourself as a runholder (owner of a sheep station) on the South Island of New Zealand. Recent years have seen your family farm prosper by diversifying your breeds of sheep and increasing the value of your wool. With the dawn of the new century, difficult challenges have arisen. You must acquire improved and valuable breeds of sheep to ensure the prosperity of your family business and the labourers who work for you. Decide whether to focus on your past strengths or to diversify into new ventures. Will the beginning of the 20th century be as rewarding as earlier years, or will the efforts of others surpass your strategy? Good luck, and kia kaha!\n\nIn Great Western Trail New Zealand, you move your runholder along a trail that winds and forks from the lower left corner of the game board to Wellington in the upper right. Along your path, you perform actions that provide you with various ways to earn victory points.  Each time your runholder reaches Wellington, you deliver sheep to a local or foreign trading post, which may also be worth victory points. Afterwards, your runholder continues its movement again.  In an average game, your runholder will usually reach Wellington 5 or 6 times.\n\nAll victory points are awarded at the end of the game. The player with the most victory points wins the game.\n\n",
     "image": "https://cf.geekdo-images.com/X4KaD6ADLW1ohOznNay7xg__original/img/HhxsLMIsz6Te567qXEbRBen4Sm8=/0x0/filters:format(png)/pic7350809.png",
     "thumbnail": "https://cf.geekdo-images.com/X4KaD6ADLW1ohOznNay7xg__small/img/iCWpe4ydO3Rtu6yBjn01eQ97xLc=/fit-in/200x150/filters:strip_icc()/pic7350809.png",
     "link": "https://boardgamegeek.com/thing/380607",
@@ -17,20 +17,25 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "8.45352",
-    "averageWeight": "3.994",
-    "boardGameRank": "72",
+    "averageRating": "8.43071",
+    "averageWeight": "3.9887",
+    "boardGameRank": "73",
     "mechanics": [
       "Deck, Bag, and Pool Building",
       "Hand Management",
+      "Market",
       "Ownership",
+      "Rondel",
       "Set Collection",
       "Solo / Solitaire Game",
       "Track Movement",
       "Variable Set-up"
     ],
     "categories": [
-      "Animals"
+      "Animals",
+      "Economic",
+      "Farming",
+      "Industry / Manufacturing"
     ],
     "designers": [
       "Alexander Pfister"

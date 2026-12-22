@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-21T20:12:52.029Z",
+  "gameDetails": {
+    "id": "327778",
+    "name": "ito",
+    "type": "boardgame",
+    "description": "ito is a cooperative game where you and your friends will each get your own secret number you then have to try to put in order as a group based on the clues you give related to the chosen theme.\n\nAt the start of the game, each player gets a secret number card that can have a value between 1 and 100. Remember, it&rsquo;s a SECRET, so of course the other players can&rsquo;t tell you directly what number they have, and neither can you!\n\nThe trick is for everyone to understand their intentions just by hearing theme-based clues. Do you and your friends see eye to eye in how you view the world? Have fun finding out in this exciting party game!\n\n",
+    "image": "https://cf.geekdo-images.com/CaGsrg17dVTXSP_7sjbm9w__original/img/ihUpUOGP4Pms1ukM5GitbCeFni8=/0x0/filters:format(png)/pic8381709.png",
+    "thumbnail": "https://cf.geekdo-images.com/CaGsrg17dVTXSP_7sjbm9w__small/img/8ETGKUTLt4EU-wmmPZwoIcNmPxk=/fit-in/200x150/filters:strip_icc()/pic8381709.png",
+    "link": "https://boardgamegeek.com/thing/327778",
+    "minPlayers": "2",
+    "maxPlayers": "10",
+    "yearPublished": "2019",
+    "playingTime": "10",
+    "minPlayingTime": "10",
+    "maxPlayingTime": "10",
+    "bestAtCount": [
+      5,
+      6
+    ],
+    "averageRating": "7.31456",
+    "averageWeight": "1.0105",
+    "boardGameRank": "984",
+    "mechanics": [
+      "Communication Limits",
+      "Cooperative Game",
+      "Deduction",
+      "Ordering"
+    ],
+    "categories": [
+      "Card Game",
+      "Number"
+    ],
+    "designers": [
+      "326"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=bgexM3PBFvE"
+  }
+}

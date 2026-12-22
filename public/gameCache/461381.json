@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-21T19:55:30.987Z",
+  "gameDetails": {
+    "id": "461381",
+    "name": "Vroom",
+    "type": "boardgame",
+    "description": "Vroom is a cooperative racing game.\nEvaluate your speed, move your car without board nor reference points and try to cross the finish line in the correct order.\n\nDraw a Speed card and move your car on your made up circuit. With values between 1 and 7, the cards won't make you move with consistency and you'll need to evaluate the distance your car will move; with no board and tiles to guide you. Only your car movement will give a clue about the card you drew.\n\nAt the end of the fifth round, everyone must be ordered in correlation with the sum of the 5 Speed cards they drew.\n\nEvents and other optional modules will shake up your strategies a little once you get the hang of it: Jump stunts, landslides, weather and more&hellip;\n\n",
+    "image": "https://cf.geekdo-images.com/0uT5prEhWEGvy1pc2FZJnw__original/img/8rH0dAMu9Kqe87cKhJgI7rKTzZo=/0x0/filters:format(jpeg)/pic9309968.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/0uT5prEhWEGvy1pc2FZJnw__small/img/mhck3kQU5dk7UKmKC22KBJRcDIc=/fit-in/200x150/filters:strip_icc()/pic9309968.jpg",
+    "link": "https://boardgamegeek.com/thing/461381",
+    "minPlayers": "3",
+    "maxPlayers": "6",
+    "yearPublished": "2026",
+    "playingTime": "15",
+    "minPlayingTime": "15",
+    "maxPlayingTime": "15",
+    "bestAtCount": [
+      5,
+      6
+    ],
+    "averageRating": "7.01045",
+    "averageWeight": "1.2",
+    "boardGameRank": "6809",
+    "mechanics": [
+      "Communication Limits",
+      "Cooperative Game",
+      "Events",
+      "Induction",
+      "Pattern Recognition",
+      "Relative Movement"
+    ],
+    "categories": [
+      "Card Game",
+      "Racing"
+    ],
+    "designers": [
+      "Antonin Boccara"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=Jan3ytWMKfQ"
+  }
+}

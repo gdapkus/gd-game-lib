@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-21T20:39:30.379Z",
+  "gameDetails": {
+    "id": "479178",
+    "name": "Too Little Time",
+    "type": "boardgame",
+    "description": "Too Little Time is a single-session boss-battler that remembers your actions from game to game. This new game set in the Too Many Bones universe leans into our bizarro humor and quirky personality as we break the fourth dimension (and the fourth wall).\n\nAs the past, present, and future are torn apart, anything could happen anywhere. Time waits for no gearloc (or kobold)! Enter the Rift and handle encounters even in the midst of battle. Experiment with new masteries every game and skillfully navigate an unpredictable world. Every recruit in the Timeline Defense Force is unique, so whether you pick a gearloc or a kobold, you&rsquo;ll be playing a character with a variety all its own.\n\nGames take place over the course of two boss battles -- first against an enforcer, then facing off against a tyrant. Trigger encounters, gain experience points, and collect loot, all while you battle baddies and bosses in the past, present, and future.\n\nYour actions in every game will ripple through time and impact every subsequent play as you permanently unlock relics, collect and leave behind loot in each era, and interact with the mysterious and persistent Rift. Add to this a wide variety of bosses, locations, and character builds, and no two games are ever the same.\n\n&mdash;description from the publisher\n\n",
+    "image": "https://cf.geekdo-images.com/Unrr7Hq4-ZhP_Up5ebqHeA__original/img/KFpmdv52QlAdKUMKi5pDE-tKMwI=/0x0/filters:format(jpeg)/pic9826173.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/Unrr7Hq4-ZhP_Up5ebqHeA__small/img/pN_cRRa67wX2U7yAxKTtyuVy8jg=/fit-in/200x150/filters:strip_icc()/pic9826173.jpg",
+    "link": "https://boardgamegeek.com/thing/479178",
+    "minPlayers": "1",
+    "maxPlayers": "4",
+    "yearPublished": "2028",
+    "playingTime": "180",
+    "minPlayingTime": "120",
+    "maxPlayingTime": "180",
+    "bestAtCount": [
+      1,
+      2,
+      4
+    ],
+    "averageRating": "8.65",
+    "averageWeight": "2.5",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Cooperative Game",
+      "Dice Rolling",
+      "Die Icon Resolution",
+      "Hexagon Grid",
+      "Multiple Maps",
+      "Narrative Choice / Paragraph",
+      "Solo / Solitaire Game",
+      "Tech Trees / Tech Tracks",
+      "Variable Set-up"
+    ],
+    "categories": [
+      "Adventure",
+      "Dice",
+      "Fantasy"
+    ],
+    "designers": [
+      "Josh J. Carlson"
+    ],
+    "videoLink": null
+  }
+}

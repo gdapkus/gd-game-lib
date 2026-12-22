@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-21T19:55:09.755Z",
+  "gameDetails": {
+    "id": "391720",
+    "name": "The String Railway Collection",
+    "type": "boardgame",
+    "description": "Originally published in 2009 and designed by Hisashi Hayashi (Yokohama, Trains, Metro X), String Railway is a 20-minute game in which players create their own map directly onto the table, complete with borders, mountains and rivers, then build atop it a network of railways, all made out of string.\n\nThe sequel String Railway: Transport (now renamed String Railway: Cubed) combined the premise of String Railway with the weighty decision-making of games like Railways of the World, producing a mid-weight 45-minute game. In the game, players start with a map of stations already built and must balance the desire to upgrade their engines, and fulfill bespoke delivery contracts, with the need to quickly build a flexible train network that can transport goods to a range of destinations.\n\nThe String Railway Collection packs both of these standalone games into a single small-box package and features vibrant updated artwork, improved graphic design, and a refined ruleset.\n\n-description from publisher\n\n",
+    "image": "https://cf.geekdo-images.com/gIGUVamUAZLE-f_sKPeNPw__original/img/d28raN03OU4xddcHv3vQbMADOxY=/0x0/filters:format(png)/pic7565075.png",
+    "thumbnail": "https://cf.geekdo-images.com/gIGUVamUAZLE-f_sKPeNPw__small/img/fKPNQ3tUXGzv0PAh6v0brrtBvzA=/fit-in/200x150/filters:strip_icc()/pic7565075.png",
+    "link": "https://boardgamegeek.com/thing/391720",
+    "minPlayers": "2",
+    "maxPlayers": "5",
+    "yearPublished": "2025",
+    "playingTime": "45",
+    "minPlayingTime": "20",
+    "maxPlayingTime": "45",
+    "bestAtCount": [
+      2
+    ],
+    "averageRating": "6.57423",
+    "averageWeight": "1.3333",
+    "boardGameRank": "Not Ranked",
+    "mechanics": [
+      "Modular Board",
+      "Network and Route Building",
+      "Pick-up and Deliver"
+    ],
+    "categories": [
+      "Territory Building",
+      "Trains"
+    ],
+    "designers": [
+      "Hisashi Hayashi"
+    ],
+    "videoLink": "https://www.youtube.com/watch?v=GuR9hECaLiE"
+  }
+}

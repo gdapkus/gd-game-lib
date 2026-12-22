@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:06:28.909Z",
+  "timestamp": "2026-12-21T20:00:37.215Z",
   "gameDetails": {
     "id": "330579",
     "name": "Raising Chicago",
@@ -17,10 +17,11 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "7.28327",
-    "averageWeight": "3.5833",
-    "boardGameRank": "8866",
+    "averageRating": "7.26818",
+    "averageWeight": "3.5385",
+    "boardGameRank": "8637",
     "mechanics": [
+      "Auction: Fixed Placement",
       "Investment",
       "Tile Placement"
     ],

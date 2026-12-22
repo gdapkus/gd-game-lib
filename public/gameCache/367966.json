@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-17T22:47:01.950Z",
+  "timestamp": "2026-12-21T19:57:43.302Z",
   "gameDetails": {
     "id": "367966",
     "name": "Endeavor: Deep Sea",
@@ -17,9 +17,9 @@
     "bestAtCount": [
       3
     ],
-    "averageRating": "8.21477",
-    "averageWeight": "2.9251",
-    "boardGameRank": "73",
+    "averageRating": "8.20498",
+    "averageWeight": "2.9393",
+    "boardGameRank": "60",
     "mechanics": [
       "Action Points",
       "Action Retrieval",
@@ -43,6 +43,6 @@
       "Carl de Visser",
       "Jarratt Gray"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=HLfcG_7rbT0"
+    "videoLink": "https://www.youtube.com/watch?v=2lgZIyxYUIQ"
   }
 }

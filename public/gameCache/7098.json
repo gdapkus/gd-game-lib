@@ -1,1 +1,39 @@
-{"timestamp":"2024-11-13T00:38:45.041Z","gameDetails":{"id":"7098","name":"Monopoly: Deluxe Edition","type":"boardgame","description":"Released in 1995 for the 60th anniversary of Monopoly, Deluxe Edition has a variety of visual improvements over the original game, as well as some additional pawns. The box, board, and pieces are more detailed and colorful. There is a rotating holder for deed cards. Money is held in a fancier holder. It is all just fancier pieces.&#10;Gameplay is the same as the original Monopoly.&#10;&#10;","image":"https://cf.geekdo-images.com/P4AH1k9JZjk3kKRfp5WUeg__original/img/gv_raT1foJ1QxGQzRjoxJf1sSiY=/0x0/filters:format(jpeg)/pic6684000.jpg","thumbnail":"https://cf.geekdo-images.com/P4AH1k9JZjk3kKRfp5WUeg__thumb/img/xJrJPzyXbCicUC1m4_Pdc_aWXII=/fit-in/200x150/filters:strip_icc()/pic6684000.jpg","link":"https://boardgamegeek.com/thing/7098","minPlayers":"2","maxPlayers":"10","yearPublished":"1995","playingTime":"180","minPlayingTime":"180","maxPlayingTime":"180","bestAtCount":[4],"averageRating":"5.27416","averageWeight":"1.8684","boardGameRank":"27266","mechanics":["Auction / Bidding","Player Elimination","Roll / Spin and Move","Set Collection","Trading"],"categories":["Economic","Negotiation"],"designers":["Charles Darrow"]}}
+{
+  "timestamp": "2026-12-21T21:02:39.398Z",
+  "gameDetails": {
+    "id": "7098",
+    "name": "Monopoly: Deluxe Edition",
+    "type": "boardgame",
+    "description": "Released in 1995 for the 60th anniversary of Monopoly, Deluxe Edition has a variety of visual improvements over the original game, as well as some additional pawns. The box, board, and pieces are more detailed and colorful. There is a rotating holder for deed cards. Money is held in a fancier holder. It is all just fancier pieces.\nGameplay is the same as the original Monopoly.\n\n",
+    "image": "https://cf.geekdo-images.com/_C0byCmRFVr_3d5BD_c1OQ__original/img/izlLyR5IU67PG-ujZm4gJg1oeOQ=/0x0/filters:format(jpeg)/pic35814.jpg",
+    "thumbnail": "https://cf.geekdo-images.com/_C0byCmRFVr_3d5BD_c1OQ__small/img/mT6vgfNFkPaeBsj7MJC3k9tpFJo=/fit-in/200x150/filters:strip_icc()/pic35814.jpg",
+    "link": "https://boardgamegeek.com/thing/7098",
+    "minPlayers": "2",
+    "maxPlayers": "10",
+    "yearPublished": "1995",
+    "playingTime": "180",
+    "minPlayingTime": "180",
+    "maxPlayingTime": "180",
+    "bestAtCount": [
+      4
+    ],
+    "averageRating": "5.25285",
+    "averageWeight": "1.8571",
+    "boardGameRank": "31848",
+    "mechanics": [
+      "Auction / Bidding",
+      "Player Elimination",
+      "Roll / Spin and Move",
+      "Set Collection",
+      "Trading"
+    ],
+    "categories": [
+      "Economic",
+      "Negotiation"
+    ],
+    "designers": [
+      "Charles Darrow"
+    ],
+    "videoLink": null
+  }
+}

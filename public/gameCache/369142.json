@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-20T02:05:29.082Z",
+  "timestamp": "2026-12-21T20:00:00.449Z",
   "gameDetails": {
     "id": "369142",
     "name": "Savernake Forest",
@@ -18,9 +18,9 @@
       2,
       4
     ],
-    "averageRating": "7.05392",
+    "averageRating": "7.04859",
     "averageWeight": "1.2791",
-    "boardGameRank": "2766",
+    "boardGameRank": "2736",
     "mechanics": [
       "Map Addition",
       "Open Drafting",
@@ -34,6 +34,6 @@
     "designers": [
       "Rodrigo Rego"
     ],
-    "videoLink": "https://www.youtube.com/watch?v=31Z8kjbj3NQ"
+    "videoLink": "https://www.youtube.com/watch?v=79IClSZ9OTA"
   }
 }
