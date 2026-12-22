@@ -58,7 +58,7 @@ async function getGameDetails(bggGameId, progress) {
         const progressText = progress ? ` (${progress.index} of ${progress.total})` : '';
         console.log(`Retrieving Game ID:${bggGameId}${progressText}`);
             await wait(2000); // wait 1 seconds before moving on to the next game
-        const response = await axios.get(`https://boardgamegeek.com/xmlapi2/thing?id=${bggGameId}&stats=1`, {
+        const response = await axios.get(`https://boardgamegeek.com/xmlapi2/thing?id=${bggGameId}&stats=1&videos=1`, {
             headers: bggApiToken ? { Authorization: `Bearer ${bggApiToken}` } : {}
         });
         const result = await xml2js.parseStringPromise(response.data);
@@ -128,10 +128,15 @@ if (Array.isArray(game.link)) {
     designers: designers   
 		};
 
+        // Fallback: newest instructional video in the XML API's recent-videos list
+        const xmlInstructional = game.videos?.[0]?.video?.find(v => v.$?.category === 'instructional');
+        const xmlVideoLink = xmlInstructional?.$?.link?.replace(/^http:/, 'https:') || null;
 
         // Only store if there's no error
         if (gameDetails.name !== 'Error') {
-            gameDetails.videoLink = await getInstructionalVideoLink(bggGameId);
+            // Prefer BGG's top instructional video, then the link already cached, then the XML fallback
+            const previousVideoLink = readCachedVideoLink(cacheFilePath);
+            gameDetails.videoLink = (await getInstructionalVideoLink(bggGameId)) || previousVideoLink || xmlVideoLink;
 
             const cacheData = {
                 timestamp: new Date().toISOString(),
@@ -278,6 +283,15 @@ async function createTrelloCard(listId, gameId, trelloToken) {
     }
 }
 
+// Returns the videoLink saved in a game's existing cache file, or null.
+function readCachedVideoLink(cacheFilePath) {
+    try {
+        return JSON.parse(fs.readFileSync(cacheFilePath, 'utf8')).gameDetails?.videoLink || null;
+    } catch {
+        return null;
+    }
+}
+
 /**
  * Function to get the instructional video link for a game by its BGG ID
  * @param {string} gameId - The BoardGameGeek game ID
@@ -286,15 +300,18 @@ async function createTrelloCard(listId, gameId, trelloToken) {
 async function getInstructionalVideoLink(gameId) {
     try {
         // Request to BGG video API to retrieve video data
-        const videoResponse = await axios.get(`https://api.geekdo.com/api/videos/overview`, {
+        const videoResponse = await axios.get('https://api.geekdo.com/api/video', {
             params: {
                 objectid: gameId,
-                objecttype: 'thing'
+                objecttype: 'thing',
+                gallery: 'instructional',
+                sort: 'hot',
+                showcount: 1
             }
         });
 
-        // Access the instructional video directly
-        const instructionalVideo = videoResponse.data.videos.instructional;
+        // Most-recommended instructional video
+        const instructionalVideo = videoResponse.data?.videos?.[0];
         if (instructionalVideo && instructionalVideo.videohost === "youtube" && instructionalVideo.extvideoid) {
             // Construct and return the YouTube link
             return `https://www.youtube.com/watch?v=${instructionalVideo.extvideoid}`;
@@ -303,7 +320,7 @@ async function getInstructionalVideoLink(gameId) {
         // Return null if no instructional video is found
         return null;
     } catch (error) {
-        console.error(`Failed to fetch instructional video for Game ID ${gameId}:`, error);
+        console.error(`Failed to fetch instructional video for Game ID ${gameId}: ${error.response?.status || error.message}`);
         return null;
     }
 }
